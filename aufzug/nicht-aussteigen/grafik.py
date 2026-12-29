@@ -12,6 +12,6 @@ for t, k, a, b, T in P:
 (O / 'untertitel.ass').write_text(o)
 f = lambda s: ImageFont.truetype(str(O.parent / 'Montserrat-ExtraBold.ttf'), s); S = 2; im = Image.new('RGBA', (1080 * S, 1920 * S)); sh = im.copy(); d, q = ImageDraw.Draw(im), ImageDraw.Draw(sh)
 def tx(x, y, s, g, c, a='mm', D=d): D.text((x * S, y * S), s, font=f(g * S), fill=c, anchor=a)
-tx(540, 336, 'WÜRDEST DU AUSSTEIGEN?', 66, (0, 0, 0, 230), D=q); tx(540, 330, 'WÜRDEST DU AUSSTEIGEN?', 66, (255, 255, 255, 255))
+tx(540, 216, 'WÜRDEST DU AUSSTEIGEN?', 66, (0, 0, 0, 230), D=q); tx(540, 210, 'WÜRDEST DU AUSSTEIGEN?', 66, (255, 255, 255, 255))
 for x, s, c in ((285, 'JA', (63, 140, 205)), (795, 'NEIN', (201, 66, 48))): q.rounded_rectangle([(x - 215) * S, 1085 * S, (x + 215) * S, 1235 * S], 40 * S, fill=(0, 0, 0, 170)); d.rounded_rectangle([(x - 215) * S, 1078 * S, (x + 215) * S, 1222 * S], 40 * S, fill=c + (255,), outline=(22, 24, 25, 255), width=7 * S); tx(x, 1150, s, 78, (255, 255, 255, 255))
 Image.alpha_composite(sh.filter(ImageFilter.GaussianBlur(9 * S)), im).resize((1080, 1920), Image.LANCZOS).save(O / 'karte.png')
