@@ -16,8 +16,8 @@ Weniger erzählen, mehr zeigen. Animationsstil, Figuren und visuelle Identität 
 ## Stilvorlage: „Zwei Mamas V2“ (Wahl des Nutzers gegen die Testversion)
 - Vorlage ist `aufzug/zwei-mamas/`: Ich-Perspektive, durchgehende Kamera, dunkle und ruhige Gruselstimmung, wenig Dialog, Stille vor dem Schreck.
 - Nicht übernehmen aus `aufzug/zwei-mamas-test/`: heller Tag, Slapstick, viele harte Schnitte.
-- Musik: düsteres Stück (Spieluhr, Klavier, tiefer Bass) ab 0,0 s, bei jedem Satz mindestens 10 dB unter der Stimme, kurze Stille vor jedem Schreck. Nur eigene oder lizenzierte Musik, keine bekannten Songs.
-- Ausnahme Teststil: Nur auf ausdrücklichen Wunsch.
+- Keine Hintergrundmusik (der Nutzer hat sie bei V2 ausprobiert und wieder entfernen lassen). Nur Stimmen, Geräusche und leise Spannungstöne wie in V2.
+- Teststil und Musik nur auf ausdrücklichen Wunsch.
 
 ## Szenen
 - Jede Szene hat mindestens eine Funktion: neues Problem, überraschende Information, Konflikt, Wendung, nähere Gefahr, erzwungene Entscheidung, widerlegte Annahme. Sonst streichen.
