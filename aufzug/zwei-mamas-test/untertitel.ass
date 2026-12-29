@@ -1,0 +1,44 @@
+[Script Info]
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: k,Montserrat ExtraBold,72,&H00B9CFFF,&H0,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,7,2,5,70,70,0,1
+Style: d,Montserrat ExtraBold,72,&H00FFD8A8,&H0,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,7,2,5,70,70,0,1
+Style: a,Montserrat ExtraBold,72,&H004FC0FF,&H0,&H00101010,&H80000000,0,-1,0,0,100,100,0,0,1,7,2,5,70,70,0,1
+Style: w,Montserrat ExtraBold,72,&H007A7AFF,&H0,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,7,2,5,70,70,0,1
+Style: c,Montserrat ExtraBold,72,&H00FFE0A0,&H0,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,7,2,5,70,70,0,1
+Style: mia,Montserrat ExtraBold,72,&H00D8B8FF,&H0,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,7,2,5,70,70,0,1
+Style: du,Montserrat ExtraBold,72,&H00FFFFFF,&H0,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,7,2,5,70,70,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.87,w,,0,0,0,,{\pos(540,1400)\fs76}Das ist NICHT eure Mama!
+Dialogue: 0,0:00:01.98,0:00:03.55,mia,,0,0,0,,{\pos(540,1400)}Zwei Mamas?
+Dialogue: 0,0:00:03.55,0:00:05.12,du,,0,0,0,,{\pos(540,1400)}Eine Mama ist falsch.
+Dialogue: 0,0:00:05.12,0:00:06.52,du,,0,0,0,,{\pos(540,1400)}Also machen wir einen Test.
+Dialogue: 0,0:00:06.59,0:00:08.36,mia,,0,0,0,,{\pos(540,1400)}Wann hab ich Geburtstag?
+Dialogue: 0,0:00:08.38,0:00:09.45,w,,0,0,0,,{\pos(540,1500)}Am dritten Mai!
+Dialogue: 0,0:00:09.55,0:00:10.63,du,,0,0,0,,{\pos(540,1400)}Beide richtig.
+Dialogue: 0,0:00:10.63,0:00:11.47,du,,0,0,0,,{\pos(540,1400)}Na toll.
+Dialogue: 0,0:00:11.50,0:00:13.00,k,,0,0,0,,{\pos(540,1400)}Kuchen für alle!
+Dialogue: 0,0:00:13.00,0:00:14.81,mia,,0,0,0,,{\pos(540,1400)}Da sind Nüsse drin!
+Dialogue: 0,0:00:14.80,0:00:16.48,d,,0,0,0,,{\pos(540,1400)}Sie darf keine Nüsse!
+Dialogue: 0,0:00:17.90,0:00:18.87,k,,0,0,0,,{\pos(540,1400)}Ach ja.
+Dialogue: 0,0:00:19.00,0:00:19.78,du,,0,0,0,,{\pos(540,1400)}Erwischt!
+Dialogue: 0,0:00:19.78,0:00:21.16,du,,0,0,0,,{\pos(540,1400)}Die echte kriegt einen Zettel.
+Dialogue: 0,0:00:25.37,0:00:26.88,mia,,0,0,0,,{\pos(540,1400)}Och nö.
+Dialogue: 0,0:00:28.40,0:00:29.81,a,,0,0,0,,{\pos(540,1500)}Schatz, ich bin noch
+Dialogue: 0,0:00:29.81,0:00:30.98,a,,0,0,0,,{\pos(540,1500)}auf der Arbeit.
+Dialogue: 0,0:00:31.10,0:00:32.77,a,,0,0,0,,{\pos(540,1420)}Wer ist denn bei euch?
+Dialogue: 0,0:00:33.10,0:00:34.15,w,,0,0,0,,{\pos(540,1400)\fs92}LEG AUF.
+Dialogue: 0,0:00:34.30,0:00:35.40,mia,,0,0,0,,{\pos(540,1400)}Nehmt das!
+Dialogue: 0,0:00:35.94,0:00:36.88,w,,0,0,0,,{\pos(540,1400)}Huaaah!
+Dialogue: 0,0:00:37.59,0:00:38.45,du,,0,0,0,,{\pos(540,1400)\fs92}LAUF!
+Dialogue: 0,0:00:40.34,0:00:41.32,du,,0,0,0,,{\pos(540,1400)}Abgeschlossen!
+Dialogue: 0,0:00:43.00,0:00:44.08,du,,0,0,0,,{\pos(540,1400)}Mamas Schlüssel!
+Dialogue: 0,0:00:48.94,0:00:49.71,du,,0,0,0,,{\pos(540,1400)}Geschafft.
+Dialogue: 0,0:00:50.39,0:00:51.73,c,,0,0,0,,{\pos(540,1400)}Da seid ihr ja!
+Dialogue: 0,0:00:51.79,0:00:52.78,mia,,0,0,0,,{\pos(540,1400)}Mama!
+Dialogue: 0,0:00:54.39,0:00:55.76,c,,0,0,0,,{\pos(540,1400)}Hier, Schokolade!
+Dialogue: 0,0:00:57.59,0:00:58.52,a,,0,0,0,,{\pos(540,1500)}Kinder?
+Dialogue: 0,0:00:58.52,0:00:59.90,a,,0,0,0,,{\pos(540,1500)}Ich bin noch im Büro.

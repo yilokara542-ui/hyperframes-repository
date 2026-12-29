@@ -6,6 +6,10 @@ Neueste Einträge oben. Format:
     - O-Ton: "..."
     - Regel: ... (dauerhaft | einmalig)
 
+## 2026-12-29 – Zwei Mamas, Testversion nach Master-Prompt (noch nicht entschieden)
+- O-Ton: "mache das fertige Video nur als Test damit ich vergleichen kann welcher von beiden Version mir mehr gefällt"
+- Im Test: heller Tag, harte Schnitte, Szenen von außen statt nur Ich-Perspektive, hörbare Musik, Problem löst nächstes Problem aus, Humor. Erst nach der Wahl des Nutzers als dauerhafte Regel übernehmen.
+
 ## 2026-12-29 – Zwei Mamas, Animation
 - O-Ton: "Korregiere nochmal genau die Animation achte auf jede Kleinigkeit das auch alles richtig und im Richtigen Moment gezeigt wird"
 - Regel: Vor jeder Abgabe das ganze Video mit mindestens 3 Bildern pro Sekunde ansehen (`sichtung.py`). Gegenstände werden sichtbar benutzt (Tür von Hand geöffnet, Zutaten fallen sichtbar), Beine und Arme bewegen sich beim Gehen, wichtige Details groß zeigen, Untertitel verdecken weder Gesicht noch Handytext (dauerhaft)
