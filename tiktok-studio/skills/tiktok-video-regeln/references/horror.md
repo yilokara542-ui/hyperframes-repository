@@ -27,7 +27,7 @@ Stärkster Abschnitt, Hauptfigur handelt, sichtbare Gefahr, klare Konsequenz, we
 
 ## Sprache und Ton
 Direkt, natürlich, dynamisch, mit echten Emotionen, ohne Füllsätze. Die Stimme erzählt nicht, was man sieht. Kein ächzendes Seil-Geräusch.
-- Jede Figur hat eine klar unterscheidbare Stimme: Nachbarin = hohe, ältere Frau (ElevenLabs „Elinor“, `gDQfVolj9RbmXgumLcOq`, über 200 Hz), Held = Lennart, Notruf = Henrik.
+- Jede Figur hat eine klar unterscheidbare Stimme: Nachbarin = „Lilith Nightfal“ (`t7VaN65ClS2VrEUwk1nR`, vom Nutzer bestätigt, nicht wechseln), Held = Lennart, Notruf = Henrik.
 - Der Held (nur Stimme, nicht im Bild) spricht nie, während eine andere Figur groß zu sehen ist.
 - Sätze an den Pausen im Klang schneiden, nie nach Zeitstempeln der Abschrift. Keine Aufnahme doppelt oder überlagert.
 

@@ -14,7 +14,9 @@ Neueste Einträge oben. Format:
 - O-Ton: "gucke ob im Voicover alles passt und nichts doppelt aufgenommen wurde und alles flüssig ist"
 - Regel: Schnitt an echten Pausen, jede Aufnahme einmal (dauerhaft)
 - O-Ton: "redet die alte Frau aber es kommt die Männer Stimme"
-- Regel: hohe Frauenstimme, Held spricht nicht, während sie im Bild ist (dauerhaft)
+- Regel: Held spricht nicht, während sie groß im Bild ist (dauerhaft)
+- O-Ton: "Benutze wieder das alte Voicover von der Frau"
+- Regel: Nachbarin behält die ursprüngliche Stimme (dauerhaft). Ersetzt den Wechsel zu einer höheren Stimme. Bei Feedback nur das Genannte ändern
 
 ## 2026-12-28 – Dein Hund will ein Hotel für Einbrecher (gilt für alle „Dein Hund will …“-Videos)
 - O-Ton: "wichtig das video sollte immer zwischen 70 bis 80 sekunden sein"
