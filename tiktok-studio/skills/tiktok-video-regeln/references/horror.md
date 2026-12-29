@@ -8,10 +8,24 @@ Weniger erzählen, mehr zeigen. Animationsstil, Figuren und visuelle Identität 
 - Kurzer Vorgeschmack auf später, ohne die Auflösung zu verraten.
 - Nie: Begrüßung, Erklärung, Vorstellung von Figuren, gewöhnlicher Alltag ohne Spannung.
 
-- Fortsetzung: zuerst rund 3 s die Entscheidungskarte des vorigen Teils mit sichtbar gewählter Antwort, dann sofort die Handlung.
+- Fortsetzung: sofort Handlung und Figur, ohne Vorwissen verständlich. Die Wahl des vorigen Teils steht höchstens als kleine Einblendung am Rand, nie als Karte im ersten Bild (Teil 2 mit 3 s Karte: 10,3 s im Schnitt, 10 % ganz).
 
 - Messwert „Der 13. Stock“ (338 Aufrufe): nach 3 s noch 38 %, danach nur langsamer Verlust, 7,7 % bis zum Ende. Ursache: 3,5 s nur Bedienfeld, kein Mensch, beruhigender Satz, schwacher Kontrast.
 - Deshalb Pflicht: eine Figur groß im ersten Bild, der stärkste Satz ab 0,0 s, der ganze Widerspruch in einem Bild, Helligkeitskontrast (Standardabweichung) über 45, eine Reaktion vor 2 s, Länge 60–70 s.
+
+## Messwerte aus dem eigenen Kanal (29.12.2026)
+„Zwei Mamas V2“, 667 Aufrufe nach 3 h, 23,7 s im Schnitt, 16,75 % ganz: 0–3 s 100 → 61 %, 3–6,5 s → 46 %, danach nur 1–2 % Verlust je Sekunde. Ausnahme: **Karte bei 25,2–28,7 s 33 → 24 %, 8,8 % je Sekunde.**
+- Karten nur ganz am Ende. Nie eine Pause, Frage oder Einblendung, die die Handlung anhält.
+- Hook: **ein Satz, eine Gefahr, eine Frage.** Alltag, den jeder kennt, plus etwas, das nicht stimmt. Zuschauer darf nichts entschlüsseln müssen (V2 hatte drei Rätsel zugleich).
+- Bis 6 s klar: Was ist die Gefahr, wen trifft sie, wen beschütze ich?
+- Hauptfrage bis zum Schluss offen halten. Wird eine Frage beantwortet, ist die nächste schon da.
+- Stärkster Moment der Mitte bei 24–32 s.
+- Schnitttempo ist nicht der Hebel: Die drei meistgesehenen Vorbildvideos (5,2, 4,4, 2,4 Mio.) haben 9–17 große Bildwechsel je Minute, V2 hatte 42.
+
+## Pflicht vor jedem Rendern
+1. Geschichte als `aufzug/<name>/drehbuch.json` schreiben, `python aufzug/drehbuch.py` muss ohne Fehler durchlaufen. Muster: `aufzug/toni/`.
+2. Danach selbst lesen: Die Prüfung sieht Aufbau, nicht ob die Geschichte gut ist.
+3. Nach dem Posten Kurve mit `python aufzug/kurve.py` auswerten und die Messwerte hier ergänzen.
 
 ## Stilvorlage: „Zwei Mamas V2“ (Wahl des Nutzers gegen die Testversion)
 - Vorlage ist `aufzug/zwei-mamas/`: Ich-Perspektive, durchgehende Kamera, dunkle und ruhige Gruselstimmung, wenig Dialog, Stille vor dem Schreck.

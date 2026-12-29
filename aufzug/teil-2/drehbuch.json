@@ -1,0 +1,178 @@
+{
+ "titel": "Der 13. Stock, Teil 2",
+ "ende": 71.7,
+ "raetsel_im_hook": 2,
+ "vorwissen": true,
+ "klar": {
+  "gefahr": 6,
+  "betroffen": 4,
+  "schuetzen": 99
+ },
+ "hauptfrage": "Was passiert beim Bleiben?",
+ "szenen": [
+  {
+   "t": 0,
+   "bild": "KARTE Aussteigen oder Drinbleiben",
+   "text": "",
+   "wer": "",
+   "art": "karte",
+   "neu": "",
+   "weil": null,
+   "karte": true
+  },
+  {
+   "t": 3.3,
+   "bild": "Tür zum 13. Stock, Menschen",
+   "text": "Ich bleibe!",
+   "wer": "du",
+   "art": "entscheidung",
+   "neu": "Er bleibt",
+   "weil": 0,
+   "frage": [
+    "Was passiert beim Bleiben?"
+   ],
+   "figur": "gross"
+  },
+  {
+   "t": 5.2,
+   "bild": "Tür zu, Hände greifen durch",
+   "text": "NEIN!",
+   "wer": "ls",
+   "art": "schreck",
+   "neu": "Hände",
+   "weil": 1
+  },
+  {
+   "t": 8.9,
+   "bild": "Nachbarin",
+   "text": "Danke.",
+   "wer": "frau",
+   "art": "reaktion",
+   "neu": "",
+   "weil": 2,
+   "figur": "gross"
+  },
+  {
+   "t": 10.7,
+   "bild": "Lautsprecher",
+   "text": "Sie wissen nicht, was Sie getan haben.",
+   "wer": "ls",
+   "art": "hinweis",
+   "neu": "Falsche Wahl",
+   "weil": 1
+  },
+  {
+   "t": 14.5,
+   "bild": "Anzeige fällt",
+   "text": "Geschafft.",
+   "wer": "du",
+   "art": "reaktion",
+   "neu": "",
+   "weil": 4
+  },
+  {
+   "t": 16.9,
+   "bild": "Nachbarin",
+   "text": "Endlich nach Hause.",
+   "wer": "frau",
+   "art": "hinweis",
+   "neu": "Sie wollte das",
+   "weil": 5,
+   "figur": "gross"
+  },
+  {
+   "t": 21.8,
+   "bild": "Keller",
+   "text": "Hier gibt es keinen Keller.",
+   "wer": "du",
+   "art": "wendung",
+   "neu": "Falsches Stockwerk",
+   "weil": 6
+  },
+  {
+   "t": 26.1,
+   "bild": "Hand wird grau",
+   "text": "Was ist mit meiner Hand?!",
+   "wer": "du",
+   "art": "eskalation",
+   "neu": "Er verwandelt sich",
+   "weil": 7
+  },
+  {
+   "t": 30.8,
+   "bild": "Nachbarin",
+   "text": "Einer muss immer hier bleiben.",
+   "wer": "frau",
+   "art": "enthuellung",
+   "neu": "Die Regel",
+   "weil": 8,
+   "figur": "gross"
+  },
+  {
+   "t": 35.8,
+   "bild": "Nachbarin",
+   "text": "Sieben Jahre war ich hier.",
+   "wer": "frau",
+   "art": "enthuellung",
+   "neu": "Ihr Motiv",
+   "weil": 9,
+   "figur": "gross"
+  },
+  {
+   "t": 44.8,
+   "bild": "Sie geht",
+   "text": "Es tut mir leid.",
+   "wer": "frau",
+   "art": "wendung",
+   "neu": "Sie lässt ihn zurück",
+   "weil": 10
+  },
+  {
+   "t": 48.3,
+   "bild": "Allein",
+   "text": "Ich habe Sie gewarnt.",
+   "wer": "ls",
+   "art": "druck",
+   "neu": "Zu spät",
+   "weil": 11
+  },
+  {
+   "t": 53.8,
+   "bild": "Mia",
+   "text": "Da bist du ja!",
+   "wer": "mia",
+   "art": "wendung",
+   "neu": "Schwester",
+   "weil": 12,
+   "figur": "gross"
+  },
+  {
+   "t": 57.5,
+   "bild": "Mia",
+   "text": "Wer steht neben dir?",
+   "wer": "ls",
+   "art": "raetsel",
+   "neu": "Jemand ist neben ihr",
+   "weil": 13
+  },
+  {
+   "t": 62.5,
+   "bild": "Kamera",
+   "text": "Auf der Kamera bist du allein.",
+   "wer": "ls",
+   "art": "schreck",
+   "neu": "Er ist nicht zu sehen",
+   "weil": 14
+  },
+  {
+   "t": 66.2,
+   "bild": "KARTE",
+   "text": "",
+   "wer": "",
+   "art": "karte",
+   "neu": "",
+   "weil": 15,
+   "karte": true
+  }
+ ]
+}

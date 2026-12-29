@@ -6,6 +6,11 @@ Neueste Einträge oben. Format:
     - O-Ton: "..."
     - Regel: ... (dauerhaft | einmalig)
 
+## 2026-12-29 – Statistik „Zwei Mamas V2“ und „Der 13. Stock, Teil 2“
+- O-Ton: "Wieso gehen diese Videos nicht viral? Was ist schlecht?" plus Prompt „Viral Storytelling System 2.0“
+- Regel: Messwerte und Drehbuch-Prüfung in `horror.md` (dauerhaft). Die frühere Vorgabe, Fortsetzungen mit der Entscheidungskarte zu beginnen, ist durch die Zahlen ersetzt.
+- Aus dem Prompt nicht übernommen: Hintergrundmusik (vom Nutzer am selben Tag abgelehnt), „mehr Schnitte“ (durch Messung nicht belegt).
+
 ## 2026-12-29 – Zwei Mamas V2, Musik
 - O-Ton: "füge eine passende tik tok hintergrundmusik hinzu"
 - Danach, O-Ton: "Mach Musik wieder weg"

@@ -1,0 +1,247 @@
+{
+ "titel": "Toni",
+ "ende": 64.0,
+ "raetsel_im_hook": 1,
+ "klar": {
+  "gefahr": 0,
+  "betroffen": 5,
+  "schuetzen": 0
+ },
+ "hauptfrage": "Wer ist gefährlich?",
+ "besetzung": {
+  "mia": "Mia",
+  "du": "Held, nur Stimme",
+  "mann": "Mann im Regenmantel",
+  "frau": "Frau unter dem Bett",
+  "mama": "Nachricht auf dem Handy, keine Stimme",
+  "ben": "Ben, 2 Jahre, nur Geräusche"
+ },
+ "szenen": [
+  {
+   "t": 0,
+   "bild": "Babyfon groß in der Hand, Nachtbild: Ein fremder Mann beugt sich über das Gitterbett. Mia daneben, starrt darauf.",
+   "text": "Da steht jemand an Bens Bett!",
+   "wer": "mia",
+   "art": "gefahr",
+   "neu": "Fremder beim kleinen Bruder",
+   "weil": null,
+   "figur": "gross",
+   "frage": [
+    "Wer ist gefährlich?",
+    "Was will er von Ben?"
+   ]
+  },
+  {
+   "t": 2.2,
+   "bild": "Der Mann dreht den Kopf direkt in die Kamera und legt den Finger auf die Lippen.",
+   "text": "",
+   "wer": "",
+   "art": "schreck",
+   "neu": "Er weiß, dass wir zusehen",
+   "weil": 0
+  },
+  {
+   "t": 3.9,
+   "bild": "Blick hoch: dunkler Flur, Uhr 22:14, leere Garderobe.",
+   "text": "Mama ist arbeiten. Wir sind allein.",
+   "wer": "du",
+   "art": "druck",
+   "neu": "Niemand kann helfen",
+   "weil": 0
+  },
+  {
+   "t": 6.6,
+   "bild": "Lauf durch den Flur, Mia voraus. Ich reiße an der Klinke, sie bewegt sich nicht.",
+   "text": "Abgeschlossen!",
+   "wer": "mia",
+   "art": "hindernis",
+   "neu": "Tür zu, Schlüssel fehlt",
+   "weil": 2,
+   "frage": [
+    "Wer hat abgeschlossen?"
+   ]
+  },
+  {
+   "t": 10.2,
+   "bild": "Babyfon: Der Mann hebt Ben aus dem Bett und geht aus dem Bild.",
+   "text": "Er nimmt ihn mit!",
+   "wer": "mia",
+   "art": "eskalation",
+   "neu": "Ben ist weg",
+   "weil": 3
+  },
+  {
+   "t": 13.0,
+   "bild": "Ich werfe mich gegen die Tür. Beim dritten Mal klickt das Schloss von selbst, die Tür geht auf.",
+   "text": "",
+   "wer": "",
+   "art": "wendung",
+   "neu": "Jemand hat von innen aufgemacht",
+   "weil": 3,
+   "frage": [
+    "Wer hat aufgemacht?"
+   ]
+  },
+  {
+   "t": 17.0,
+   "bild": "Kinderzimmer leer. Bett leer, zweite Tür zum Bad steht offen. Die Decke rutscht vom Gitter.",
+   "text": "Ben?",
+   "wer": "mia",
+   "art": "raetsel",
+   "neu": "Er ging durchs Bad",
+   "weil": 5
+  },
+  {
+   "t": 20.0,
+   "bild": "Das Babyfon knackt, Mia fährt zusammen.",
+   "text": "Raus aus dem Zimmer. Sofort.",
+   "wer": "mann",
+   "art": "hinweis",
+   "neu": "Er warnt uns",
+   "weil": 6,
+   "frage": [
+    "Warum warnt er uns?"
+   ]
+  },
+  {
+   "t": 23.4,
+   "bild": "Ich schaue auf das Babyfon: Darauf stehen wir selbst im Zimmer, von oben.",
+   "text": "",
+   "wer": "",
+   "art": "raetsel",
+   "neu": "Die Kamera zeigt uns",
+   "weil": 7
+  },
+  {
+   "t": 25.4,
+   "bild": "Auf dem Bild kommt hinter uns langsam eine Hand unter dem Bett hervor. Totenstille.",
+   "text": "",
+   "wer": "",
+   "art": "schreck",
+   "neu": "Da ist noch jemand",
+   "weil": 8,
+   "antwort": [
+    "Warum warnt er uns?",
+    "Wer hat aufgemacht?"
+   ],
+   "frage": [
+    "Wer liegt unter dem Bett?"
+   ]
+  },
+  {
+   "t": 28.6,
+   "bild": "Blick nach unten: Die Hand packt Mias Knöchel.",
+   "text": "LASS LOS!",
+   "wer": "mia",
+   "art": "gefahr",
+   "neu": "Angriff",
+   "weil": 9
+  },
+  {
+   "t": 31.4,
+   "bild": "Ich ziehe Mia los, wir stürzen in den Flur, das Babyfon fällt und zerspringt.",
+   "text": "",
+   "wer": "",
+   "art": "flucht",
+   "neu": "Kein Bild mehr",
+   "weil": 10
+  },
+  {
+   "t": 34.8,
+   "bild": "Am Ende des Flurs steht der Mann. Ben schläft auf seinem Arm, der Zimmerschlüssel hängt an seinem Finger.",
+   "text": "Ich hab sie eingesperrt. Kommt!",
+   "wer": "mann",
+   "art": "enthuellung",
+   "neu": "Er hat abgeschlossen",
+   "weil": 11,
+   "figur": "gross",
+   "antwort": [
+    "Wer hat abgeschlossen?"
+   ]
+  },
+  {
+   "t": 38.6,
+   "bild": "Hinter uns kriecht eine junge Frau aus dem Zimmer, zitternd, Hände oben.",
+   "text": "Nein! Ich hab mich vor ihm versteckt!",
+   "wer": "frau",
+   "art": "wendung",
+   "neu": "Sie sagt das Gegenteil",
+   "weil": 12,
+   "figur": "gross",
+   "antwort": [
+    "Wer liegt unter dem Bett?"
+   ]
+  },
+  {
+   "t": 42.6,
+   "bild": "Mein Handy vibriert. Nachricht von Mama: „Babysitter Toni ist schon bei euch! Kuss“",
+   "text": "",
+   "wer": "",
+   "art": "hinweis",
+   "neu": "Einer von beiden gehört hierher",
+   "weil": 13,
+   "frage": [
+    "Wer ist Toni?"
+   ]
+  },
+  {
+   "t": 46.2,
+   "bild": "Der Mann macht einen Schritt vor.",
+   "text": "Ich bin Toni.",
+   "wer": "mann",
+   "art": "druck",
+   "neu": "Er kennt den Namen",
+   "weil": 14,
+   "figur": "gross"
+  },
+  {
+   "t": 48.4,
+   "bild": "Die Frau schüttelt den Kopf, Tränen.",
+   "text": "ICH bin Toni!",
+   "wer": "frau",
+   "art": "konflikt",
+   "neu": "Sie auch",
+   "weil": 15,
+   "figur": "gross"
+  },
+  {
+   "t": 51.0,
+   "bild": "Ben wacht auf, streckt die Arme aus. Zur Frau.",
+   "text": "",
+   "wer": "ben",
+   "art": "hinweis",
+   "neu": "Ben kennt sie",
+   "weil": 16,
+   "figur": "gross"
+  },
+  {
+   "t": 53.6,
+   "bild": "Die Frau lächelt. In ihrer Hand hinter dem Rücken: Mamas Haustürschlüssel, der Anhänger nass vom Regen.",
+   "text": "",
+   "wer": "",
+   "art": "wendung",
+   "neu": "Beide haben einen Schlüssel",
+   "weil": 17,
+   "figur": "gross"
+  },
+  {
+   "t": 56.4,
+   "bild": "Das Licht geht aus. Zwei Hände strecken sich uns entgegen, eine von links, eine von rechts.",
+   "text": "Kommt zu mir.",
+   "wer": "beide",
+   "art": "gefahr",
+   "neu": "Jetzt entscheiden",
+   "weil": 18
+  },
+  {
+   "t": 58.8,
+   "bild": "KARTE Wem glaubst du? 1 Dem Mann mit Ben, 2 Der Frau unterm Bett",
+   "text": "",
+   "wer": "",
+   "art": "karte",
+   "neu": "",
+   "weil": 19,
+   "karte": true
+  }
+ ]
+}

@@ -1,0 +1,239 @@
+{
+ "titel": "Zwei Mamas V2",
+ "ende": 62.6,
+ "raetsel_im_hook": 3,
+ "klar": {
+  "gefahr": 2,
+  "betroffen": 6.5,
+  "schuetzen": 6.5
+ },
+ "hauptfrage": "Welche Mama ist echt?",
+ "szenen": [
+  {
+   "t": 0,
+   "bild": "Mama in der Küche, auf dem Handy Mama an der Haustür",
+   "text": "RAUS DA! Das ist nicht eure Mutter!",
+   "wer": "d",
+   "art": "raetsel",
+   "neu": "Zwei gleiche Mamas",
+   "weil": null,
+   "figur": "gross",
+   "frage": [
+    "Welche Mama ist echt?"
+   ]
+  },
+  {
+   "t": 2.9,
+   "bild": "Küchen-Mama schaut auf",
+   "text": "Wer ist denn da dran?",
+   "wer": "k",
+   "art": "druck",
+   "neu": "Sie hat es gehört",
+   "weil": 0,
+   "figur": "gross"
+  },
+  {
+   "t": 4.3,
+   "bild": "Handy groß",
+   "text": "Ich steh vor der Tür!",
+   "wer": "d",
+   "art": "raetsel",
+   "neu": "Sie steht vor der Tür",
+   "weil": 1
+  },
+  {
+   "t": 6.5,
+   "bild": "Mia",
+   "text": "Zwei Mamas?",
+   "wer": "mia",
+   "art": "reaktion",
+   "neu": "",
+   "weil": 2,
+   "figur": "gross"
+  },
+  {
+   "t": 8.5,
+   "bild": "Nüsse auf den Kuchen",
+   "text": "Kommt, Kuchen essen!",
+   "wer": "k",
+   "art": "hinweis",
+   "neu": "Haselnüsse",
+   "weil": 2,
+   "figur": "gross"
+  },
+  {
+   "t": 10.6,
+   "bild": "Mia schüttelt den Kopf",
+   "text": "Aber ich darf keine Nüsse.",
+   "wer": "mia",
+   "art": "hinweis",
+   "neu": "Küche verdächtig",
+   "weil": 4,
+   "figur": "gross"
+  },
+  {
+   "t": 13.5,
+   "bild": "Mama kalt",
+   "text": "Ach ja.",
+   "wer": "k",
+   "art": "druck",
+   "neu": "Sie wusste es nicht",
+   "weil": 5,
+   "figur": "gross"
+  },
+  {
+   "t": 14.6,
+   "bild": "Lauf zur Haustür",
+   "text": "Schnell! Mach auf!",
+   "wer": "d",
+   "art": "flucht",
+   "neu": "Lösung: Tür",
+   "weil": 6
+  },
+  {
+   "t": 18.3,
+   "bild": "Schlüssel hängt am Brett",
+   "text": "Ihr Schlüssel hängt hier.",
+   "wer": "du",
+   "art": "hinweis",
+   "neu": "Tür auch verdächtig",
+   "weil": 7
+  },
+  {
+   "t": 21.5,
+   "bild": "Tür-Mama lächelt still",
+   "text": "",
+   "wer": "",
+   "art": "schreck",
+   "neu": "Klopfen hört auf",
+   "weil": 8
+  },
+  {
+   "t": 24.1,
+   "bild": "Küchen-Mama im Flur",
+   "text": "Kommt ihr?",
+   "wer": "k",
+   "art": "druck",
+   "neu": "Sie kommt näher",
+   "weil": 9
+  },
+  {
+   "t": 25.2,
+   "bild": "KARTE Welche Mama ist echt?",
+   "text": "",
+   "wer": "",
+   "art": "karte",
+   "neu": "",
+   "weil": 10,
+   "karte": true
+  },
+  {
+   "t": 28.7,
+   "bild": "Mama ruft an",
+   "text": "",
+   "wer": "",
+   "art": "wendung",
+   "neu": "Dritte Mama",
+   "weil": 10,
+   "antwort": [
+    "Welche Mama ist echt?"
+   ],
+   "frage": [
+    "Wer sind die beiden?"
+   ]
+  },
+  {
+   "t": 30.9,
+   "bild": "Handy, sie kommt näher",
+   "text": "Schatz, ich bin noch auf der Arbeit.",
+   "wer": "a",
+   "art": "enthuellung",
+   "neu": "Keine ist echt",
+   "weil": 12
+  },
+  {
+   "t": 35.5,
+   "bild": "Sie steht da",
+   "text": "",
+   "wer": "",
+   "art": "schreck",
+   "neu": "Sie steht direkt da",
+   "weil": 13,
+   "figur": "gross"
+  },
+  {
+   "t": 37.4,
+   "bild": "Flucht in den Schrank",
+   "text": "Versteckt euch! Im Schrank!",
+   "wer": "a",
+   "art": "flucht",
+   "neu": "Versteck",
+   "weil": 14
+  },
+  {
+   "t": 41.6,
+   "bild": "Mia im Schrank",
+   "text": "Ich hab Angst.",
+   "wer": "mia",
+   "art": "reaktion",
+   "neu": "",
+   "weil": 15,
+   "figur": "gross"
+  },
+  {
+   "t": 44.5,
+   "bild": "Küchen-Mama öffnet die Haustür",
+   "text": "",
+   "wer": "",
+   "art": "eskalation",
+   "neu": "Beide im Haus",
+   "weil": 15
+  },
+  {
+   "t": 48,
+   "bild": "Beide lächeln gleichzeitig",
+   "text": "",
+   "wer": "",
+   "art": "schreck",
+   "neu": "Sie gehören zusammen",
+   "weil": 17
+  },
+  {
+   "t": 49.9,
+   "bild": "Handy",
+   "text": "Seid ihr im Schrank?",
+   "wer": "a",
+   "art": "hinweis",
+   "neu": "Sie fragt nach dem Versteck",
+   "weil": 18
+  },
+  {
+   "t": 52.5,
+   "bild": "Köpfe drehen sich",
+   "text": "Gut.",
+   "wer": "a",
+   "art": "wendung",
+   "neu": "Der Anruf war eine Falle",
+   "weil": 19
+  },
+  {
+   "t": 55,
+   "bild": "Sie kommen",
+   "text": "WIR KOMMEN JETZT REIN.",
+   "wer": "w",
+   "art": "schreck",
+   "neu": "Angriff",
+   "weil": 20
+  },
+  {
+   "t": 57.4,
+   "bild": "KARTE Was würdest du tun?",
+   "text": "",
+   "wer": "",
+   "art": "karte",
+   "neu": "",
+   "weil": 21,
+   "karte": true
+  }
+ ]
+}
