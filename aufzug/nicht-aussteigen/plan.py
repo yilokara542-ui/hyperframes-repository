@@ -18,7 +18,7 @@ P = [  # Grenzen aus dem Klang bestimmt (Stille vor und nach jedem Satz), nicht 
  (33.99, 'frau', 13.60, 16.1, [('Danke …', 13.65), ('Sie haben mich gerettet.', 14.77)]),
  (39.14, 'frau', 16.96, 18.45, [('Schnell! Raus!', 17.0)]),
  (42.3, 'ls', 2.59, 3.33, [('Drei.', 2.64)]), (43.4, 'ls', 4.34, 5.14, [('Zwei.', 4.39)]), (44.5, 'ls', 6.25, 6.93, [('Eins.', 6.3)]),
- (47.4, 'frau', 20.45, 21.6, [('Einer muss raus.', 20.49)]),
+ (46.95, 'frau', 20.35, 22.58, [('Einer muss raus!', 21.15)]),
  (49.95, 'du', 20.48, 22.40, [('Nein! Nein!', 20.53)]),
  (52.8, 'du', 23.47, 24.40, [('Der Schal …', 23.52)]),
  (54.65, 'du', .00, 1.46, [('NICHT AUSSTEIGEN!', .04)]),
