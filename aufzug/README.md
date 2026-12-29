@@ -12,6 +12,7 @@ Kurzfilm (92 s, 1080×1920) in 3D-Ich-Perspektive, gerendert mit three.js in Hea
 | `schau.sh`, `fertig.sh` | Vorschaubogen; fertiges MP4 |
 | `ton/*.mp3` | Sprachaufnahmen (ElevenLabs) |
 | `nicht-aussteigen/` | zweites Video „Nicht aussteigen!“ mit eigenem Plan, Szene, Ton, Storyboard |
+| `teil-2/` | „Der 13. Stock – Teil 2“ mit eigenem Plan, Szene, Ton, Storyboard |
 | `messung.py` | Bewegung, Schnitte, Lautheit fremder Videos messen |
 
 Voraussetzungen: Node mit `playwright` und Chromium, ffmpeg, Python mit `numpy`, `scipy`, `scikit-image`, `pillow`.
