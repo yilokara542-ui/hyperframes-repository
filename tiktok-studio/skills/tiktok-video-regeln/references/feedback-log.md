@@ -6,6 +6,12 @@ Neueste Einträge oben. Format:
     - O-Ton: "..."
     - Regel: ... (dauerhaft | einmalig)
 
+## 2026-12-29 – Der 13. Stock / Nicht aussteigen! (Horror)
+- O-Ton: "Weniger unnötig erzählen. Mehr zeigen. Mehr handeln. Mehr Überraschungen. Mehr Eskalation."
+- Regel: eigenes Format mit `horror.md` (dauerhaft). Geschichte neu geschrieben statt gekürzt
+- O-Ton: "In Sekunde 47 ist ein soundeffekt der mir nicht gefällt entferne ihm aus dem ganzen Video"
+- Regel: kein ächzendes Seil-Geräusch in dieser Serie (dauerhaft)
+
 ## 2026-12-28 – Dein Hund will ein Hotel für Einbrecher (gilt für alle „Dein Hund will …“-Videos)
 - O-Ton: "wichtig das video sollte immer zwischen 70 bis 80 sekunden sein"
 - Regel: Jedes Video 70–80 s, 235–255 Wörter, automatisch geprüft (`config.yaml`, `regeln.py`) (dauerhaft). Ersetzt 62–75 s

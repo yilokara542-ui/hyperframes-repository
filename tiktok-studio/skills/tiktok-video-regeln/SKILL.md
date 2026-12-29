@@ -5,7 +5,7 @@ description: Alle Regeln für die TikTok-Videos des Nutzers im Format „Dein Hu
 
 # Video-Regeln
 
-**Zwei Formate.** THE CRAZY NEIGHBORHOOD (verrückte Nachbarschaft, Günther, Regina, Norbert …): **nur**
+**Drei Formate.** 3D-Cartoon-Horror in Ich-Perspektive (Aufzug-Serie): **nur** `references/horror.md` lesen und befolgen. THE CRAZY NEIGHBORHOOD (verrückte Nachbarschaft, Günther, Regina, Norbert …): **nur**
 `references/nachbarschaft.md` lesen und befolgen. Alles hier unten gilt für „Dein Hund will …“.
 
 Rangfolge bei Widerspruch: neuestes Nutzer-Feedback > ältere Nutzer-Vorgaben > Werte aus den Referenzen.
