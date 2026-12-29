@@ -37,8 +37,9 @@ stich(0, .20); leg(fx, 0, noise(.12, 200, 3000, r) * E(30, .12), .16)
 for t in np.arange(.15, 2.6, .46): hau(t, .10)
 for t in np.arange(4.1, 6.1, .46): hau(t, .09)
 for t in np.arange(.14, 1.5, .2855): leg(fx, t, noise(.05, 500, 4200, r) * E(70, .05), .10)                                          # Messer auf dem Brett
-leg(fx, 1.62, S(1318, .5) * E(12, .5), .03); stich(2.75, .10, 1.1); stich(6.35, .12, 1.2)
-for t in (8.1, 8.35, 8.6): leg(fx, t, noise(.12, 1500, 7000, r) * E(24, .12), .05)                                                     # Nusstüte raschelt
+leg(fx, 2.25, noise(.08, 900, 5000, r) * E(50, .08), .10); stich(2.75, .10, 1.1); stich(6.35, .12, 1.2)
+for i in range(9): leg(fx, 9.52 + i * .095, noise(.03, 700, 4200, r) * E(120, .03) + S(420, .03) * E(110, .03) * .5, .10)
+for t in (8.1, 8.35, 8.6, 9.05, 9.4, 9.7, 10.3): leg(fx, t, noise(.12, 1500, 7000, r) * E(24, .12), .05)                                                     # Nusstüte raschelt
 stich(13.05, .15); leg(fx, 13.05, S(61, .9) * E(4, .9), .22)
 for t in np.arange(14.7, 19.4, .52): hau(t, .16 + .08 * min(1, (t - 14.7) / 2))
 for t in np.arange(15.4, 17.2, .34): leg(fx, t, noise(.09, 150, 1900, r) * E(46, .09), .15)
@@ -48,13 +49,14 @@ for i, t in enumerate(np.arange(25.2, 28.4, .5)): leg(fx, t, S(1500 if i % 2 els
 for t in (28.72, 29.72): [leg(fx, t + d, (S(f, .16) + .4 * S(2 * f, .16)) * E(9, .16), .085) for d, f in ((0, 988), (.17, 1318), (.34, 1568), (.51, 1318))]; [leg(fx, t + d, np.sign(S(158, .3)) * fade(np.ones(len(t_(.3))), .02, .05), .035) for d in (0, .42)]
 leg(fx, 30.45, noise(.03, 900, 5000, r) * E(120, .03), .14); stich(35.32, .34); leg(fx, 35.35, S(52, 1.2) * E(3, 1.2), .30)
 for t in (36.75, 37.65): leg(fx, t, noise(.16, 700, 4200, r) * E(26, .16), .12); leg(fx, t + .12, S(410, .1) * E(40, .1), .06)            # Türklinke
-for t in np.arange(38.5, 39.8, .28): leg(fx, t, noise(.09, 150, 1900, r) * E(46, .09), .17)
-leg(fx, 37.55, fade(noise(.5, 300, 2200, r), .2, .2), .07); hau(40.38, .26); puls(40.8, 47.4, .95, .80, .20) if False else None
-for t in np.arange(42.75, 44.8, .42): leg(fx, t, noise(.10, 90, 1100, r) * E(40, .10), .15)
-leg(fx, 45.3, noise(.2, 500, 3800, r) * E(24, .2), .16); leg(fx, 45.55, fade(noise(.6, 120, 1500, r), .25, .25), .09)
+for t in np.arange(38.45, 39.8, .22): leg(fx, t, noise(.09, 150, 1900, r) * E(46, .09), .17)
+leg(fx, 38.1, noise(.05, 600, 4000, r) * E(90, .05), .14); leg(fx, 38.15, fade(noise(.5, 300, 2200, r), .2, .2), .08); hau(40.38, .26); puls(40.8, 47.4, .95, .80, .20) if False else None
+for t in np.r_[np.arange(42.5, 44.7, .413), 45.55, 45.95, 46.35, 46.75]: leg(fx, t, noise(.10, 90, 1100, r) * E(40, .10), .15)
+for t in np.arange(30.9, 34.9, .75): leg(fx, t, noise(.10, 90, 900, r) * E(40, .10), .10)
+leg(fx, 45.15, noise(.2, 500, 3800, r) * E(24, .2), .16); leg(fx, 45.42, fade(noise(.6, 120, 1500, r), .25, .25), .09)
 for t in np.arange(46.35, 47.4, .40): leg(fx, t, noise(.10, 90, 1300, r) * E(40, .10), .15)
 stich(48.1, .18, 1.15); leg(fx, 49.45, np.sign(S(158, .28)) * fade(np.ones(len(t_(.28))), .02, .05), .045); stich(52.65, .34)
-for t in (54.75, 55.75, 56.5): leg(fx, t, noise(.12, 60, 900, r) * E(30, .12), .20)
+for t in (54.85, 55.26, 55.68, 56.09, 56.5): leg(fx, t, noise(.12, 60, 900, r) * E(30, .12), .20)
 hau(56.72, .40); hau(56.95, .30); leg(fx, 57.36, S(46, 1.6) * E(3, 1.6) + noise(1.6, 28, 420, r)[:len(t_(1.6))] * E(5, 1.6), .5)
 for t in (6.2, 8.1, 10.3, 12.9, 14.6, 19.3, 21.4, 23.4, 28.85, 36.5, 40.1, 41.4, 43.1): wisch(t, .045)
 def puls(a, b, s0, s1, g):

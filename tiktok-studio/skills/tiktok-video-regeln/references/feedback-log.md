@@ -6,6 +6,10 @@ Neueste Einträge oben. Format:
     - O-Ton: "..."
     - Regel: ... (dauerhaft | einmalig)
 
+## 2026-12-29 – Zwei Mamas, Animation
+- O-Ton: "Korregiere nochmal genau die Animation achte auf jede Kleinigkeit das auch alles richtig und im Richtigen Moment gezeigt wird"
+- Regel: Vor jeder Abgabe das ganze Video mit mindestens 3 Bildern pro Sekunde ansehen (`sichtung.py`). Gegenstände werden sichtbar benutzt (Tür von Hand geöffnet, Zutaten fallen sichtbar), Beine und Arme bewegen sich beim Gehen, wichtige Details groß zeigen, Untertitel verdecken weder Gesicht noch Handytext (dauerhaft)
+
 ## 2026-12-29 – Zuschauerkurve „Der 13. Stock“, neues Video „Zwei Mamas“
 - O-Ton: "achte auf die analysie für das Video und den Anfang"
 - Regel: Anfang nach Messwerten planen, siehe Hook in `horror.md` (dauerhaft)

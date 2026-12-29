@@ -8,7 +8,8 @@ for k, c in F.items(): o += f"Style: {k},Montserrat ExtraBold,64,{c},&H0,&H00101
 o += "[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n"
 for t, k, _, a, b, T in P:
     for i, (s, w) in enumerate(T):
-        e = T[i + 1][1] if i + 1 < len(T) else b + .15; g = '\\fs92' if s == 'RAUS DA!' else '\\fs76' if s.isupper() else ''; o += f"Dialogue: 0,{z(max(0, t + w - a - .05))},{z(t + e - a - .05)},{k},,0,0,0,,{{\\pos(540,1350){g}}}{s}\n"
+        y = 1480 if 30 < t < 36 else 1000 if 37 < t < 40 or 49 < t < 54.5 else 1350                    # Handy und Gesichter frei lassen
+        e = T[i + 1][1] if i + 1 < len(T) else b + .15; g = '\\fs92' if s == 'RAUS DA!' else '\\fs76' if s.isupper() else ''; o += f"Dialogue: 0,{z(max(0, t + w - a - .05))},{z(t + e - a - .05)},{k},,0,0,0,,{{\\pos(540,{y}){g}}}{s}\n"
 (O / 'untertitel.ass').write_text(o)
 f = lambda s: ImageFont.truetype(str(O.parent / 'Montserrat-ExtraBold.ttf'), s); S = 2
 def karte(titel, wahl, unten=None, y0=430):

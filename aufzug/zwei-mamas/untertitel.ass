@@ -23,13 +23,13 @@ Dialogue: 0,0:00:13.50,0:00:14.47,k,,0,0,0,,{\pos(540,1350)}Ach ja.
 Dialogue: 0,0:00:16.40,0:00:18.36,d,,0,0,0,,{\pos(540,1350)}Schnell! Mach auf!
 Dialogue: 0,0:00:19.80,0:00:21.42,du,,0,0,0,,{\pos(540,1350)}Ihr Schlüssel hängt hier.
 Dialogue: 0,0:00:24.10,0:00:24.96,k,,0,0,0,,{\pos(540,1350)}Kommt ihr?
-Dialogue: 0,0:00:30.90,0:00:32.31,a,,0,0,0,,{\pos(540,1350)}Schatz, ich bin noch
-Dialogue: 0,0:00:32.31,0:00:33.48,a,,0,0,0,,{\pos(540,1350)}auf der Arbeit.
-Dialogue: 0,0:00:33.70,0:00:35.37,a,,0,0,0,,{\pos(540,1350)}Wer ist denn bei euch?
-Dialogue: 0,0:00:37.40,0:00:38.38,a,,0,0,0,,{\pos(540,1350)}Versteckt euch!
-Dialogue: 0,0:00:38.38,0:00:39.22,a,,0,0,0,,{\pos(540,1350)}Im Schrank!
+Dialogue: 0,0:00:30.90,0:00:32.31,a,,0,0,0,,{\pos(540,1480)}Schatz, ich bin noch
+Dialogue: 0,0:00:32.31,0:00:33.48,a,,0,0,0,,{\pos(540,1480)}auf der Arbeit.
+Dialogue: 0,0:00:33.70,0:00:35.37,a,,0,0,0,,{\pos(540,1480)}Wer ist denn bei euch?
+Dialogue: 0,0:00:37.40,0:00:38.38,a,,0,0,0,,{\pos(540,1000)}Versteckt euch!
+Dialogue: 0,0:00:38.38,0:00:39.22,a,,0,0,0,,{\pos(540,1000)}Im Schrank!
 Dialogue: 0,0:00:41.60,0:00:42.91,mia,,0,0,0,,{\pos(540,1350)}Ich hab Angst.
-Dialogue: 0,0:00:49.90,0:00:51.13,a,,0,0,0,,{\pos(540,1350)}Seid ihr im Schrank?
-Dialogue: 0,0:00:51.50,0:00:52.13,du,,0,0,0,,{\pos(540,1350)}Ja.
-Dialogue: 0,0:00:53.70,0:00:54.52,a,,0,0,0,,{\pos(540,1350)}Gut.
+Dialogue: 0,0:00:49.90,0:00:51.13,a,,0,0,0,,{\pos(540,1000)}Seid ihr im Schrank?
+Dialogue: 0,0:00:51.50,0:00:52.13,du,,0,0,0,,{\pos(540,1000)}Ja.
+Dialogue: 0,0:00:53.70,0:00:54.52,a,,0,0,0,,{\pos(540,1000)}Gut.
 Dialogue: 0,0:00:55.00,0:00:56.30,w,,0,0,0,,{\pos(540,1350)\fs76}WIR KOMMEN JETZT REIN.
