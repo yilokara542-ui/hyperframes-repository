@@ -6,6 +6,10 @@ Neueste Einträge oben. Format:
     - O-Ton: "..."
     - Regel: ... (dauerhaft | einmalig)
 
+## 2026-12-29 – Toni (erstes Video nach Story-System 2.0)
+- O-Ton: "Toni produzieren"
+- Vergleichswerte zum Prüfen nach dem Posten: „Zwei Mamas V2“ 61 % nach 3 s, 23,7 s im Schnitt, 16,75 % ganz. Ziel: über 70 % nach 3 s. Auswertung mit `aufzug/kurve.py` und `aufzug/toni/drehbuch.json`.
+
 ## 2026-12-29 – Statistik „Zwei Mamas V2“ und „Der 13. Stock, Teil 2“
 - O-Ton: "Wieso gehen diese Videos nicht viral? Was ist schlecht?" plus Prompt „Viral Storytelling System 2.0“
 - Regel: Messwerte und Drehbuch-Prüfung in `horror.md` (dauerhaft). Die frühere Vorgabe, Fortsetzungen mit der Entscheidungskarte zu beginnen, ist durch die Zahlen ersetzt.
