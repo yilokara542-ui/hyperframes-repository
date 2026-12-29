@@ -8,7 +8,7 @@ Weniger erzählen, mehr zeigen. Animationsstil, Figuren und visuelle Identität 
 - Kurzer Vorgeschmack auf später, ohne die Auflösung zu verraten.
 - Nie: Begrüßung, Erklärung, Vorstellung von Figuren, gewöhnlicher Alltag ohne Spannung.
 
-- Fortsetzung: sofort Handlung und Figur, ohne Vorwissen verständlich. Die Wahl des vorigen Teils steht höchstens als kleine Einblendung am Rand, nie als Karte im ersten Bild (Teil 2 mit 3 s Karte: 10,3 s im Schnitt, 10 % ganz).
+- Fortsetzung (Vorgabe des Nutzers): beginnt mit der Auswahl aus Teil 1, die gewählte Antwort leuchtet auf, dann baut das Video darauf auf. Die Karten liegen höchstens 2,5 s **über der laufenden Gefahr** (Gesichter bleiben frei, Stimme ab 0,0 s) und halten nie die Handlung an: Teil 2 von „Der 13. Stock“ hatte 3 s stehende Karte und nur 10,3 s im Schnitt.
 
 - Messwert „Der 13. Stock“ (338 Aufrufe): nach 3 s noch 38 %, danach nur langsamer Verlust, 7,7 % bis zum Ende. Ursache: 3,5 s nur Bedienfeld, kein Mensch, beruhigender Satz, schwacher Kontrast.
 - Deshalb Pflicht: eine Figur groß im ersten Bild, der stärkste Satz ab 0,0 s, der ganze Widerspruch in einem Bild, Helligkeitskontrast (Standardabweichung) über 45, eine Reaktion vor 2 s, Länge 60–70 s.
@@ -23,12 +23,12 @@ Weniger erzählen, mehr zeigen. Animationsstil, Figuren und visuelle Identität 
 
 ## Reihen
 - Eine Geschichte hat **höchstens zwei Teile** (Vorgabe des Nutzers). Teil 2 löst alles auf: keine neue Entscheidungskarte, klares Ende, Schlusskarte mit einer Frage an die Zuschauer. Im `drehbuch.json` `"abschluss": true` setzen.
-- Teil 2 zeigt das Schlussbild von Teil 1, wählt eine der beiden Antworten und ist auch ohne Teil 1 verständlich. Beweise aus Teil 1 wieder aufgreifen. Muster: `aufzug/zwei-mamas-2/`.
+- Teil 2 zeigt das Schlussbild von Teil 1 mit der Auswahl. Welche Antwort gewinnt, entscheidet der Nutzer; sonst nachfragen. Auch ohne Teil 1 verständlich. Beweise aus Teil 1 wieder aufgreifen. Muster: `aufzug/zwei-mamas-2b/`.
 - Musik wie in Teil 1.
 
 ## Messwerte aus dem eigenen Kanal (29.12.2026)
 „Zwei Mamas V2“, 667 Aufrufe nach 3 h, 23,7 s im Schnitt, 16,75 % ganz: 0–3 s 100 → 61 %, 3–6,5 s → 46 %, danach nur 1–2 % Verlust je Sekunde. Ausnahme: **Karte bei 25,2–28,7 s 33 → 24 %, 8,8 % je Sekunde.**
-- Karten nur ganz am Ende. Nie eine Pause, Frage oder Einblendung, die die Handlung anhält.
+- Karten nur ganz am Ende oder in den ersten 2,5 s einer Fortsetzung. Nie eine Pause, Frage oder Einblendung, die die Handlung anhält.
 - Hook: **ein Satz, eine Gefahr, eine Frage.** Alltag, den jeder kennt, plus etwas, das nicht stimmt. Zuschauer darf nichts entschlüsseln müssen (V2 hatte drei Rätsel zugleich).
 - Bis 6 s klar: Was ist die Gefahr, wen trifft sie, wen beschütze ich?
 - Hauptfrage bis zum Schluss offen halten. Wird eine Frage beantwortet, ist die nächste schon da.

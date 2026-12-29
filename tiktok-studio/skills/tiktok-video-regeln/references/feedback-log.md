@@ -6,6 +6,11 @@ Neueste Einträge oben. Format:
     - O-Ton: "..."
     - Regel: ... (dauerhaft | einmalig)
 
+## 2026-12-29 – Zwei Mamas Teil 2, erste Fassung (Tür zuhalten)
+- O-Ton: "Zeige am Anfang wieder die Auswahl und wähle dann das zweite und baue darauf das Video auf", "Benutze passende soundeffekte und achte auf die Animation das alles stimmt", "Mache die ersten Sekunden am besten sodass Leute dran bleiben"
+- Regel: Fortsetzungen beginnen wieder mit der Auswahl (dauerhaft, ersetzt die Regel „höchstens kleine Einblendung“). Lösung für die schwachen Zahlen: Karten nur 2,5 s und über laufender Handlung.
+- Nebenbei gefunden: Drehfehler in `puppe.js`, wenn sich eine Figur einmal ganz im Kreis dreht. `bewegung.js` misst jetzt die Drehgeschwindigkeit.
+
 ## 2026-12-29 – Hundert abgelehnt, Zwei Mamas Teil 2 bestellt
 - O-Ton: "Diese Versionen gefallen mir nicht" (Hundert, ohne Begründung), "Die Videos sollen erstmal höchstens 2 Teile haben", "Mache mir den kompletten Teil 2 für dieses Video" (Zwei Mamas V2)
 - Regel: höchstens zwei Teile, Teil 2 schließt ab (dauerhaft). Vorbild für Stil und Tempo bleibt Zwei Mamas V2.

@@ -1,0 +1,27 @@
+[Script Info]
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: w,Montserrat ExtraBold,70,&H005A5AFF,&H0,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,6,2,5,70,70,0,1
+Style: echt,Montserrat ExtraBold,70,&H00B9CFFF,&H0,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,6,2,5,70,70,0,1
+Style: mia,Montserrat ExtraBold,70,&H00C9A6FF,&H0,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,6,2,5,70,70,0,1
+Style: du,Montserrat ExtraBold,70,&H00FFFFFF,&H0,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,6,2,5,70,70,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.05,0:00:01.35,w,,0,0,0,,{\pos(540,560)}WIR KOMMEN JETZT REIN.
+Dialogue: 0,0:00:01.34,0:00:02.21,mia,,0,0,0,,{\pos(540,560)}Die Zwei!
+Dialogue: 0,0:00:02.21,0:00:03.31,mia,,0,0,0,,{\pos(540,560)}Wir rennen!
+Dialogue: 0,0:00:06.29,0:00:07.82,w,,0,0,0,,{\pos(540,1350)}Kommt, Kinder.
+Dialogue: 0,0:00:10.60,0:00:12.56,mia,,0,0,0,,{\pos(540,1350)}Sie machen mich nach.
+Dialogue: 0,0:00:13.56,0:00:14.91,du,,0,0,0,,{\pos(540,1350)}Da klopft jemand.
+Dialogue: 0,0:00:16.00,0:00:17.70,du,,0,0,0,,{\pos(540,1350)}Ihr Schlüssel hängt noch hier.
+Dialogue: 0,0:00:17.69,0:00:19.35,du,,0,0,0,,{\pos(540,1350)}Mama war nie weg!
+Dialogue: 0,0:00:20.88,0:00:22.87,du,,0,0,0,,{\pos(540,1350)}Mia, halt dir die Augen zu!
+Dialogue: 0,0:00:33.20,0:00:35.06,echt,,0,0,0,,{\pos(540,1350)}Hat Mia Nüsse gegessen?
+Dialogue: 0,0:00:35.70,0:00:37.03,mia,,0,0,0,,{\pos(540,1350)}MAMA!
+Dialogue: 0,0:00:38.99,0:00:40.73,du,,0,0,0,,{\pos(540,1350)}Mia! Geh rückwärts!
+Dialogue: 0,0:00:51.30,0:00:52.45,mia,,0,0,0,,{\pos(540,1350)}Sind sie weg?
+Dialogue: 0,0:00:52.80,0:00:54.75,echt,,0,0,0,,{\pos(540,1350)}Ja. Sie sind weg.
+Dialogue: 0,0:00:57.66,0:00:59.02,echt,,0,0,0,,{\pos(540,1350)}Was machst du da?
+Dialogue: 0,0:01:00.28,0:01:01.53,mia,,0,0,0,,{\pos(540,1350)}Nur ein Test.

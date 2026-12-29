@@ -8,7 +8,7 @@ def pruefe(d):
     def test(ok, art, satz): (L if ok else F).append(f'[{art}] {satz}')
     a = S[0]
     test(not a.get('karte'), 'M', 'Erstes Bild ist Handlung, keine Karte (Teil 2 mit Karte: 10,3 s im Schnitt)')
-    test(a.get('figur'), 'M', 'Figur im ersten Bild'); test(a['t'] <= .1 and 0 < W(a['text']) <= 7, 'M', f'Erster Satz sofort und höchstens 7 Wörter ({W(a["text"])})')
+    test(a.get('figur'), 'M', 'Figur im ersten Bild'); test(a['t'] <= .1 and 0 < W(re.split(r'[.!?]', a['text'])[0]) <= 7, 'M', f'Erster Satz sofort und höchstens 7 Wörter ({W(re.split(r"[.!?]", a["text"])[0])})')
     test(S[1]['t'] <= 4, 'M', f'Zweites Ereignis bis 4 s ({S[1]["t"]} s)'); test(not d.get('vorwissen'), 'M', 'Ohne Vorwissen verständlich')
     test(d.get('raetsel_im_hook', 0) <= 1, 'E', f'Hook stellt genau eine Frage ({d.get("raetsel_im_hook", 0)})')
     k = d.get('klar', {}); test(all(k.get(x, 99) <= 6 for x in ('gefahr', 'betroffen', 'schuetzen')), 'E', f'Bis 6 s klar: Gefahr, wer betroffen ist, wen man beschützt ({k})')

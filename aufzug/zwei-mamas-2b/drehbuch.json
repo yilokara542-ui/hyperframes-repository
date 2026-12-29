@@ -1,0 +1,224 @@
+{
+ "titel": "Zwei Mamas, Teil 2: Rausrennen",
+ "ende": 66.0,
+ "raetsel_im_hook": 1,
+ "figuren": 4,
+ "klar": {
+  "gefahr": 0,
+  "betroffen": 0,
+  "schuetzen": 1
+ },
+ "hauptfrage": "Ist sie wirklich die Echte?",
+ "abschluss": true,
+ "szenen": [
+  {
+   "t": 0,
+   "ort": "Kleiderschrank",
+   "bild": "Zwei gleiche Mamas rütteln an der Schranktür, darüber die Auswahl aus Teil 1. Mia wählt die Zwei, die Karte leuchtet auf.",
+   "text": "Wir kommen jetzt rein. Die Zwei! Wir rennen!",
+   "wer": "w",
+   "art": "gefahr",
+   "neu": "Wir müssen raus",
+   "weil": null,
+   "figur": "gross",
+   "frage": [
+    "Kommen wir raus?"
+   ]
+  },
+  {
+   "t": 2.5,
+   "ort": "Flur",
+   "bild": "Wir stoßen die Tür auf, beide prallen zurück, wir rennen zur Haustür.",
+   "text": "",
+   "wer": "",
+   "art": "entscheidung",
+   "neu": "Der Weg ist frei",
+   "weil": 0,
+   "weg": "Sprung aus dem Schrank"
+  },
+  {
+   "t": 4.8,
+   "ort": "Flur",
+   "bild": "Wir drehen uns um. Beide sind direkt hinter Mia und strecken die Arme aus.",
+   "text": "Kommt, Kinder.",
+   "wer": "w",
+   "art": "schreck",
+   "neu": "Sie sind genauso schnell",
+   "weil": 1
+  },
+  {
+   "t": 8.7,
+   "ort": "Flur",
+   "bild": "Mia hebt die Hand, beide heben die Hand.",
+   "text": "Sie machen mich nach.",
+   "wer": "mia",
+   "art": "regel",
+   "neu": "Wenn Mia rennt, rennen sie auch",
+   "weil": 2,
+   "antwort": [
+    "Kommen wir raus?"
+   ],
+   "frage": [
+    "Wie werden wir sie los?"
+   ]
+  },
+  {
+   "t": 12.8,
+   "ort": "Flur",
+   "bild": "Es klopft im Boden, die Schlüssel am Brett wackeln.",
+   "text": "Da klopft jemand.",
+   "wer": "du",
+   "art": "raetsel",
+   "neu": "Jemand ist im Keller",
+   "weil": 3,
+   "frage": [
+    "Wer klopft?"
+   ]
+  },
+  {
+   "t": 16.0,
+   "ort": "Flur",
+   "bild": "Am Brett hängen MAMA und KELLER.",
+   "text": "Ihr Schlüssel hängt noch hier. Mama war nie weg!",
+   "wer": "du",
+   "art": "wendung",
+   "neu": "Wir müssen zurück ins Haus",
+   "weil": 4
+  },
+  {
+   "t": 20.0,
+   "ort": "Flur",
+   "bild": "Wir nehmen den Kellerschlüssel. Mia hält sich die Augen zu, beide auch.",
+   "text": "Mia, halt dir die Augen zu!",
+   "wer": "du",
+   "art": "entscheidung",
+   "neu": "So sehen sie nichts",
+   "weil": 5
+  },
+  {
+   "t": 23.3,
+   "ort": "Flur",
+   "bild": "Wir schleichen ganz dicht an ihnen vorbei.",
+   "text": "",
+   "wer": "",
+   "art": "druck",
+   "neu": "Ein falscher Schritt",
+   "weil": 6
+  },
+  {
+   "t": 28.0,
+   "ort": "Flur",
+   "bild": "Teppich zurück, Schlüssel ins Schloss.",
+   "text": "",
+   "wer": "",
+   "art": "konsequenz",
+   "neu": "Eine Luke",
+   "weil": 7
+  },
+  {
+   "t": 30.9,
+   "ort": "Flur",
+   "bild": "Die Luke wird von unten aufgedrückt. Mama stützt sich auf den Rand.",
+   "text": "Hat Mia Nüsse gegessen?",
+   "wer": "echt",
+   "art": "wendung",
+   "neu": "Nur die echte weiß von den Nüssen",
+   "weil": 8,
+   "figur": "gross",
+   "antwort": [
+    "Wer klopft?"
+   ],
+   "frage": [
+    "Ist sie wirklich die Echte?"
+   ]
+  },
+  {
+   "t": 35.7,
+   "ort": "Flur",
+   "bild": "Mia nimmt die Hände herunter. Dadurch sehen auch die falschen wieder und gehen auf sie zu.",
+   "text": "Mama!",
+   "wer": "mia",
+   "art": "gefahr",
+   "neu": "Mia ist in Gefahr",
+   "weil": 9
+  },
+  {
+   "t": 39.0,
+   "ort": "Flur",
+   "bild": "Mia geht rückwärts in den Regen. Beide gehen rückwärts, Schritt für Schritt auf die offene Luke zu.",
+   "text": "Mia! Geh rückwärts!",
+   "wer": "du",
+   "art": "entscheidung",
+   "neu": "Ihr Trick gegen sie",
+   "weil": 10
+  },
+  {
+   "t": 44.5,
+   "ort": "Flur",
+   "bild": "Beide fallen rückwärts in den Keller.",
+   "text": "",
+   "wer": "",
+   "art": "wendung",
+   "neu": "Sie sind weg",
+   "weil": 11,
+   "antwort": [
+    "Wie werden wir sie los?"
+   ]
+  },
+  {
+   "t": 47.3,
+   "ort": "Flur",
+   "bild": "Mama wirft die Luke zu, wir schließen ab, Mia rennt zu ihr.",
+   "text": "",
+   "wer": "",
+   "art": "konsequenz",
+   "neu": "Eingesperrt",
+   "weil": 12
+  },
+  {
+   "t": 51.3,
+   "ort": "Flur",
+   "bild": "Mia sieht Mama an.",
+   "text": "Sind sie weg? Ja. Sie sind weg.",
+   "wer": "mia",
+   "art": "aufloesung",
+   "neu": "Ruhe",
+   "weil": 13
+  },
+  {
+   "t": 55.5,
+   "ort": "Flur",
+   "bild": "Mia hebt langsam die Hand. Mama hebt sie nicht.",
+   "text": "Was machst du da?",
+   "wer": "echt",
+   "art": "frage",
+   "neu": "Mia prüft sie",
+   "weil": 14,
+   "figur": "mittel"
+  },
+  {
+   "t": 59.3,
+   "ort": "Flur",
+   "bild": "Mia lacht, Umarmung.",
+   "text": "Nur ein Test.",
+   "wer": "mia",
+   "art": "aufloesung",
+   "neu": "Sie ist echt",
+   "weil": 15,
+   "antwort": [
+    "Ist sie wirklich die Echte?"
+   ]
+  },
+  {
+   "t": 63.4,
+   "ort": "Flur",
+   "bild": "KARTE Ende. Hättest du die echte Mama erkannt?",
+   "text": "",
+   "wer": "",
+   "art": "karte",
+   "neu": "",
+   "weil": 16,
+   "karte": true
+  }
+ ]
+}
