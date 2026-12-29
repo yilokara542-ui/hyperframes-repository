@@ -6,6 +6,10 @@ Neueste Einträge oben. Format:
     - O-Ton: "..."
     - Regel: ... (dauerhaft | einmalig)
 
+## 2026-12-29 – Zuschauerkurve „Der 13. Stock“, neues Video „Zwei Mamas“
+- O-Ton: "achte auf die analysie für das Video und den Anfang"
+- Regel: Anfang nach Messwerten planen, siehe Hook in `horror.md` (dauerhaft)
+
 ## 2026-12-29 – Der 13. Stock, Teil 2 (Horror)
 - O-Ton: "füge am Anfang noch die zwei Entscheidungen ein und wähle dann drin bleiben damit die Zuschauer genau wissen was passiert"
 - Regel: Fortsetzungen beginnen mit der Entscheidungskarte des vorigen Teils, die gewählte Antwort leuchtet auf (rund 3 s), dann sofort die Handlung (dauerhaft)

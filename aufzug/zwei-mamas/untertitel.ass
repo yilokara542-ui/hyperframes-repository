@@ -1,0 +1,35 @@
+[Script Info]
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: k,Montserrat ExtraBold,64,&H00B9CFFF,&H0,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,6,2,5,70,70,0,1
+Style: d,Montserrat ExtraBold,64,&H00FFD8A8,&H0,&H00101010,&H80000000,0,-1,0,0,100,100,0,0,1,6,2,5,70,70,0,1
+Style: a,Montserrat ExtraBold,64,&H004FC0FF,&H0,&H00101010,&H80000000,0,-1,0,0,100,100,0,0,1,6,2,5,70,70,0,1
+Style: w,Montserrat ExtraBold,64,&H005A5AFF,&H0,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,6,2,5,70,70,0,1
+Style: mia,Montserrat ExtraBold,64,&H00C9A6FF,&H0,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,6,2,5,70,70,0,1
+Style: du,Montserrat ExtraBold,64,&H00FFFFFF,&H0,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,6,2,5,70,70,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.00,d,,0,0,0,,{\pos(540,1350)\fs92}RAUS DA!
+Dialogue: 0,0:00:01.00,0:00:02.75,d,,0,0,0,,{\pos(540,1350)}Das ist nicht eure Mutter!
+Dialogue: 0,0:00:02.90,0:00:04.15,k,,0,0,0,,{\pos(540,1350)}Wer ist denn da dran?
+Dialogue: 0,0:00:04.30,0:00:06.27,d,,0,0,0,,{\pos(540,1350)}Ich steh vor der Tür!
+Dialogue: 0,0:00:06.50,0:00:08.07,mia,,0,0,0,,{\pos(540,1350)}Zwei Mamas?
+Dialogue: 0,0:00:08.50,0:00:10.39,k,,0,0,0,,{\pos(540,1350)}Kommt, Kuchen essen!
+Dialogue: 0,0:00:10.60,0:00:11.84,mia,,0,0,0,,{\pos(540,1350)}Aber ich darf
+Dialogue: 0,0:00:11.84,0:00:12.90,mia,,0,0,0,,{\pos(540,1350)}keine Nüsse.
+Dialogue: 0,0:00:13.50,0:00:14.47,k,,0,0,0,,{\pos(540,1350)}Ach ja.
+Dialogue: 0,0:00:16.40,0:00:18.36,d,,0,0,0,,{\pos(540,1350)}Schnell! Mach auf!
+Dialogue: 0,0:00:19.80,0:00:21.42,du,,0,0,0,,{\pos(540,1350)}Ihr Schlüssel hängt hier.
+Dialogue: 0,0:00:24.10,0:00:24.96,k,,0,0,0,,{\pos(540,1350)}Kommt ihr?
+Dialogue: 0,0:00:30.90,0:00:32.31,a,,0,0,0,,{\pos(540,1350)}Schatz, ich bin noch
+Dialogue: 0,0:00:32.31,0:00:33.48,a,,0,0,0,,{\pos(540,1350)}auf der Arbeit.
+Dialogue: 0,0:00:33.70,0:00:35.37,a,,0,0,0,,{\pos(540,1350)}Wer ist denn bei euch?
+Dialogue: 0,0:00:37.40,0:00:38.38,a,,0,0,0,,{\pos(540,1350)}Versteckt euch!
+Dialogue: 0,0:00:38.38,0:00:39.22,a,,0,0,0,,{\pos(540,1350)}Im Schrank!
+Dialogue: 0,0:00:41.60,0:00:42.91,mia,,0,0,0,,{\pos(540,1350)}Ich hab Angst.
+Dialogue: 0,0:00:49.90,0:00:51.13,a,,0,0,0,,{\pos(540,1350)}Seid ihr im Schrank?
+Dialogue: 0,0:00:51.50,0:00:52.13,du,,0,0,0,,{\pos(540,1350)}Ja.
+Dialogue: 0,0:00:53.70,0:00:54.52,a,,0,0,0,,{\pos(540,1350)}Gut.
+Dialogue: 0,0:00:55.00,0:00:56.30,w,,0,0,0,,{\pos(540,1350)\fs76}WIR KOMMEN JETZT REIN.

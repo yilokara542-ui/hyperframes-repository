@@ -78,3 +78,18 @@ for x0, L, w, ph in ((-.030, .44, .038, 0.), (.034, .33, .034, 1.7)):
     [f.plus(K(p, q, w * (.72 + .28 * i / 14), w * (.72 + .28 * (i + 1) / 14), (1, 1, .42)), .008) for i, (p, q) in enumerate(zip(P, P[1:]))]
 f.d += .0022 * np.sin(f.P[..., 0] * 210 + 9 * np.sin(f.P[..., 1] * 7)) * np.clip(-f.P[..., 1] / .06, 0, 1)
 f.netz('schal_hand', .7)
+# Mama: schulterlanges, welliges Haar mit Seitenscheitel; Schürze als Schale vor dem Kleid
+f = Feld((-.19, -.27, -.19), (.19, .18, .16), .0048); K = f.kap
+f.plus(K((0, .046, -.016), (0, .030, -.014), .121, .119, (.97, 1.06, 1.03)))
+for a in np.linspace(-2.25, 2.25, 25):
+    y = np.linspace(.03, -.205 - .015 * np.cos(a * 4), 8); w = 1 + .22 * np.clip((.03 - y) / .22, 0, 1) + .05 * np.sin(y * 42 + a * 3); P = np.c_[np.sin(a) * .098 * w, y, -np.cos(a) * .098 * w - .018]
+    [f.plus(K(p, q, .025, .022), .018) for p, q in zip(P, P[1:])]
+f.minus(K((0, -.03, .11), (0, -.22, .13), .076, .098, (1.0, 1, 1.35)), .012); f.minus(K((0, -.13, -.01), (0, -.29, -.01), .070, .078), .015)
+for s, n in ((1, 7), (-1, 5)):
+    for w in np.linspace(0, 1, n):
+        u = np.linspace(0, 1, 8); x = -.035 + s * u ** .75 * ((.128 if s > 0 else .066) + .012 * w) ; y = .128 - .010 * w - u ** 1.9 * (.085 + .075 * w); z = np.sqrt(np.maximum(0, .108 ** 2 - (x * .90) ** 2 - np.maximum(0, y - .03) ** 2)) - .012 - .010 * w
+        P = np.c_[x, y, z]; [f.plus(K(p, q, .0145 - .004 * u[i], .0145 - .004 * u[i + 1]), .008) for i, (p, q) in enumerate(zip(P, P[1:]))]
+ang = np.arctan2(f.P[..., 0], f.P[..., 2] + .018); f.d += .0024 * np.sin(ang * 30 + 5 * np.sin(f.P[..., 1] * 22)) * np.clip((.13 - f.P[..., 1]) / .05, 0, 1); f.netz('haar_mama')
+f = Feld((-.30, .48, -.02), (.30, 1.36, .30), .0085); K = f.kap
+f.plus(K((0, 1.30, -.01), (0, .98, .0), .150, .140, (1.12, 1, .80))); f.plus(K((0, .98, 0), (0, .46, .01), .150, .205, (1.05, 1, .84)), .08); innen = f.d.copy(); X, Y, Z = f.P[..., 0], f.P[..., 1], f.P[..., 2]
+breit = np.where(Y > 1.0, .088, .088 + (1.0 - Y) * .22); f.d = np.maximum.reduce([innen - .026, -(innen - .006), np.abs(X) - breit, Y - 1.27, .56 - Y, .03 - Z]); f.netz('schuerze', 1.3)
