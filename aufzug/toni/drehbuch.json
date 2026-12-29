@@ -1,6 +1,6 @@
 {
  "titel": "Toni",
- "ende": 64.0,
+ "ende": 64.4,
  "raetsel_im_hook": 1,
  "klar": {
   "gefahr": 0,
@@ -33,7 +33,7 @@
   },
   {
    "t": 2.2,
-   "bild": "Der Mann dreht den Kopf direkt in die Kamera und legt den Finger auf die Lippen.",
+   "bild": "Das Bild springt nah heran: Der Mann schaut direkt in die Kamera und legt den Finger auf die Lippen.",
    "text": "",
    "wer": "",
    "art": "schreck",
@@ -114,7 +114,7 @@
   },
   {
    "t": 25.4,
-   "bild": "Auf dem Bild kommt hinter uns langsam eine Hand unter dem Bett hervor. Totenstille.",
+   "bild": "Das Babyfon piept: BEWEGUNG! Das Bild zoomt hinter uns, eine Frau kriecht unter dem Bett hervor. Totenstille.",
    "text": "",
    "wer": "",
    "art": "schreck",
@@ -216,7 +216,7 @@
   },
   {
    "t": 53.6,
-   "bild": "Die Frau lächelt. In ihrer Hand hinter dem Rücken: Mamas Haustürschlüssel, der Anhänger nass vom Regen.",
+   "bild": "Die Frau lächelt. In ihrer Hand Mamas Schlüssel, sie versteckt ihn schnell hinter dem Rücken.",
    "text": "",
    "wer": "",
    "art": "wendung",
@@ -227,14 +227,14 @@
   {
    "t": 56.4,
    "bild": "Das Licht geht aus. Zwei Hände strecken sich uns entgegen, eine von links, eine von rechts.",
-   "text": "Kommt zu mir.",
-   "wer": "beide",
+   "text": "Kommt zu mir. Nein! Zu mir!",
+   "wer": "mann, dann frau",
    "art": "gefahr",
    "neu": "Jetzt entscheiden",
    "weil": 18
   },
   {
-   "t": 58.8,
+   "t": 59.6,
    "bild": "KARTE Wem glaubst du? 1 Dem Mann mit Ben, 2 Der Frau unterm Bett",
    "text": "",
    "wer": "",

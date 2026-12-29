@@ -1,0 +1,31 @@
+[Script Info]
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: mia,Montserrat ExtraBold,70,&H00C9A6FF,&H0,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,6,2,5,70,70,0,1
+Style: du,Montserrat ExtraBold,70,&H00FFFFFF,&H0,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,6,2,5,70,70,0,1
+Style: mann,Montserrat ExtraBold,70,&H009FE0B0,&H0,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,6,2,5,70,70,0,1
+Style: bab,Montserrat ExtraBold,70,&H00D8F0A0,&H0,&H00101010,&H80000000,0,-1,0,0,100,100,0,0,1,6,2,5,70,70,0,1
+Style: frau,Montserrat ExtraBold,70,&H0060B4FF,&H0,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,6,2,5,70,70,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.80,mia,,0,0,0,,{\pos(540,640)\fs88}Da steht jemand
+Dialogue: 0,0:00:00.80,0:00:01.96,mia,,0,0,0,,{\pos(540,640)\fs88}an Bens Bett!
+Dialogue: 0,0:00:03.94,0:00:05.44,du,,0,0,0,,{\pos(540,1350)}Mama ist arbeiten.
+Dialogue: 0,0:00:05.44,0:00:06.51,du,,0,0,0,,{\pos(540,1350)}Wir sind allein.
+Dialogue: 0,0:00:08.55,0:00:09.74,mia,,0,0,0,,{\pos(540,1350)}Abgeschlossen!
+Dialogue: 0,0:00:10.89,0:00:12.27,mia,,0,0,0,,{\pos(540,640)}Er nimmt ihn mit!
+Dialogue: 0,0:00:17.90,0:00:18.57,mia,,0,0,0,,{\pos(540,1350)}Ben?
+Dialogue: 0,0:00:20.31,0:00:21.59,bab,,0,0,0,,{\pos(540,640)}Raus aus dem Zimmer.
+Dialogue: 0,0:00:21.59,0:00:22.38,bab,,0,0,0,,{\pos(540,640)}Sofort.
+Dialogue: 0,0:00:29.00,0:00:30.22,mia,,0,0,0,,{\pos(540,1290)\fs88}LASS LOS!
+Dialogue: 0,0:00:35.19,0:00:36.81,mann,,0,0,0,,{\pos(540,1350)}Ich hab sie eingesperrt.
+Dialogue: 0,0:00:36.81,0:00:37.49,mann,,0,0,0,,{\pos(540,1350)}Kommt!
+Dialogue: 0,0:00:38.99,0:00:40.03,frau,,0,0,0,,{\pos(540,1350)}Nein!
+Dialogue: 0,0:00:40.03,0:00:41.96,frau,,0,0,0,,{\pos(540,1350)}Ich hab mich vor ihm versteckt!
+Dialogue: 0,0:00:46.40,0:00:47.46,mann,,0,0,0,,{\pos(540,1350)}Ich bin Toni.
+Dialogue: 0,0:00:48.60,0:00:50.03,frau,,0,0,0,,{\pos(540,1350)}ICH bin Toni!
+Dialogue: 0,0:00:56.70,0:00:57.63,mann,,0,0,0,,{\pos(540,1350)}Kommt zu mir.
+Dialogue: 0,0:00:57.80,0:00:58.58,frau,,0,0,0,,{\pos(540,1350)}Nein!
+Dialogue: 0,0:00:58.58,0:00:59.44,frau,,0,0,0,,{\pos(540,1350)}Zu mir!

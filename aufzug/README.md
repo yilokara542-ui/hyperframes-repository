@@ -17,7 +17,7 @@ Kurzfilm (92 s, 1080×1920) in 3D-Ich-Perspektive, gerendert mit three.js in Hea
 | `zwei-mamas-test/` | Verworfene Testversion (Nutzer wählte V2): hell, lustiger, mit Schnitten und Musik (`regie.js`, `bau_szene.py`) |
 | `drehbuch.py` | prüft `<name>/drehbuch.json` vor dem Rendern (Hook, offene Fragen, Karten, Ursache und Folge) |
 | `kurve.py` | liest die Zuschauerkurve aus einem TikTok-Screenshot, Verlust je Szene |
-| `toni/` | Drehbuch „Toni“ (noch nicht gerendert) |
+| `toni/` | „Toni“ (Babyfon, wer ist der Babysitter?) mit eigener Kulisse (`welt.js`, `regie.js`) |
 | `messung.py` | Bewegung, Schnitte, Lautheit fremder Videos messen |
 
 Voraussetzungen: Node mit `playwright` und Chromium, ffmpeg, Python mit `numpy`, `scipy`, `scikit-image`, `pillow`.
