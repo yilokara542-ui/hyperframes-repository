@@ -9,7 +9,7 @@ laut = lambda x: np.sqrt(np.mean(x[np.abs(x) > .25 * np.abs(x).max()] ** 2)); r 
 def hall(sek, ab): t = np.arange(int(sek * SR)) / SR; k = band(r.normal(size=len(t)) * np.exp(-t * ab), 200, 5000); return k / np.sqrt((k ** 2).sum())
 eng, flur = hall(.15, 38), hall(.75, 8.5); A = {k: lade(O / f'ton/{k}.wav') for k in {p[2] for p in P}}; st = np.zeros(N)
 def leg(b, t, x): i = int(t * SR); n = min(len(x), N - i); b[i:i + n] += x[:n]
-LAUT = {6.6: 1.05, 9.8: 1.1, 22.4: 1.15, 30.4: 1.2, 38.4: 1.3, 49.9: 1.1, 67.1: 1.0, 68.4: 1.0}
+LAUT = {6.6: 1.05, 9.5: 1.1, 22.4: 1.15, 30.4: 1.2, 38.4: 1.3, 49.9: 1.1, 67.1: 1.0, 68.4: 1.0}
 for t, rolle, k, a, b, _ in P:
     x = blende(A[k][int(a * SR):int(b * SR)], .012 if t < .2 else .02, .05); x *= .115 * LAUT.get(t, 1.1) / laut(x); leg(st, t, x); im = rolle == 'junge' and t < 20; k2 = eng if im or rolle == 'du' else flur; n = len(x) + len(k2); leg(st, t, np.fft.irfft(np.fft.rfft(x, n) * np.fft.rfft(k2, n), n) * (.10 if im else .22 if rolle == 'mann' and t < 40 else .13))
 # ---------------- Handlungsgeräusche, jeder Fußaufsatz aus der Bewegungssimulation
@@ -36,7 +36,7 @@ for t, _, _, a, b, _ in P: rede[int(t * SR):int((t + b - a) * SR)] = True
 k = 5 * SR; c = np.cumsum(np.r_[np.zeros(k // 2), m ** 2, np.zeros(k // 2 + 1)]); e = np.sqrt((c[k:k + N] - c[:N]) / k) + 1e-6; m *= (q(m) / np.maximum(e, .4 * q(m))) ** .5; m -= .35 * band(m, 1000, 3400); m *= q(st[rede]) / q(m[rede]) * db(-9)
 bs, bm = band(st, 300, 3400), band(m, 300, 3400); g = np.full(N, 2.15)
 for t, _, _, a, b, _ in P: i, j = int(t * SR), int((t + b - a) * SR); z = min(1.0, q(bs[i:j]) / q(bm[i:j]) * db(-10.5), q(st[i:j]) / q(m[i:j]) * db(-8.5)); s = h(t - .35, t) * (1 - h(t + b - a, t + b - a + .6)); g = np.minimum(g, 2.15 - (2.15 - z) * s)
-for a, b, v in ((8.6, 9.7, .45), (37.7, 43.6, .16), (66.0, ENDE, .35)): g *= 1 - (1 - v) * h(a, a + .9) * (1 - h(b, b + 1.6))                                   # Musik tritt zurück, wenn der Zähler bei hundert ist
+for a, b, v in ((8.1, 9.4, .45), (37.7, 43.6, .16), (66.0, ENDE, .35)): g *= 1 - (1 - v) * h(a, a + .9) * (1 - h(b, b + 1.6))                                   # Musik tritt zurück, wenn der Zähler bei hundert ist
 g *= 1 - h(ENDE - 1.2, ENDE); duck = np.clip(np.convolve(np.abs(st[::480]), np.ones(12) / 12, 'same') / .05, 0, 1); fx = K.spur * (1 - .30 * np.interp(u, np.arange(len(duck)) / 100, duck)); mu = m * g
 for name, x in (('mix', st + fx + raum + mu), ('mix_ohne', st + fx + raum)): x = np.tanh(x * 1.5) / 1.5; write_wav(O / f'ton/{name}.wav', blende(x * min(1, .9 / np.abs(x).max()), .002, .1))
 print('Stimme zu Musik / zu Geräusch (dB, Sprachbereich):', [(t, round(20 * np.log10(q(bs[int(t * SR):int((t + b - a) * SR)]) / q(band(mu[int(t * SR):int((t + b - a) * SR)], 300, 3400)))), round(20 * np.log10(q(st[int(t * SR):int((t + b - a) * SR)]) / q(fx[int(t * SR):int((t + b - a) * SR)] + 1e-7)))) for t, _, _, a, b, _ in P])

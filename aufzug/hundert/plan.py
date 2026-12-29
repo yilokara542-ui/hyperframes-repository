@@ -6,7 +6,7 @@ P = [
  (0.10, 'junge', 'junge', .03, 2.24, [('Such dir ein', .08), ('anderes Versteck.', 1.02)]),
  (3.55, 'mia', 'mia', .02, 1.72, [('Zehn! Ich komme!', .06)]),
  (6.60, 'junge', 'junge', 3.45, 5.04, [('Er sucht mich auch.', 3.50)]),
- (9.80, 'mann', 'mann', .06, 1.92, [('Siebenundneunzig.', .10)]),
+ (9.50, 'mann', 'mann', .06, 1.92, [('Siebenundneunzig.', .10)]),
  (13.60, 'junge', 'junge', 6.21, 11.02, [('Bei hundert', 6.26), ('dreht er sich um.', 7.02), ('Und wen er findet,', 8.70), ('der muss zählen.', 10.02)]),
  (18.90, 'mia', 'mia', 3.12, 5.12, [('Wo bist du denn?', 3.17)]),
  (22.40, 'mann', 'mann', 3.10, 4.74, [('Achtundneunzig.', 3.14)]),
