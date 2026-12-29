@@ -6,6 +6,8 @@ P = [
  (0.00, 'mia', 'mia', .03, 3.24, [('ZWEI MAMAS!', .08), ('Und keine ist unsere!', 1.56)]),
  (3.70, 'w', 'mama', .14, 1.56, [('Macht auf.', .19)]),
  (10.2, 'mia', 'mia', 4.22, 6.08, [('Sie machen mich nach.', 4.27)]),
+ (12.9, 'du', 'du2', .05, 1.92, [('Mia, halt dir die Augen zu!', .08)]),
+ (21.85, 'du', 'du2', 3.52, 4.78, [('Da klopft jemand.', 3.58)]),
  (25.6, 'du', 'du', .06, 1.66, [('Ihr Schlüssel hängt noch hier.', .11)]),
  (27.4, 'du', 'du', 1.71, 3.26, [('Mama war nie weg!', 1.75)]),
  (40.2, 'echt', 'mama', 5.26, 7.62, [('Mia!', 5.30), ('Hast du Nüsse gegessen?', 6.18)]),

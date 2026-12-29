@@ -7,9 +7,9 @@ Abschluss der Geschichte (höchstens zwei Teile). Gewählt: Tür zuhalten. Regel
 | 0 | Zwei gleiche Mamas drücken von außen gegen die Schranktür, wir halten zu. | Zwei Mamas! Und keine ist unsere! |
 | 3.7 | Sie rütteln und reißen die Tür auf. | Macht auf. |
 | 6.9 | Mia hält sich vor Schreck den Mund zu, beide tun dasselbe. Mia hebt die Hand, eine Mama hebt die Hand. | Sie machen mich nach. |
-| 12.7 | Mia geht zurück und hält sich die Augen zu. Beide gehen zurück und halten sich die Augen zu. |  |
+| 12.7 | Mia geht zurück und hält sich die Augen zu. Beide gehen zurück und halten sich die Augen zu. | Mia, halt dir die Augen zu! |
 | 16.2 | Wir schleichen an den beiden vorbei. |  |
-| 20.9 | Es klopft unter dem Teppich. |  |
+| 20.9 | Es klopft unter dem Teppich. | Da klopft jemand. |
 | 25.5 | Am Brett hängen die Schlüssel MAMA und KELLER. | Ihr Schlüssel hängt noch hier. Mama war nie weg! |
 | 29.7 | Wir nehmen den Kellerschlüssel und schlagen den Teppich zurück. |  |
 | 36.5 | Das Schloss klickt, die Luke wird von unten aufgedrückt. |  |
