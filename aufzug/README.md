@@ -1,0 +1,24 @@
+# Der 13. Stock
+
+Kurzfilm (92 s, 1080×1920) in 3D-Ich-Perspektive, gerendert mit three.js in Headless-Chromium.
+
+| Datei | Inhalt |
+|---|---|
+| `plan.py` | Dialoge, Zeiten, Untertitel; schreibt `zeit.json` |
+| `netze.py` | formt Köpfe, Haare, Kleidung, Hände nach `netz/` |
+| `szene.js` | Kulisse, Figuren, Licht, Regie |
+| `render.js` | rendert Einzelbilder nach `bilder/` |
+| `ton.py`, `grafik.py` | Tonmischung; Untertitel und Endkarte |
+| `schau.sh`, `fertig.sh` | Vorschaubogen; fertiges MP4 |
+| `ton/*.mp3` | Sprachaufnahmen (ElevenLabs) |
+| `messung.py` | Bewegung, Schnitte, Lautheit fremder Videos messen |
+
+Voraussetzungen: Node mit `playwright` und Chromium, ffmpeg, Python mit `numpy`, `scipy`, `scikit-image`, `pillow`.
+
+```bash
+npm install
+for f in ls du frau ls2 du2 frau2; do ffmpeg -y -i ton/$f.mp3 -ar 48000 -ac 1 ton/$f.wav; done
+python plan.py && python ton.py && python grafik.py
+for k in 0 1 2 3; do node render.js bilder teil:$k/4 & done; wait
+bash fertig.sh
+```

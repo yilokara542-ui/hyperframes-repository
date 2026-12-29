@@ -1,0 +1,10 @@
+.venv/
+.env
+__pycache__/
+assets/figuren/
+projekte/*/bilder/
+projekte/*/ruhig/
+projekte/*/protokolle/
+projekte/*/pruefling.mp4
+projekte/*/audio/*.wav
+export/

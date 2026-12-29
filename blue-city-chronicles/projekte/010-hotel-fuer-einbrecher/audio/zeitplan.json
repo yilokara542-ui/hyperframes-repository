@@ -1,0 +1,1630 @@
+{
+ "fps": 30,
+ "treffer": 1.0,
+ "woerter": [
+  {
+   "text": "Dein",
+   "start": 0.081,
+   "ende": 0.161,
+   "shot": 0
+  },
+  {
+   "text": "Hund",
+   "start": 0.201,
+   "ende": 0.321,
+   "shot": 0
+  },
+  {
+   "text": "will",
+   "start": 0.401,
+   "ende": 0.481,
+   "shot": 0
+  },
+  {
+   "text": "ein",
+   "start": 0.561,
+   "ende": 0.641,
+   "shot": 0
+  },
+  {
+   "text": "Hotel",
+   "start": 0.801,
+   "ende": 0.961,
+   "shot": 0
+  },
+  {
+   "text": "für",
+   "start": 1.041,
+   "ende": 1.121,
+   "shot": 0
+  },
+  {
+   "text": "Einbrecher.",
+   "start": 1.201,
+   "ende": 1.801,
+   "shot": 0
+  },
+  {
+   "text": "Also",
+   "start": 1.921,
+   "ende": 2.081,
+   "shot": 1
+  },
+  {
+   "text": "stellst",
+   "start": 2.161,
+   "ende": 2.401,
+   "shot": 1
+  },
+  {
+   "text": "du",
+   "start": 2.481,
+   "ende": 2.561,
+   "shot": 1
+  },
+  {
+   "text": "fünf",
+   "start": 2.641,
+   "ende": 2.881,
+   "shot": 1
+  },
+  {
+   "text": "Türen",
+   "start": 2.921,
+   "ende": 3.201,
+   "shot": 1
+  },
+  {
+   "text": "ohne",
+   "start": 3.281,
+   "ende": 3.441,
+   "shot": 1
+  },
+  {
+   "text": "Schloss",
+   "start": 3.481,
+   "ende": 3.761,
+   "shot": 1
+  },
+  {
+   "text": "auf",
+   "start": 3.841,
+   "ende": 3.921,
+   "shot": 1
+  },
+  {
+   "text": "den",
+   "start": 3.961,
+   "ende": 4.001,
+   "shot": 1
+  },
+  {
+   "text": "leeren",
+   "start": 4.081,
+   "ende": 4.321,
+   "shot": 1
+  },
+  {
+   "text": "Platz.",
+   "start": 4.361,
+   "ende": 4.921,
+   "shot": 1
+  },
+  {
+   "text": "Warum",
+   "start": 4.961,
+   "ende": 5.201,
+   "shot": 2
+  },
+  {
+   "text": "er",
+   "start": 5.241,
+   "ende": 5.281,
+   "shot": 2
+  },
+  {
+   "text": "das",
+   "start": 5.361,
+   "ende": 5.441,
+   "shot": 2
+  },
+  {
+   "text": "will,",
+   "start": 5.521,
+   "ende": 5.721,
+   "shot": 2
+  },
+  {
+   "text": "verrät",
+   "start": 5.761,
+   "ende": 6.001,
+   "shot": 2
+  },
+  {
+   "text": "er",
+   "start": 6.081,
+   "ende": 6.161,
+   "shot": 2
+  },
+  {
+   "text": "nicht.",
+   "start": 6.348,
+   "ende": 6.748,
+   "shot": 2
+  },
+  {
+   "text": "Dahinter",
+   "start": 6.774,
+   "ende": 7.121,
+   "shot": 3
+  },
+  {
+   "text": "baust",
+   "start": 7.161,
+   "ende": 7.281,
+   "shot": 3
+  },
+  {
+   "text": "du",
+   "start": 7.361,
+   "ende": 7.521,
+   "shot": 3
+  },
+  {
+   "text": "vier",
+   "start": 7.601,
+   "ende": 7.681,
+   "shot": 3
+  },
+  {
+   "text": "Etagen",
+   "start": 7.761,
+   "ende": 8.161,
+   "shot": 3
+  },
+  {
+   "text": "mit",
+   "start": 8.241,
+   "ende": 8.321,
+   "shot": 3
+  },
+  {
+   "text": "20",
+   "start": 8.401,
+   "ende": 8.801,
+   "shot": 3
+  },
+  {
+   "text": "Zimmern,",
+   "start": 8.881,
+   "ende": 9.321,
+   "shot": 3
+  },
+  {
+   "text": "in",
+   "start": 9.361,
+   "ende": 9.521,
+   "shot": 4
+  },
+  {
+   "text": "jedes",
+   "start": 9.561,
+   "ende": 9.841,
+   "shot": 4
+  },
+  {
+   "text": "Zimmer",
+   "start": 9.881,
+   "ende": 10.081,
+   "shot": 4
+  },
+  {
+   "text": "kommt",
+   "start": 10.161,
+   "ende": 10.281,
+   "shot": 4
+  },
+  {
+   "text": "ein",
+   "start": 10.321,
+   "ende": 10.481,
+   "shot": 4
+  },
+  {
+   "text": "weiches",
+   "start": 10.521,
+   "ende": 10.881,
+   "shot": 4
+  },
+  {
+   "text": "Bett,",
+   "start": 10.921,
+   "ende": 11.414,
+   "shot": 4
+  },
+  {
+   "text": "und",
+   "start": 11.468,
+   "ende": 11.521,
+   "shot": 5
+  },
+  {
+   "text": "außen",
+   "start": 11.601,
+   "ende": 11.921,
+   "shot": 5
+  },
+  {
+   "text": "führt",
+   "start": 12.001,
+   "ende": 12.081,
+   "shot": 5
+  },
+  {
+   "text": "eine",
+   "start": 12.161,
+   "ende": 12.321,
+   "shot": 5
+  },
+  {
+   "text": "Treppe",
+   "start": 12.374,
+   "ende": 12.561,
+   "shot": 5
+  },
+  {
+   "text": "nach",
+   "start": 12.641,
+   "ende": 12.721,
+   "shot": 5
+  },
+  {
+   "text": "oben.",
+   "start": 12.801,
+   "ende": 13.401,
+   "shot": 5
+  },
+  {
+   "text": "Aufs",
+   "start": 13.441,
+   "ende": 13.641,
+   "shot": 6
+  },
+  {
+   "text": "Dach",
+   "start": 13.681,
+   "ende": 13.841,
+   "shot": 6
+  },
+  {
+   "text": "stellst",
+   "start": 13.921,
+   "ende": 14.161,
+   "shot": 6
+  },
+  {
+   "text": "du",
+   "start": 14.201,
+   "ende": 14.241,
+   "shot": 6
+  },
+  {
+   "text": "ein",
+   "start": 14.321,
+   "ende": 14.401,
+   "shot": 6
+  },
+  {
+   "text": "riesiges",
+   "start": 14.481,
+   "ende": 14.961,
+   "shot": 6
+  },
+  {
+   "text": "Schild.",
+   "start": 15.174,
+   "ende": 15.654,
+   "shot": 6
+  },
+  {
+   "text": "Am",
+   "start": 15.708,
+   "ende": 15.761,
+   "shot": 7
+  },
+  {
+   "text": "Abend",
+   "start": 15.841,
+   "ende": 16.081,
+   "shot": 7
+  },
+  {
+   "text": "ist",
+   "start": 16.161,
+   "ende": 16.321,
+   "shot": 7
+  },
+  {
+   "text": "jedes",
+   "start": 16.401,
+   "ende": 16.721,
+   "shot": 7
+  },
+  {
+   "text": "Zimmer",
+   "start": 16.761,
+   "ende": 17.041,
+   "shot": 7
+  },
+  {
+   "text": "voll.",
+   "start": 17.081,
+   "ende": 17.606,
+   "shot": 7
+  },
+  {
+   "text": "Doch",
+   "start": 17.682,
+   "ende": 17.762,
+   "shot": 8
+  },
+  {
+   "text": "am",
+   "start": 17.842,
+   "ende": 17.922,
+   "shot": 8
+  },
+  {
+   "text": "Morgen",
+   "start": 17.962,
+   "ende": 18.162,
+   "shot": 8
+  },
+  {
+   "text": "sind",
+   "start": 18.242,
+   "ende": 18.482,
+   "shot": 8
+  },
+  {
+   "text": "alle",
+   "start": 18.602,
+   "ende": 18.722,
+   "shot": 8
+  },
+  {
+   "text": "Betten",
+   "start": 18.802,
+   "ende": 18.962,
+   "shot": 8
+  },
+  {
+   "text": "weg,",
+   "start": 19.042,
+   "ende": 19.322,
+   "shot": 8
+  },
+  {
+   "text": "denn",
+   "start": 19.362,
+   "ende": 19.442,
+   "shot": 9
+  },
+  {
+   "text": "die",
+   "start": 19.482,
+   "ende": 19.522,
+   "shot": 9
+  },
+  {
+   "text": "Gäste",
+   "start": 19.602,
+   "ende": 19.842,
+   "shot": 9
+  },
+  {
+   "text": "haben",
+   "start": 19.922,
+   "ende": 20.082,
+   "shot": 9
+  },
+  {
+   "text": "sie",
+   "start": 20.122,
+   "ende": 20.162,
+   "shot": 9
+  },
+  {
+   "text": "mitgenommen.",
+   "start": 20.242,
+   "ende": 21.002,
+   "shot": 9
+  },
+  {
+   "text": "Also",
+   "start": 21.042,
+   "ende": 21.282,
+   "shot": 10
+  },
+  {
+   "text": "hängst",
+   "start": 21.335,
+   "ende": 21.522,
+   "shot": 10
+  },
+  {
+   "text": "du",
+   "start": 21.602,
+   "ende": 21.682,
+   "shot": 10
+  },
+  {
+   "text": "neue",
+   "start": 21.762,
+   "ende": 21.922,
+   "shot": 10
+  },
+  {
+   "text": "Betten",
+   "start": 22.002,
+   "ende": 22.242,
+   "shot": 10
+  },
+  {
+   "text": "an",
+   "start": 22.282,
+   "ende": 22.322,
+   "shot": 10
+  },
+  {
+   "text": "die",
+   "start": 22.402,
+   "ende": 22.482,
+   "shot": 10
+  },
+  {
+   "text": "Decke,",
+   "start": 22.562,
+   "ende": 22.935,
+   "shot": 10
+  },
+  {
+   "text": "und",
+   "start": 22.989,
+   "ende": 23.042,
+   "shot": 11
+  },
+  {
+   "text": "nur",
+   "start": 23.082,
+   "ende": 23.202,
+   "shot": 11
+  },
+  {
+   "text": "zum",
+   "start": 23.282,
+   "ende": 23.442,
+   "shot": 11
+  },
+  {
+   "text": "Schlafen",
+   "start": 23.482,
+   "ende": 23.842,
+   "shot": 11
+  },
+  {
+   "text": "fahren",
+   "start": 23.922,
+   "ende": 24.082,
+   "shot": 11
+  },
+  {
+   "text": "sie",
+   "start": 24.162,
+   "ende": 24.242,
+   "shot": 11
+  },
+  {
+   "text": "nach",
+   "start": 24.322,
+   "ende": 24.402,
+   "shot": 11
+  },
+  {
+   "text": "unten.",
+   "start": 24.482,
+   "ende": 25.162,
+   "shot": 11
+  },
+  {
+   "text": "Doch",
+   "start": 25.202,
+   "ende": 25.282,
+   "shot": 12
+  },
+  {
+   "text": "20",
+   "start": 25.362,
+   "ende": 25.762,
+   "shot": 12
+  },
+  {
+   "text": "Einbrecher",
+   "start": 25.842,
+   "ende": 26.322,
+   "shot": 12
+  },
+  {
+   "text": "schnarchen",
+   "start": 26.375,
+   "ende": 26.802,
+   "shot": 12
+  },
+  {
+   "text": "so",
+   "start": 26.922,
+   "ende": 27.042,
+   "shot": 12
+  },
+  {
+   "text": "laut,",
+   "start": 27.082,
+   "ende": 27.322,
+   "shot": 12
+  },
+  {
+   "text": "dass",
+   "start": 27.362,
+   "ende": 27.442,
+   "shot": 13
+  },
+  {
+   "text": "die",
+   "start": 27.522,
+   "ende": 27.602,
+   "shot": 13
+  },
+  {
+   "text": "ganze",
+   "start": 27.722,
+   "ende": 27.922,
+   "shot": 13
+  },
+  {
+   "text": "Straße",
+   "start": 28.002,
+   "ende": 28.402,
+   "shot": 13
+  },
+  {
+   "text": "wackelt.",
+   "start": 28.482,
+   "ende": 29.127,
+   "shot": 13
+  },
+  {
+   "text": "Darum",
+   "start": 29.282,
+   "ende": 29.442,
+   "shot": 14
+  },
+  {
+   "text": "setzt",
+   "start": 29.522,
+   "ende": 29.682,
+   "shot": 14
+  },
+  {
+   "text": "du",
+   "start": 29.762,
+   "ende": 29.842,
+   "shot": 14
+  },
+  {
+   "text": "vor",
+   "start": 29.922,
+   "ende": 30.002,
+   "shot": 14
+  },
+  {
+   "text": "jedes",
+   "start": 30.042,
+   "ende": 30.322,
+   "shot": 14
+  },
+  {
+   "text": "Zimmer",
+   "start": 30.402,
+   "ende": 30.642,
+   "shot": 14
+  },
+  {
+   "text": "eine",
+   "start": 30.722,
+   "ende": 30.882,
+   "shot": 14
+  },
+  {
+   "text": "dicke",
+   "start": 30.922,
+   "ende": 31.202,
+   "shot": 14
+  },
+  {
+   "text": "Scheibe,",
+   "start": 31.255,
+   "ende": 31.642,
+   "shot": 14
+  },
+  {
+   "text": "und",
+   "start": 31.682,
+   "ende": 31.842,
+   "shot": 15
+  },
+  {
+   "text": "draußen",
+   "start": 31.922,
+   "ende": 32.242,
+   "shot": 15
+  },
+  {
+   "text": "ist",
+   "start": 32.322,
+   "ende": 32.402,
+   "shot": 15
+  },
+  {
+   "text": "es",
+   "start": 32.482,
+   "ende": 32.562,
+   "shot": 15
+  },
+  {
+   "text": "still.",
+   "start": 32.642,
+   "ende": 33.262,
+   "shot": 15
+  },
+  {
+   "text": "Dann",
+   "start": 33.322,
+   "ende": 33.442,
+   "shot": 16
+  },
+  {
+   "text": "bellt",
+   "start": 33.522,
+   "ende": 33.642,
+   "shot": 16
+  },
+  {
+   "text": "dein",
+   "start": 33.682,
+   "ende": 33.842,
+   "shot": 16
+  },
+  {
+   "text": "Hund",
+   "start": 33.895,
+   "ende": 34.002,
+   "shot": 16
+  },
+  {
+   "text": "die",
+   "start": 34.082,
+   "ende": 34.162,
+   "shot": 16
+  },
+  {
+   "text": "Gäste",
+   "start": 34.202,
+   "ende": 34.482,
+   "shot": 16
+  },
+  {
+   "text": "an,",
+   "start": 34.562,
+   "ende": 34.762,
+   "shot": 16
+  },
+  {
+   "text": "und",
+   "start": 34.802,
+   "ende": 34.962,
+   "shot": 17
+  },
+  {
+   "text": "alle",
+   "start": 35.042,
+   "ende": 35.202,
+   "shot": 17
+  },
+  {
+   "text": "rennen",
+   "start": 35.282,
+   "ende": 35.602,
+   "shot": 17
+  },
+  {
+   "text": "vor",
+   "start": 35.682,
+   "ende": 35.762,
+   "shot": 17
+  },
+  {
+   "text": "Angst",
+   "start": 35.842,
+   "ende": 36.002,
+   "shot": 17
+  },
+  {
+   "text": "aufs",
+   "start": 36.082,
+   "ende": 36.242,
+   "shot": 17
+  },
+  {
+   "text": "Dach.",
+   "start": 36.282,
+   "ende": 36.749,
+   "shot": 17
+  },
+  {
+   "text": "Deshalb",
+   "start": 36.775,
+   "ende": 37.042,
+   "shot": 18
+  },
+  {
+   "text": "baust",
+   "start": 37.122,
+   "ende": 37.282,
+   "shot": 18
+  },
+  {
+   "text": "du",
+   "start": 37.322,
+   "ende": 37.362,
+   "shot": 18
+  },
+  {
+   "text": "ihm",
+   "start": 37.442,
+   "ende": 37.562,
+   "shot": 18
+  },
+  {
+   "text": "einen",
+   "start": 37.602,
+   "ende": 37.762,
+   "shot": 18
+  },
+  {
+   "text": "Empfang",
+   "start": 37.842,
+   "ende": 38.162,
+   "shot": 18
+  },
+  {
+   "text": "mit",
+   "start": 38.282,
+   "ende": 38.402,
+   "shot": 18
+  },
+  {
+   "text": "Klingel,",
+   "start": 38.442,
+   "ende": 38.935,
+   "shot": 18
+  },
+  {
+   "text": "und",
+   "start": 38.989,
+   "ende": 39.042,
+   "shot": 19
+  },
+  {
+   "text": "jetzt",
+   "start": 39.122,
+   "ende": 39.362,
+   "shot": 19
+  },
+  {
+   "text": "gibt",
+   "start": 39.415,
+   "ende": 39.522,
+   "shot": 19
+  },
+  {
+   "text": "er",
+   "start": 39.602,
+   "ende": 39.682,
+   "shot": 19
+  },
+  {
+   "text": "jedem",
+   "start": 39.722,
+   "ende": 40.002,
+   "shot": 19
+  },
+  {
+   "text": "Gast",
+   "start": 40.042,
+   "ende": 40.242,
+   "shot": 19
+  },
+  {
+   "text": "die",
+   "start": 40.322,
+   "ende": 40.402,
+   "shot": 19
+  },
+  {
+   "text": "Pfote.",
+   "start": 40.429,
+   "ende": 41.047,
+   "shot": 19
+  },
+  {
+   "text": "In",
+   "start": 41.123,
+   "ende": 41.203,
+   "shot": 20
+  },
+  {
+   "text": "der",
+   "start": 41.243,
+   "ende": 41.283,
+   "shot": 20
+  },
+  {
+   "text": "Nacht",
+   "start": 41.363,
+   "ende": 41.603,
+   "shot": 20
+  },
+  {
+   "text": "klauen",
+   "start": 41.683,
+   "ende": 42.003,
+   "shot": 20
+  },
+  {
+   "text": "vier",
+   "start": 42.123,
+   "ende": 42.243,
+   "shot": 20
+  },
+  {
+   "text": "Gäste",
+   "start": 42.27,
+   "ende": 42.483,
+   "shot": 20
+  },
+  {
+   "text": "die",
+   "start": 42.563,
+   "ende": 42.643,
+   "shot": 20
+  },
+  {
+   "text": "Treppe,",
+   "start": 42.723,
+   "ende": 43.176,
+   "shot": 20
+  },
+  {
+   "text": "und",
+   "start": 43.23,
+   "ende": 43.283,
+   "shot": 21
+  },
+  {
+   "text": "oben",
+   "start": 43.363,
+   "ende": 43.603,
+   "shot": 21
+  },
+  {
+   "text": "kommt",
+   "start": 43.683,
+   "ende": 43.843,
+   "shot": 21
+  },
+  {
+   "text": "keiner",
+   "start": 43.923,
+   "ende": 44.163,
+   "shot": 21
+  },
+  {
+   "text": "mehr",
+   "start": 44.19,
+   "ende": 44.243,
+   "shot": 21
+  },
+  {
+   "text": "herunter.",
+   "start": 44.363,
+   "ende": 44.99,
+   "shot": 21
+  },
+  {
+   "text": "Dafür",
+   "start": 45.016,
+   "ende": 45.283,
+   "shot": 22
+  },
+  {
+   "text": "baust",
+   "start": 45.323,
+   "ende": 45.523,
+   "shot": 22
+  },
+  {
+   "text": "du",
+   "start": 45.563,
+   "ende": 45.603,
+   "shot": 22
+  },
+  {
+   "text": "eine",
+   "start": 45.683,
+   "ende": 45.843,
+   "shot": 22
+  },
+  {
+   "text": "lange",
+   "start": 45.883,
+   "ende": 46.163,
+   "shot": 22
+  },
+  {
+   "text": "Rutsche",
+   "start": 46.203,
+   "ende": 46.563,
+   "shot": 22
+  },
+  {
+   "text": "vom",
+   "start": 46.616,
+   "ende": 46.723,
+   "shot": 23
+  },
+  {
+   "text": "Dach",
+   "start": 46.803,
+   "ende": 47.043,
+   "shot": 23
+  },
+  {
+   "text": "bis",
+   "start": 47.123,
+   "ende": 47.203,
+   "shot": 23
+  },
+  {
+   "text": "auf",
+   "start": 47.283,
+   "ende": 47.363,
+   "shot": 23
+  },
+  {
+   "text": "die",
+   "start": 47.443,
+   "ende": 47.523,
+   "shot": 23
+  },
+  {
+   "text": "Straße.",
+   "start": 47.683,
+   "ende": 48.296,
+   "shot": 23
+  },
+  {
+   "text": "Damit",
+   "start": 48.35,
+   "ende": 48.483,
+   "shot": 24
+  },
+  {
+   "text": "sind",
+   "start": 48.563,
+   "ende": 48.643,
+   "shot": 24
+  },
+  {
+   "text": "die",
+   "start": 48.723,
+   "ende": 48.803,
+   "shot": 24
+  },
+  {
+   "text": "Einbrecher",
+   "start": 48.883,
+   "ende": 49.283,
+   "shot": 24
+  },
+  {
+   "text": "noch",
+   "start": 49.363,
+   "ende": 49.443,
+   "shot": 24
+  },
+  {
+   "text": "schneller,",
+   "start": 49.523,
+   "ende": 49.976,
+   "shot": 24
+  },
+  {
+   "text": "und",
+   "start": 50.03,
+   "ende": 50.083,
+   "shot": 25
+  },
+  {
+   "text": "morgens",
+   "start": 50.163,
+   "ende": 50.483,
+   "shot": 25
+  },
+  {
+   "text": "stehen",
+   "start": 50.563,
+   "ende": 50.803,
+   "shot": 25
+  },
+  {
+   "text": "alle",
+   "start": 50.883,
+   "ende": 51.043,
+   "shot": 25
+  },
+  {
+   "text": "Autos",
+   "start": 51.123,
+   "ende": 51.363,
+   "shot": 25
+  },
+  {
+   "text": "der",
+   "start": 51.443,
+   "ende": 51.523,
+   "shot": 25
+  },
+  {
+   "text": "Straße",
+   "start": 51.603,
+   "ende": 51.923,
+   "shot": 25
+  },
+  {
+   "text": "auf",
+   "start": 52.003,
+   "ende": 52.083,
+   "shot": 25
+  },
+  {
+   "text": "dem",
+   "start": 52.163,
+   "ende": 52.243,
+   "shot": 25
+  },
+  {
+   "text": "Dach.",
+   "start": 52.283,
+   "ende": 52.729,
+   "shot": 25
+  },
+  {
+   "text": "Also",
+   "start": 52.99,
+   "ende": 53.043,
+   "shot": 26
+  },
+  {
+   "text": "baust",
+   "start": 53.123,
+   "ende": 53.283,
+   "shot": 26
+  },
+  {
+   "text": "du",
+   "start": 53.323,
+   "ende": 53.363,
+   "shot": 26
+  },
+  {
+   "text": "an",
+   "start": 53.443,
+   "ende": 53.523,
+   "shot": 26
+  },
+  {
+   "text": "die",
+   "start": 53.563,
+   "ende": 53.603,
+   "shot": 26
+  },
+  {
+   "text": "Rutsche",
+   "start": 53.683,
+   "ende": 53.923,
+   "shot": 26
+  },
+  {
+   "text": "eine",
+   "start": 54.003,
+   "ende": 54.163,
+   "shot": 26
+  },
+  {
+   "text": "Weiche,",
+   "start": 54.243,
+   "ende": 54.683,
+   "shot": 26
+  },
+  {
+   "text": "und",
+   "start": 54.723,
+   "ende": 54.803,
+   "shot": 27
+  },
+  {
+   "text": "die",
+   "start": 54.843,
+   "ende": 54.883,
+   "shot": 27
+  },
+  {
+   "text": "neue",
+   "start": 54.963,
+   "ende": 55.203,
+   "shot": 27
+  },
+  {
+   "text": "Kurve",
+   "start": 55.243,
+   "ende": 55.603,
+   "shot": 27
+  },
+  {
+   "text": "führt",
+   "start": 55.683,
+   "ende": 55.763,
+   "shot": 27
+  },
+  {
+   "text": "über",
+   "start": 55.843,
+   "ende": 56.003,
+   "shot": 27
+  },
+  {
+   "text": "die",
+   "start": 56.043,
+   "ende": 56.083,
+   "shot": 27
+  },
+  {
+   "text": "Straße",
+   "start": 56.163,
+   "ende": 56.643,
+   "shot": 27
+  },
+  {
+   "text": "bis",
+   "start": 56.723,
+   "ende": 56.883,
+   "shot": 28
+  },
+  {
+   "text": "in",
+   "start": 56.923,
+   "ende": 56.963,
+   "shot": 28
+  },
+  {
+   "text": "die",
+   "start": 57.043,
+   "ende": 57.123,
+   "shot": 28
+  },
+  {
+   "text": "Zelle",
+   "start": 57.203,
+   "ende": 57.363,
+   "shot": 28
+  },
+  {
+   "text": "der",
+   "start": 57.443,
+   "ende": 57.523,
+   "shot": 28
+  },
+  {
+   "text": "Polizei.",
+   "start": 57.603,
+   "ende": 58.363,
+   "shot": 28
+  },
+  {
+   "text": "Dein",
+   "start": 58.403,
+   "ende": 58.563,
+   "shot": 29
+  },
+  {
+   "text": "Hund",
+   "start": 58.643,
+   "ende": 58.803,
+   "shot": 29
+  },
+  {
+   "text": "drückt",
+   "start": 58.843,
+   "ende": 59.043,
+   "shot": 29
+  },
+  {
+   "text": "auf",
+   "start": 59.083,
+   "ende": 59.123,
+   "shot": 29
+  },
+  {
+   "text": "die",
+   "start": 59.203,
+   "ende": 59.283,
+   "shot": 29
+  },
+  {
+   "text": "Klingel",
+   "start": 59.363,
+   "ende": 59.603,
+   "shot": 29
+  },
+  {
+   "text": "und",
+   "start": 59.683,
+   "ende": 59.843,
+   "shot": 29
+  },
+  {
+   "text": "bellt,",
+   "start": 59.963,
+   "ende": 60.363,
+   "shot": 29
+  },
+  {
+   "text": "alle",
+   "start": 60.403,
+   "ende": 60.563,
+   "shot": 30
+  },
+  {
+   "text": "rennen",
+   "start": 60.643,
+   "ende": 60.883,
+   "shot": 30
+  },
+  {
+   "text": "zur",
+   "start": 60.923,
+   "ende": 61.043,
+   "shot": 30
+  },
+  {
+   "text": "Rutsche,",
+   "start": 61.083,
+   "ende": 61.656,
+   "shot": 30
+  },
+  {
+   "text": "und",
+   "start": 61.71,
+   "ende": 61.763,
+   "shot": 31
+  },
+  {
+   "text": "20",
+   "start": 61.843,
+   "ende": 62.243,
+   "shot": 31
+  },
+  {
+   "text": "Einbrecher",
+   "start": 62.323,
+   "ende": 62.723,
+   "shot": 31
+  },
+  {
+   "text": "landen",
+   "start": 62.843,
+   "ende": 63.043,
+   "shot": 31
+  },
+  {
+   "text": "hinter",
+   "start": 63.123,
+   "ende": 63.363,
+   "shot": 31
+  },
+  {
+   "text": "Gittern.",
+   "start": 63.403,
+   "ende": 64.03,
+   "shot": 31
+  },
+  {
+   "text": "Nur",
+   "start": 64.056,
+   "ende": 64.243,
+   "shot": 32
+  },
+  {
+   "text": "ein",
+   "start": 64.323,
+   "ende": 64.483,
+   "shot": 32
+  },
+  {
+   "text": "Sack",
+   "start": 64.523,
+   "ende": 64.723,
+   "shot": 32
+  },
+  {
+   "text": "bleibt",
+   "start": 64.803,
+   "ende": 65.043,
+   "shot": 32
+  },
+  {
+   "text": "liegen,",
+   "start": 65.123,
+   "ende": 65.496,
+   "shot": 32
+  },
+  {
+   "text": "und",
+   "start": 65.55,
+   "ende": 65.603,
+   "shot": 33
+  },
+  {
+   "text": "darin",
+   "start": 65.723,
+   "ende": 65.923,
+   "shot": 33
+  },
+  {
+   "text": "steckt",
+   "start": 66.003,
+   "ende": 66.163,
+   "shot": 33
+  },
+  {
+   "text": "sein",
+   "start": 66.243,
+   "ende": 66.323,
+   "shot": 33
+  },
+  {
+   "text": "geklauter",
+   "start": 66.403,
+   "ende": 66.883,
+   "shot": 33
+  },
+  {
+   "text": "Knochen.",
+   "start": 66.923,
+   "ende": 67.563,
+   "shot": 33
+  },
+  {
+   "text": "Fertig",
+   "start": 67.603,
+   "ende": 67.843,
+   "shot": 34
+  },
+  {
+   "text": "ist",
+   "start": 67.923,
+   "ende": 68.003,
+   "shot": 34
+  },
+  {
+   "text": "sein",
+   "start": 68.083,
+   "ende": 68.243,
+   "shot": 34
+  },
+  {
+   "text": "Hotel.",
+   "start": 68.563,
+   "ende": 68.963,
+   "shot": 34
+  }
+ ],
+ "shots": [
+  {
+   "shot": "01",
+   "start": 0.0,
+   "ende": 1.8333
+  },
+  {
+   "shot": "02",
+   "start": 1.8333,
+   "ende": 4.8667
+  },
+  {
+   "shot": "03",
+   "start": 4.8667,
+   "ende": 6.6667
+  },
+  {
+   "shot": "04",
+   "start": 6.6667,
+   "ende": 9.2667
+  },
+  {
+   "shot": "05",
+   "start": 9.2667,
+   "ende": 11.3667
+  },
+  {
+   "shot": "06",
+   "start": 11.3667,
+   "ende": 13.3333
+  },
+  {
+   "shot": "07",
+   "start": 13.3333,
+   "ende": 15.6
+  },
+  {
+   "shot": "08",
+   "start": 15.6,
+   "ende": 17.5667
+  },
+  {
+   "shot": "09",
+   "start": 17.5667,
+   "ende": 19.2667
+  },
+  {
+   "shot": "10",
+   "start": 19.2667,
+   "ende": 20.9333
+  },
+  {
+   "shot": "11",
+   "start": 20.9333,
+   "ende": 22.9
+  },
+  {
+   "shot": "12",
+   "start": 22.9,
+   "ende": 25.1
+  },
+  {
+   "shot": "13",
+   "start": 25.1,
+   "ende": 27.2667
+  },
+  {
+   "shot": "14",
+   "start": 27.2667,
+   "ende": 29.1667
+  },
+  {
+   "shot": "15",
+   "start": 29.1667,
+   "ende": 31.5667
+  },
+  {
+   "shot": "16",
+   "start": 31.5667,
+   "ende": 33.2333
+  },
+  {
+   "shot": "17",
+   "start": 33.2333,
+   "ende": 34.7
+  },
+  {
+   "shot": "18",
+   "start": 34.7,
+   "ende": 36.6667
+  },
+  {
+   "shot": "19",
+   "start": 36.6667,
+   "ende": 38.9
+  },
+  {
+   "shot": "20",
+   "start": 38.9,
+   "ende": 41.0333
+  },
+  {
+   "shot": "21",
+   "start": 41.0333,
+   "ende": 43.1333
+  },
+  {
+   "shot": "22",
+   "start": 43.1333,
+   "ende": 44.9
+  },
+  {
+   "shot": "23",
+   "start": 44.9,
+   "ende": 46.5
+  },
+  {
+   "shot": "24",
+   "start": 46.5,
+   "ende": 48.2667
+  },
+  {
+   "shot": "25",
+   "start": 48.2667,
+   "ende": 49.9333
+  },
+  {
+   "shot": "26",
+   "start": 49.9333,
+   "ende": 52.9
+  },
+  {
+   "shot": "27",
+   "start": 52.9,
+   "ende": 54.6333
+  },
+  {
+   "shot": "28",
+   "start": 54.6333,
+   "ende": 56.6333
+  },
+  {
+   "shot": "29",
+   "start": 56.6333,
+   "ende": 58.3
+  },
+  {
+   "shot": "30",
+   "start": 58.3,
+   "ende": 60.3
+  },
+  {
+   "shot": "31",
+   "start": 60.3,
+   "ende": 61.6
+  },
+  {
+   "shot": "32",
+   "start": 61.6,
+   "ende": 63.9667
+  },
+  {
+   "shot": "33",
+   "start": 63.9667,
+   "ende": 65.4667
+  },
+  {
+   "shot": "34",
+   "start": 65.4667,
+   "ende": 67.5
+  },
+  {
+   "shot": "35",
+   "start": 67.5,
+   "ende": 74.3667
+  }
+ ],
+ "dauer": 74.36666666666666
+}

@@ -1,0 +1,43 @@
+name: viral-story-engine
+
+x-backend: &backend
+  build: ./backend
+  restart: unless-stopped
+  env_file: [{ path: .env, required: false }]
+  environment: &backend-env
+    DATABASE_URL: postgresql+psycopg://vse:vse@db:5432/vse
+    REDIS_URL: redis://redis:6379/0
+    JOB_BACKEND: celery
+    MEDIA_DIR: /data/media
+  volumes: [media:/data]
+
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment: { POSTGRES_USER: vse, POSTGRES_PASSWORD: vse, POSTGRES_DB: vse } # nur im internen Netz erreichbar
+    volumes: [db:/var/lib/postgresql/data]
+    healthcheck: { test: ["CMD-SHELL", "pg_isready -U vse"], interval: 5s, retries: 12 }
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    volumes: [redis:/data]
+    healthcheck: { test: ["CMD", "redis-cli", "ping"], interval: 5s, retries: 12 }
+  api:
+    <<: *backend
+    command: sh -c "alembic upgrade head && exec uvicorn app.main:app --host 0.0.0.0 --port 8000"
+    depends_on: { db: { condition: service_healthy }, redis: { condition: service_healthy } }
+    healthcheck: { test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://localhost:8000/api/health', timeout=3)"], interval: 5s, retries: 24 }
+  worker:
+    <<: *backend
+    command: celery -A app.worker worker -l INFO -c 1 # ein Video gleichzeitig; bei vielen Kernen erhöhen
+    depends_on: { api: { condition: service_healthy } }
+  web:
+    build: ./frontend
+    restart: unless-stopped
+    env_file: [{ path: .env, required: false }]
+    environment: { BACKEND_URL: "http://api:8000" }
+    ports: ["127.0.0.1:3000:3000"] # nur auf diesem Rechner erreichbar
+    depends_on: { api: { condition: service_healthy } }
+
+volumes: { db: {}, redis: {}, media: {} }

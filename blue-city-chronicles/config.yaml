@@ -1,0 +1,58 @@
+# BLUE CITY CHRONICLES – zentrale Konfiguration
+marke:
+  name: BLUE CITY CHRONICLES
+  einstieg: "Dein Hund will"          # fester Markensatz, niemals ändern
+  einstieg_stadt: "Was passiert, wenn eine Stadt plötzlich"   # nur noch für das alte Stadt-Format
+
+video:
+  breite: 1080
+  hoehe: 1920
+  fps: 30
+  min_sekunden: 45         # altes Stadt-Format
+  min_sekunden_bau: 70     # Bau-Format: immer 70 bis 80 Sekunden (Vorgabe des Nutzers)
+  max_sekunden_bau: 80
+  ziel_sekunden_bau: 72    # kürzere Videos: das letzte Bild läuft bis hierhin weiter
+  nachlauf_bau: 5          # mindestens so lange läuft das letzte Bild nach dem Schlusssatz weiter
+  max_sekunden: 65
+  nachlauf: 1.9            # Sekunden Bild nach dem letzten Wort
+  blende: 0.2              # weiche Überblendung zwischen Einstellungen (Sekunden)
+
+render:
+  breite: 720              # interne Rendergröße, wird auf 1080x1920 hochgerechnet. Mit Grafikkarte: 1080
+  hoehe: 1280              # mit Grafikkarte: 1920
+  proben: 3                # mehr = weniger Rauschen, längere Renderzeit. Mit Grafikkarte: 32
+  prozesse: 2              # parallele Blender-Prozesse, je ca. 4 GB Arbeitsspeicher. Mit Grafikkarte: 1
+  proben_bau: 4            # Bau-Format (Dein Hund will …): einfachere Szenen, mehr Proben. Mit Grafikkarte: 48
+  prozesse_bau: 3          # Bau-Format: parallele Prozesse, je ca. 1,5 GB
+  gpu: ""                  # "", CUDA, OPTIX, HIP, METAL oder ONEAPI
+
+skript:
+  anbieter: claude_cli     # claude_cli (Claude-Abo) | anthropic_api (ANTHROPIC_API_KEY) | datei (projekt.json selbst schreiben)
+  modell: claude-opus-5-6  # nur für anthropic_api
+
+stimme:
+  anbieter: auto           # auto | elevenlabs_api (ELEVENLABS_API_KEY) | datei (audio/stimme.mp3 + audio/woerter_roh.json)
+  voice_id: JiW03c2Gt43XNUQAumRP    # Helmut, feste Markenstimme
+  modell: eleven_multilingual_v2      # altes Stadt-Format
+  modell_bau: eleven_v4               # versteht Regieanweisungen in Klammern
+  regie_bau: "[speaking extremely fast] [rushed]"   # vor dem Text und vor jeder dritten Szene; wird nicht gesprochen
+  einstellungen_bau: {stability: 0.4, similarity: 0.85}
+  einstellungen: {stability: 0.42, similarity_boost: 0.85, style: 0.3, use_speaker_boost: true, speed: 1.2}   # schnell und lebendig, schon bei der Erzeugung
+  min_tempo: 195           # Wörter pro Minute; darunter fällt das Video durch die Qualitätskontrolle
+  max_pause: 0.85          # längste erlaubte Sprechpause in Sekunden
+  seed: 4711               # fester Startwert, damit der Einstiegssatz immer gleich klingt
+
+untertitel:
+  schrift: Montserrat ExtraBold
+  groesse: 68
+  max_woerter: 5           # Vorgabe: höchstens 6–9
+  abstand_unten: 500       # Pixel; hält die TikTok-Bedienelemente frei
+
+ton:
+  lautheit: -14            # LUFS
+  musik_db: -19
+  effekte_db: -15
+  musik_bau: false         # keine Hintergrundmusik, nur Stimme und Geräusche
+  musik_bau_db: -13        # Bau-Format, relativ zur Stimme
+  effekte_bau_db: -9
+  effekte_bau_faktor: 0.28 # fester Pegel der Geräusche, damit leise Stellen leise bleiben

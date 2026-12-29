@@ -1,0 +1,8 @@
+node_modules/
+bilder/
+probe/
+*.mp4
+*.log
+*.png
+ton/*.wav
+__pycache__/

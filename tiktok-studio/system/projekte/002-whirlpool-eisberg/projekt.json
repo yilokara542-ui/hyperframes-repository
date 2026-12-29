@@ -1,0 +1,4198 @@
+{
+ "format": "bau",
+ "titel": "Dein Hund will einen Whirlpool auf einem Eisberg",
+ "idee": "Heißes Wasser auf Eis: Jede Lösung schafft das nächste Problem, bis der Eisberg Heizung, Motor und Glaskuppel hat.",
+ "beschreibung": "Je heißer der Pool, desto kälter der Berg. 🧊🐶 #Architektur #Hund #Eisberg #Bauen #Animation",
+ "thema": "Whirlpool auf einem Eisberg",
+ "wunsch": "Whirlpool auf einem Eisberg",
+ "umgebung": "polarmeer",
+ "seed": 1,
+ "hauptobjekt": [
+  "wanne",
+  "kuppel",
+  "terrasse",
+  "ventilator",
+  "motor0",
+  "propeller0",
+  "motor1",
+  "propeller1",
+  "motor2",
+  "propeller2",
+  "motor3",
+  "propeller3",
+  "windraeder",
+  "rutsche",
+  "sauna"
+ ],
+ "fakten": [
+  "Eine Wärmepumpe entzieht einem kalten Körper Wärme und gibt sie auf höherem Niveau ab: belegtes Prinzip",
+  "Eisberge können kippen, wenn sich ihr Schwerpunkt verschiebt: belegt",
+  "Die Konstruktion selbst ist erfunden"
+ ],
+ "personen": [
+  {
+   "id": "du",
+   "art": "mann",
+   "palette": 1
+  },
+  {
+   "id": "gast",
+   "art": "frau2",
+   "palette": 2
+  },
+  {
+   "id": "gast2",
+   "art": "mann",
+   "palette": 3
+  }
+ ],
+ "gruppen": {
+  "berg": {
+   "schwimmt": 1
+  },
+  "eisg": {
+   "in": "berg",
+   "ufer": 13.4
+  },
+  "rettg": {
+   "pos": [
+    0,
+    -23.4,
+    0.1
+   ]
+  },
+  "schiffg": {
+   "pos": [
+    0,
+    128,
+    0
+   ]
+  },
+  "inselg": {
+   "pos": [
+    -44,
+    34,
+    0
+   ]
+  },
+  "wunschg": {
+   "in": "berg",
+   "pos": [
+    1.25,
+    -6,
+    11.2
+   ]
+  }
+ },
+ "teile": [
+  {
+   "id": "insel",
+   "form": "massiv",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "gruppe": "inselg",
+   "r": 11,
+   "h": 1.4,
+   "tief": 3,
+   "loch_r": 2,
+   "seed": 5,
+   "material": "sandinsel"
+  },
+  {
+   "id": "palmen",
+   "form": "palme",
+   "pos": [
+    0,
+    2,
+    1.3
+   ],
+   "gruppe": "inselg",
+   "h": 9,
+   "seed": 1,
+   "reihe": {
+    "n": 3,
+    "schritt": [
+     4.2,
+     -1.5,
+     0
+    ]
+   }
+  },
+  {
+   "id": "palme2",
+   "form": "palme",
+   "pos": [
+    -5,
+    -2,
+    1.3
+   ],
+   "gruppe": "inselg",
+   "h": 7,
+   "seed": 2
+  },
+  {
+   "id": "eis",
+   "form": "massiv",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "gruppe": "eisg",
+   "r": 12,
+   "h": 8.0,
+   "tief": 9,
+   "loch_r": 3,
+   "loch_tief": 1.3,
+   "loch_tief2": 6.5,
+   "seed": 3,
+   "von_anfang": true
+  },
+  {
+   "id": "wunsch",
+   "form": "wanne",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "gruppe": "wunschg",
+   "r": 0.95,
+   "h": 0.6
+  },
+  {
+   "id": "wunsch_w",
+   "form": "wasser_rund",
+   "pos": [
+    0,
+    0,
+    0.48
+   ],
+   "gruppe": "wunschg",
+   "r": 0.8
+  },
+  {
+   "id": "wunsch_p",
+   "form": "kugel",
+   "pos": [
+    -0.95,
+    0,
+    -0.75
+   ],
+   "gruppe": "wunschg",
+   "r": 0.1
+  },
+  {
+   "id": "wunsch_q",
+   "form": "kugel",
+   "pos": [
+    -0.72,
+    0,
+    -0.42
+   ],
+   "gruppe": "wunschg",
+   "r": 0.17
+  },
+  {
+   "id": "fraese",
+   "form": "fraese",
+   "pos": [
+    0,
+    0,
+    8.4
+   ],
+   "gruppe": "berg",
+   "r": 2.7
+  },
+  {
+   "id": "wasser1",
+   "form": "wasser_rund",
+   "pos": [
+    0,
+    0,
+    6.75
+   ],
+   "gruppe": "berg",
+   "r": 2.93
+  },
+  {
+   "id": "tunnel",
+   "form": "oeffnung",
+   "pos": [
+    0,
+    -13.6,
+    2.3
+   ],
+   "gruppe": "eisg",
+   "r": 1.25
+  },
+  {
+   "id": "stelzen",
+   "form": "zylinder",
+   "pos": [
+    0,
+    0,
+    7.9
+   ],
+   "gruppe": "berg",
+   "r": 0.13,
+   "h": 2.3,
+   "material": "dunkel",
+   "kreis": {
+    "n": 8,
+    "r": 3.75,
+    "start": 22.5
+   }
+  },
+  {
+   "id": "wanne",
+   "form": "wanne",
+   "pos": [
+    0,
+    0,
+    10.2
+   ],
+   "gruppe": "berg",
+   "r": 4.0,
+   "h": 1.35
+  },
+  {
+   "id": "wasser2",
+   "form": "wasser_rund",
+   "pos": [
+    0,
+    0,
+    10.45
+   ],
+   "gruppe": "berg",
+   "r": 3.8
+  },
+  {
+   "id": "ausleger",
+   "form": "fachwerk",
+   "pos": [
+    0,
+    0,
+    8.75
+   ],
+   "gruppe": "berg",
+   "a": [
+    0,
+    0,
+    0
+   ],
+   "b": [
+    0,
+    -17.6,
+    0
+   ],
+   "dicke": 0.9,
+   "material": "gelb",
+   "kreis": {
+    "n": 4,
+    "r": 4.4,
+    "start": 45
+   }
+  },
+  {
+   "id": "beine",
+   "form": "zylinder",
+   "pos": [
+    0,
+    0,
+    0.7
+   ],
+   "gruppe": "berg",
+   "r": 0.22,
+   "h": 7.8,
+   "material": "gelb",
+   "kreis": {
+    "n": 4,
+    "r": 21.6,
+    "start": 45
+   }
+  },
+  {
+   "id": "schwimmer",
+   "form": "schwimmer",
+   "pos": [
+    0,
+    0,
+    0.25
+   ],
+   "gruppe": "berg",
+   "r": 1.25,
+   "l": 4.6,
+   "kreis": {
+    "n": 4,
+    "r": 21.6,
+    "start": 45
+   },
+   "dreh": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "pumpe",
+   "form": "waermepumpe",
+   "pos": [
+    -3.3,
+    -5.3,
+    8.05
+   ],
+   "gruppe": "berg",
+   "b": 2.6,
+   "h": 1.8
+  },
+  {
+   "id": "rohr_kalt",
+   "form": "rohr",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "gruppe": "berg",
+   "punkte": [
+    [
+     -4.2,
+     -5.3,
+     8.5
+    ],
+    [
+     -5.6,
+     -5.4,
+     8.5
+    ],
+    [
+     -6.2,
+     -5.2,
+     7.9
+    ],
+    [
+     -6.2,
+     -5.2,
+     5.5
+    ]
+   ],
+   "r": 0.16,
+   "material": "tuerkis"
+  },
+  {
+   "id": "rohr_warm",
+   "form": "rohr",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "gruppe": "berg",
+   "punkte": [
+    [
+     -3.0,
+     -4.8,
+     9.6
+    ],
+    [
+     -2.9,
+     -4.4,
+     11.0
+    ],
+    [
+     -2.7,
+     -3.9,
+     11.9
+    ],
+    [
+     -2.4,
+     -3.3,
+     11.95
+    ],
+    [
+     -2.2,
+     -3.0,
+     11.4
+    ]
+   ],
+   "r": 0.16,
+   "material": "rot"
+  },
+  {
+   "id": "windraeder",
+   "form": "windrad",
+   "pos": [
+    0,
+    0,
+    1.4
+   ],
+   "gruppe": "berg",
+   "h": 13.5,
+   "r": 4.6,
+   "kreis": {
+    "n": 4,
+    "r": 21.6,
+    "start": 45,
+    "ausrichten": false
+   }
+  },
+  {
+   "id": "terrasse",
+   "form": "runddeck",
+   "pos": [
+    0,
+    0,
+    10.15
+   ],
+   "gruppe": "berg",
+   "r": 6.3,
+   "innen": 4.02,
+   "teile": 16
+  },
+  {
+   "id": "kuppel",
+   "form": "kuppel",
+   "pos": [
+    0,
+    0,
+    10.4
+   ],
+   "gruppe": "berg",
+   "r": 5.75,
+   "felder": 14,
+   "ringe": 4
+  },
+  {
+   "id": "wendeltreppe",
+   "form": "wendeltreppe",
+   "pos": [
+    2.6,
+    -6.9,
+    7.95
+   ],
+   "gruppe": "berg",
+   "r": 1.25,
+   "h": 2.45,
+   "windungen": 0.85
+  },
+  {
+   "id": "sauna",
+   "form": "fasssauna",
+   "pos": [
+    -7.4,
+    -3.6,
+    8.0
+   ],
+   "gruppe": "berg",
+   "r": 1.45,
+   "l": 3.4,
+   "dreh": [
+    0,
+    0,
+    -38
+   ]
+  },
+  {
+   "id": "rutsche",
+   "form": "rutsche",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "gruppe": "berg",
+   "punkte": [
+    [
+     5.4,
+     -2.6,
+     10.5
+    ],
+    [
+     9.8,
+     -5.4,
+     9.9
+    ],
+    [
+     14.6,
+     -5.6,
+     8.5
+    ],
+    [
+     18.2,
+     -1,
+     5.6
+    ],
+    [
+     18.6,
+     4.4,
+     2.9
+    ],
+    [
+     17.8,
+     9.4,
+     0.35
+    ]
+   ],
+   "r": 0.95
+  },
+  {
+   "id": "beschlag",
+   "form": "beschlag",
+   "pos": [
+    0,
+    0,
+    10.45
+   ],
+   "gruppe": "berg",
+   "r": 5.3
+  },
+  {
+   "id": "ventilator",
+   "form": "ventilator",
+   "pos": [
+    0,
+    0,
+    16.05
+   ],
+   "gruppe": "berg",
+   "r": 1.35
+  },
+  {
+   "id": "rettring",
+   "form": "ring",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "gruppe": "rettg",
+   "r": 1.05,
+   "dicke": 0.24,
+   "material": "orange"
+  },
+  {
+   "id": "rettseil",
+   "form": "seil",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "gruppe": "rettg",
+   "a": [
+    0,
+    0,
+    0.3
+   ],
+   "b": [
+    0,
+    0,
+    45
+   ],
+   "r": 0.07
+  },
+  {
+   "id": "schiff",
+   "form": "frachter",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "gruppe": "schiffg",
+   "material": "rot"
+  },
+  {
+   "id": "propeller0",
+   "form": "propeller",
+   "pos": [
+    -18.3,
+    -15.3,
+    0.55
+   ],
+   "gruppe": "berg",
+   "dreh": [
+    0,
+    90,
+    0
+   ],
+   "r": 1.9,
+   "tempo": 2.2
+  },
+  {
+   "id": "motor0",
+   "form": "kiste",
+   "pos": [
+    -17.2,
+    -15.3,
+    0.1
+   ],
+   "gruppe": "berg",
+   "b": 2.1,
+   "t": 1.0,
+   "h": 0.9,
+   "material": "dunkel"
+  },
+  {
+   "id": "propeller1",
+   "form": "propeller",
+   "pos": [
+    -18.3,
+    15.3,
+    0.55
+   ],
+   "gruppe": "berg",
+   "dreh": [
+    0,
+    90,
+    0
+   ],
+   "r": 1.9,
+   "tempo": 2.2
+  },
+  {
+   "id": "motor1",
+   "form": "kiste",
+   "pos": [
+    -17.2,
+    15.3,
+    0.1
+   ],
+   "gruppe": "berg",
+   "b": 2.1,
+   "t": 1.0,
+   "h": 0.9,
+   "material": "dunkel"
+  },
+  {
+   "id": "propeller2",
+   "form": "propeller",
+   "pos": [
+    12.3,
+    -15.3,
+    0.55
+   ],
+   "gruppe": "berg",
+   "dreh": [
+    0,
+    90,
+    0
+   ],
+   "r": 1.9,
+   "tempo": 2.2
+  },
+  {
+   "id": "motor2",
+   "form": "kiste",
+   "pos": [
+    13.4,
+    -15.3,
+    0.1
+   ],
+   "gruppe": "berg",
+   "b": 2.1,
+   "t": 1.0,
+   "h": 0.9,
+   "material": "dunkel"
+  },
+  {
+   "id": "propeller3",
+   "form": "propeller",
+   "pos": [
+    12.3,
+    15.3,
+    0.55
+   ],
+   "gruppe": "berg",
+   "dreh": [
+    0,
+    90,
+    0
+   ],
+   "r": 1.9,
+   "tempo": 2.2
+  },
+  {
+   "id": "motor3",
+   "form": "kiste",
+   "pos": [
+    13.4,
+    15.3,
+    0.1
+   ],
+   "gruppe": "berg",
+   "b": 2.1,
+   "t": 1.0,
+   "h": 0.9,
+   "material": "dunkel"
+  },
+  {
+   "id": "laternen",
+   "form": "laterne",
+   "pos": [
+    0,
+    0,
+    7.9
+   ],
+   "gruppe": "berg",
+   "h": 2.2,
+   "kreis": {
+    "n": 7,
+    "r": 9.4,
+    "start": 12
+   }
+  },
+  {
+   "id": "ketten",
+   "form": "lichterkette",
+   "pos": [
+    0,
+    0,
+    17.35
+   ],
+   "gruppe": "berg",
+   "a": [
+    0,
+    0,
+    0
+   ],
+   "b": [
+    0,
+    -15.7,
+    -0.2
+   ],
+   "durchhang": 1.7,
+   "lampen": 12,
+   "kreis": {
+    "n": 4,
+    "r": 0.2,
+    "start": 45
+   }
+  },
+  {
+   "id": "liegen",
+   "form": "liegestuhl",
+   "pos": [
+    6.4,
+    -5.6,
+    8.0
+   ],
+   "gruppe": "berg",
+   "dreh": [
+    0,
+    0,
+    35
+   ],
+   "reihe": {
+    "n": 1,
+    "schritt": [
+     1,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "wasser3",
+   "form": "wasser_rund",
+   "pos": [
+    0,
+    0,
+    11.27
+   ],
+   "gruppe": "berg",
+   "r": 3.8
+  }
+ ],
+ "szenen": [
+  {
+   "nr": 1,
+   "rolle": "Wunsch",
+   "einstellungen": [
+    {
+     "text": "Dein Hund will einen Whirlpool",
+     "bild": "Zitternder Hund auf blankem Eis, über ihm erscheint sein Wunsch: ein Whirlpool",
+     "kamera": {
+      "folgt": "berg",
+      "ziel": [
+       0.5,
+       -6,
+       10.0
+      ],
+      "winkel": -22,
+      "winkel_ende": -12,
+      "hoehe": 9,
+      "abstand": 8.6,
+      "abstand_ende": 7.6
+     },
+     "aktionen": [
+      {
+       "aktion": "bewegen",
+       "ids": [
+        "wunschg"
+       ],
+       "dreh": [
+        32,
+        0,
+        0
+       ],
+       "dauer": 0.01
+      },
+      {
+       "aktion": "hund",
+       "pose": "frieren",
+       "pos": [
+        0,
+        -6,
+        8.0
+       ],
+       "blick": -14,
+       "gross": 1.9,
+       "gruppe": "berg"
+      },
+      {
+       "aktion": "bauen",
+       "ids": [
+        "wunsch_p",
+        "wunsch_q",
+        "wunsch",
+        "wunsch_w"
+       ],
+       "art": "poppen",
+       "dauer": 0.7,
+       "versatz": 0.2
+      }
+     ]
+    },
+    {
+     "text": "auf einem Eisberg.",
+     "bild": "Weit: Der Hund steht allein auf einem leeren Eisberg im Polarmeer",
+     "kamera": {
+      "folgt": "berg",
+      "ziel": [
+       0,
+       -2,
+       6.5
+      ],
+      "winkel": -20,
+      "winkel_ende": -12,
+      "hoehe": 13,
+      "hoehe_ende": 16,
+      "abstand": 27,
+      "abstand_ende": 35
+     },
+     "aktionen": []
+    },
+    {
+     "text": "Also baust du ihn.",
+     "bild": "Der blaue Bauherr marschiert los, ein riesiger Fräskopf kommt von oben",
+     "kamera": {
+      "folgt": "berg",
+      "ziel": [
+       0,
+       -1.5,
+       9.6
+      ],
+      "winkel": 20,
+      "winkel_ende": 12,
+      "hoehe": 17,
+      "abstand": 19,
+      "abstand_ende": 17
+     },
+     "aktionen": [
+      {
+       "aktion": "weg",
+       "ids": [
+        "wunsch_p",
+        "wunsch_q",
+        "wunsch",
+        "wunsch_w"
+       ],
+       "art": "sofort"
+      },
+      {
+       "aktion": "person",
+       "id": "du",
+       "pose": "gehen",
+       "weg": [
+        [
+         -3.9,
+         -7.4,
+         8.0
+        ],
+        [
+         -2.9,
+         -5.0,
+         8.0
+        ]
+       ],
+       "dauer": 1.9,
+       "blick_danach": 150,
+       "danach": "stehen",
+       "gross": 1.5,
+       "gruppe": "berg"
+      },
+      {
+       "aktion": "hund",
+       "pose": "sitzen",
+       "pos": [
+        4.4,
+        -5.6,
+        8.0
+       ],
+       "blick": 20,
+       "gross": 1.9,
+       "gruppe": "berg"
+      },
+      {
+       "aktion": "bauen",
+       "wort": "baust",
+       "ids": [
+        "fraese"
+       ],
+       "art": "fallen",
+       "dauer": 0.75,
+       "aus": [
+        0,
+        0,
+        12
+       ],
+       "versatz": -0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 2,
+   "rolle": "Bau",
+   "einstellungen": [
+    {
+     "text": "Du machst ein Loch ins Eis,",
+     "bild": "Ein riesiger Bohrer dreht sich ins Eis, Eisstücke fliegen",
+     "kamera": {
+      "folgt": "berg",
+      "ziel": [
+       0,
+       0,
+       8.3
+      ],
+      "winkel": -18,
+      "winkel_ende": -6,
+      "hoehe": 34,
+      "abstand": 16,
+      "abstand_ende": 13,
+      "ruetteln": 1
+     },
+     "aktionen": [
+      {
+       "aktion": "bewegen",
+       "wort": "machst",
+       "ids": [
+        "fraese"
+       ],
+       "pos": [
+        0,
+        0,
+        -1.7
+       ],
+       "dauer": 0.95,
+       "kurve": "linear"
+      },
+      {
+       "aktion": "form",
+       "wort": "machst",
+       "ids": [
+        "eis"
+       ],
+       "form": "loch",
+       "dauer": 0.95,
+       "kurve": "linear"
+      },
+      {
+       "aktion": "spritzer",
+       "wort": "machst",
+       "pos": [
+        0,
+        0,
+        8.2
+       ],
+       "material": "schnee",
+       "menge": 120,
+       "staerke": 8,
+       "breite": 4.5,
+       "gross": 0.2,
+       "gruppe": "berg"
+      },
+      {
+       "aktion": "spritzer",
+       "wort": "Loch",
+       "pos": [
+        0,
+        0,
+        8.0
+       ],
+       "material": "schnee",
+       "menge": 110,
+       "staerke": 8,
+       "breite": 4.5,
+       "gross": 0.2,
+       "gruppe": "berg"
+      }
+     ]
+    },
+    {
+     "text": "lässt heißes Wasser rein,",
+     "bild": "Dampfendes Wasser füllt das Loch",
+     "kamera": {
+      "folgt": "berg",
+      "ziel": [
+       0,
+       0,
+       8.1
+      ],
+      "winkel": 14,
+      "winkel_ende": 8,
+      "hoehe": 38,
+      "abstand": 15,
+      "abstand_ende": 13
+     },
+     "aktionen": [
+      {
+       "aktion": "bewegen",
+       "ids": [
+        "fraese"
+       ],
+       "pos": [
+        0,
+        0,
+        26
+       ],
+       "dauer": 0.6,
+       "kurve": "ein",
+       "versatz": -0.15
+      },
+      {
+       "aktion": "bauen",
+       "wort": "lässt",
+       "ids": [
+        "wasser1"
+       ],
+       "art": "poppen",
+       "dauer": 0.4
+      },
+      {
+       "aktion": "bewegen",
+       "wort": "lässt",
+       "ids": [
+        "wasser1"
+       ],
+       "pos": [
+        0,
+        0,
+        0.95
+       ],
+       "dauer": 0.9
+      },
+      {
+       "aktion": "dampf",
+       "wort": "heißes",
+       "pos": [
+        0,
+        0,
+        8.0
+       ],
+       "r": 2.3,
+       "menge": 26,
+       "gross": 0.6,
+       "dauer": 7,
+       "gruppe": "berg"
+      }
+     ]
+    },
+    {
+     "text": "und dein Hund springt sofort hinterher.",
+     "bild": "Der Hund springt mit Anlauf ins heiße Wasser",
+     "kamera": {
+      "folgt": "berg",
+      "ziel": [
+       1.6,
+       -2.2,
+       8.8
+      ],
+      "ziel_ende": [
+       0.4,
+       -0.6,
+       8.2
+      ],
+      "winkel": -26,
+      "winkel_ende": -14,
+      "hoehe": 20,
+      "abstand": 14,
+      "abstand_ende": 11
+     },
+     "aktionen": [
+      {
+       "aktion": "weg",
+       "ids": [
+        "fraese"
+       ],
+       "art": "sofort"
+      },
+      {
+       "aktion": "person",
+       "id": "du",
+       "pose": "weg"
+      },
+      {
+       "aktion": "hund",
+       "pose": "gehen",
+       "weg": [
+        [
+         6.6,
+         -5.0,
+         8.0
+        ],
+        [
+         3.0,
+         -2.4,
+         8.0
+        ]
+       ],
+       "dauer": 0.62,
+       "gross": 1.9,
+       "gruppe": "berg"
+      },
+      {
+       "aktion": "hund",
+       "wort": "springt",
+       "pose": "springen",
+       "weg": [
+        [
+         3.0,
+         -2.4,
+         8.0
+        ],
+        [
+         0.4,
+         -0.4,
+         6.75
+        ]
+       ],
+       "bogen": 1.9,
+       "dauer": 0.6,
+       "danach": "schwimmen",
+       "gross": 1.9,
+       "blick_danach": -15,
+       "gruppe": "berg"
+      },
+      {
+       "aktion": "spritzer",
+       "wort": "sofort",
+       "pos": [
+        0.4,
+        -0.4,
+        7.7
+       ],
+       "menge": 190,
+       "staerke": 8,
+       "breite": 1.4,
+       "gross": 0.18,
+       "versatz": 0.2,
+       "gruppe": "berg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 3,
+   "rolle": "Problem",
+   "einstellungen": [
+    {
+     "text": "Blöd nur, dass heißes Wasser Eis schmilzt:",
+     "bild": "Der Hund planscht zufrieden, das Wasser frisst sich in die Wand",
+     "kamera": {
+      "folgt": "berg",
+      "ziel": [
+       0.2,
+       -0.3,
+       7.6
+      ],
+      "ziel_ende": [
+       0.3,
+       -0.3,
+       7.0
+      ],
+      "winkel": 18,
+      "winkel_ende": 6,
+      "hoehe": 33,
+      "hoehe_ende": 44,
+      "abstand": 9.5,
+      "abstand_ende": 11
+     },
+     "aktionen": [
+      {
+       "aktion": "person",
+       "id": "du",
+       "pose": "stehen",
+       "pos": [
+        -2.9,
+        -5.0,
+        8.0
+       ],
+       "blick": 150,
+       "gross": 1.5,
+       "gruppe": "berg"
+      },
+      {
+       "aktion": "hund",
+       "pose": "schwimmen",
+       "pos": [
+        0.4,
+        -0.4,
+        6.75
+       ],
+       "blick": 10,
+       "gross": 1.9,
+       "gruppe": "berg"
+      },
+      {
+       "aktion": "form",
+       "wort": "Wasser",
+       "ids": [
+        "eis"
+       ],
+       "form": "loch_tief",
+       "wert": 0.16,
+       "dauer": 1.2
+      },
+      {
+       "aktion": "bewegen",
+       "wort": "Wasser",
+       "ids": [
+        "wasser1"
+       ],
+       "pos": [
+        0,
+        0,
+        0.2
+       ],
+       "dauer": 1.2
+      },
+      {
+       "aktion": "hund",
+       "wort": "Wasser",
+       "pose": "schwimmen",
+       "weg": [
+        [
+         0.4,
+         -0.4,
+         6.75
+        ],
+        [
+         0.4,
+         -0.4,
+         6.0
+        ]
+       ],
+       "dauer": 1.2,
+       "blick": 10,
+       "danach": "schwimmen",
+       "gross": 1.9,
+       "gruppe": "berg"
+      }
+     ]
+    },
+    {
+     "text": "Das Loch wird immer tiefer,",
+     "bild": "Das Loch wird rasend schnell tiefer, der Hund sinkt mit",
+     "kamera": {
+      "folgt": "berg",
+      "ziel": [
+       0,
+       0,
+       7.5
+      ],
+      "ziel_ende": [
+       0,
+       0,
+       5.0
+      ],
+      "winkel": 16,
+      "winkel_ende": 4,
+      "hoehe": 54,
+      "hoehe_ende": 68,
+      "abstand": 14,
+      "abstand_ende": 13
+     },
+     "aktionen": [
+      {
+       "aktion": "form",
+       "wort": "Das",
+       "ids": [
+        "eis"
+       ],
+       "form": "loch_tief",
+       "dauer": 1.35,
+       "kurve": "ein"
+      },
+      {
+       "aktion": "form",
+       "wort": "Das",
+       "ids": [
+        "eis"
+       ],
+       "form": "loch",
+       "wert": 0,
+       "dauer": 1.35,
+       "kurve": "ein"
+      },
+      {
+       "aktion": "bewegen",
+       "wort": "Das",
+       "ids": [
+        "wasser1"
+       ],
+       "pos": [
+        0,
+        0,
+        -4.9
+       ],
+       "dauer": 1.35,
+       "kurve": "ein"
+      },
+      {
+       "aktion": "hund",
+       "wort": "Das",
+       "pose": "schwimmen",
+       "weg": [
+        [
+         0.4,
+         -0.4,
+         6.0
+        ],
+        [
+         0.4,
+         -0.4,
+         0.9000000000000004
+        ]
+       ],
+       "dauer": 1.35,
+       "kurve": "ein",
+       "blick": 20,
+       "danach": "schwimmen",
+       "gross": 1.9,
+       "gruppe": "berg"
+      }
+     ]
+    },
+    {
+     "text": "und dein Hund fliegt unten aus dem Berg raus,",
+     "bild": "Die Bergwand bricht auf, der Hund schießt mit dem Wasser heraus",
+     "kamera": {
+      "folgt": "berg",
+      "ziel": [
+       0,
+       -14.5,
+       3.8
+      ],
+      "ziel_ende": [
+       0,
+       -17.5,
+       3.6
+      ],
+      "winkel": 58,
+      "winkel_ende": 46,
+      "hoehe": 8,
+      "hoehe_ende": 11,
+      "abstand": 20,
+      "abstand_ende": 16.5,
+      "ruetteln": 0.6
+     },
+     "aktionen": [
+      {
+       "aktion": "person",
+       "id": "du",
+       "pose": "weg"
+      },
+      {
+       "aktion": "weg",
+       "ids": [
+        "wasser1"
+       ],
+       "art": "sofort"
+      },
+      {
+       "aktion": "bauen",
+       "wort": "Hund",
+       "ids": [
+        "tunnel"
+       ],
+       "art": "poppen",
+       "dauer": 0.25
+      },
+      {
+       "aktion": "spritzer",
+       "wort": "Hund",
+       "pos": [
+        0,
+        -14.4,
+        2.5
+       ],
+       "material": "schnee",
+       "menge": 200,
+       "staerke": 6,
+       "breite": 2,
+       "gross": 0.18,
+       "richtung": [
+        0,
+        -7,
+        0
+       ],
+       "gruppe": "berg"
+      },
+      {
+       "aktion": "strahl",
+       "wort": "Hund",
+       "pos": [
+        0,
+        -13.8,
+        2.3
+       ],
+       "richtung": [
+        0,
+        -9,
+        2.2
+       ],
+       "r": 1.1,
+       "menge": 420,
+       "gross": 0.17,
+       "dauer": 1.7,
+       "leben": 1.0,
+       "gruppe": "berg"
+      },
+      {
+       "aktion": "hund",
+       "wort": "fliegt",
+       "pose": "springen",
+       "weg": [
+        [
+         0,
+         -13.6,
+         1.9
+        ],
+        [
+         0,
+         -23.5,
+         -0.8
+        ]
+       ],
+       "bogen": 4.4,
+       "salto": -360,
+       "dauer": 2.0,
+       "danach": "schwimmen",
+       "blick": 0,
+       "gross": 1.9
+      }
+     ]
+    },
+    {
+     "text": "mitten ins Meer.",
+     "bild": "Platsch: Der Hund taucht im kalten Meer auf",
+     "kamera": {
+      "folgt": "berg",
+      "ziel": [
+       0,
+       -22.8,
+       1.0
+      ],
+      "winkel": 16,
+      "winkel_ende": 6,
+      "hoehe": 11,
+      "abstand": 12.5,
+      "abstand_ende": 10.5
+     },
+     "aktionen": [
+      {
+       "aktion": "spritzer",
+       "pos": [
+        0,
+        -23.2,
+        0.2
+       ],
+       "menge": 460,
+       "staerke": 11,
+       "breite": 2.2,
+       "gross": 0.15,
+       "versatz": 0.38
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 4,
+   "rolle": "Lösung",
+   "einstellungen": [
+    {
+     "text": "Also ziehst du ihn wieder hoch",
+     "bild": "Ein Rettungsring am Seil hebt den nassen Hund aus dem Wasser",
+     "kamera": {
+      "folgt": "berg",
+      "ziel": [
+       0,
+       -21.5,
+       1.5
+      ],
+      "ziel_ende": [
+       0,
+       -18.5,
+       7.5
+      ],
+      "winkel": 40,
+      "winkel_ende": 30,
+      "hoehe": 6,
+      "hoehe_ende": 3,
+      "abstand": 17,
+      "abstand_ende": 18
+     },
+     "aktionen": [
+      {
+       "aktion": "weg",
+       "ids": [
+        "tunnel"
+       ],
+       "art": "sofort"
+      },
+      {
+       "aktion": "bauen",
+       "ids": [
+        "rettring",
+        "rettseil"
+       ],
+       "art": "sofort",
+       "dauer": 0.1
+      },
+      {
+       "aktion": "hund",
+       "pose": "schwimmen",
+       "pos": [
+        0,
+        0,
+        -0.75
+       ],
+       "blick": 15,
+       "gross": 1.9,
+       "gruppe": "rettg"
+      },
+      {
+       "aktion": "bewegen",
+       "wort": "ziehst",
+       "ids": [
+        "rettg"
+       ],
+       "pos": [
+        0,
+        5.5,
+        10.5
+       ],
+       "dauer": 1.15,
+       "versatz": -0.2
+      },
+      {
+       "aktion": "spritzer",
+       "wort": "ziehst",
+       "pos": [
+        0,
+        -23,
+        0.2
+       ],
+       "menge": 120,
+       "staerke": 5,
+       "breite": 1.6,
+       "gross": 0.15
+      }
+     ]
+    },
+    {
+     "text": "und stellst einen Pool aus Stahl auf acht Beine,",
+     "bild": "Acht Beine wachsen aus dem Eis, ein Stahlpool senkt sich darauf",
+     "kamera": {
+      "folgt": "berg",
+      "ziel": [
+       0,
+       0,
+       9.6
+      ],
+      "winkel": -34,
+      "winkel_ende": -16,
+      "hoehe": 18,
+      "abstand": 21,
+      "abstand_ende": 18
+     },
+     "aktionen": [
+      {
+       "aktion": "weg",
+       "ids": [
+        "rettring",
+        "rettseil"
+       ],
+       "art": "sofort"
+      },
+      {
+       "aktion": "hund",
+       "pose": "sitzen",
+       "pos": [
+        4.9,
+        -5.2,
+        8.0
+       ],
+       "blick": -50,
+       "gross": 1.9,
+       "gruppe": "berg"
+      },
+      {
+       "aktion": "person",
+       "id": "du",
+       "pose": "stehen",
+       "pos": [
+        -5.4,
+        -4.6,
+        8.0
+       ],
+       "blick": 125,
+       "gross": 1.5,
+       "gruppe": "berg"
+      },
+      {
+       "aktion": "bauen",
+       "wort": "stellst",
+       "ids": [
+        "stelzen"
+       ],
+       "art": "wachsen",
+       "dauer": 0.8
+      },
+      {
+       "aktion": "bauen",
+       "wort": "Pool",
+       "ids": [
+        "wanne"
+       ],
+       "art": "fallen",
+       "dauer": 0.95,
+       "aus": [
+        0,
+        0,
+        13
+       ],
+       "versatz": 0.1
+      },
+      {
+       "aktion": "staub",
+       "wort": "acht",
+       "pos": [
+        0,
+        0,
+        8.1
+       ],
+       "r": 4,
+       "material": "dampf",
+       "gruppe": "berg"
+      }
+     ]
+    },
+    {
+     "text": "mit kalter Luft darunter.",
+     "bild": "Blick unter den Pool: kalte Luft strömt zwischen den Beinen hindurch, oben dampft es",
+     "kamera": {
+      "folgt": "berg",
+      "ziel": [
+       0,
+       0,
+       9.9
+      ],
+      "winkel": 8,
+      "winkel_ende": 20,
+      "hoehe": 4,
+      "abstand": 14.5,
+      "abstand_ende": 13
+     },
+     "aktionen": [
+      {
+       "aktion": "fluss",
+       "punkte": [
+        [
+         -10,
+         -1.8,
+         8.8
+        ],
+        [
+         -3,
+         -1.4400000000000002,
+         9.0
+        ],
+        [
+         4,
+         -1.62,
+         9.1
+        ],
+        [
+         11,
+         -1.8,
+         9.0
+        ]
+       ],
+       "material": "kalt",
+       "gross": 0.13,
+       "menge": 18,
+       "tempo": 11,
+       "dauer": 1.7,
+       "gruppe": "berg"
+      },
+      {
+       "aktion": "fluss",
+       "punkte": [
+        [
+         -10,
+         0,
+         8.8
+        ],
+        [
+         -3,
+         0.0,
+         9.0
+        ],
+        [
+         4,
+         0.0,
+         9.1
+        ],
+        [
+         11,
+         0,
+         9.0
+        ]
+       ],
+       "material": "kalt",
+       "gross": 0.13,
+       "menge": 18,
+       "tempo": 11,
+       "dauer": 1.7,
+       "gruppe": "berg"
+      },
+      {
+       "aktion": "fluss",
+       "punkte": [
+        [
+         -10,
+         1.8,
+         8.8
+        ],
+        [
+         -3,
+         1.4400000000000002,
+         9.0
+        ],
+        [
+         4,
+         1.62,
+         9.1
+        ],
+        [
+         11,
+         1.8,
+         9.0
+        ]
+       ],
+       "material": "kalt",
+       "gross": 0.13,
+       "menge": 18,
+       "tempo": 11,
+       "dauer": 1.7,
+       "gruppe": "berg"
+      },
+      {
+       "aktion": "bauen",
+       "ids": [
+        "wasser2"
+       ],
+       "art": "poppen",
+       "dauer": 0.3
+      },
+      {
+       "aktion": "bewegen",
+       "ids": [
+        "wasser2"
+       ],
+       "pos": [
+        0,
+        0,
+        0.82
+       ],
+       "dauer": 0.9
+      },
+      {
+       "aktion": "dampf",
+       "pos": [
+        0,
+        0,
+        11.4
+       ],
+       "r": 3,
+       "menge": 26,
+       "gross": 0.65,
+       "dauer": 9.5,
+       "gruppe": "berg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 5,
+   "rolle": "Problem",
+   "einstellungen": [
+    {
+     "text": "Das Eis hält,",
+     "bild": "Hund und Bauherr stehen zufrieden vor dem dampfenden Pool",
+     "kamera": {
+      "folgt": "berg",
+      "ziel": [
+       0.8,
+       -5,
+       9.7
+      ],
+      "winkel": -10,
+      "winkel_ende": -4,
+      "hoehe": 9,
+      "abstand": 13,
+      "abstand_ende": 11.5
+     },
+     "aktionen": [
+      {
+       "aktion": "person",
+       "id": "du",
+       "pose": "stehen",
+       "pos": [
+        -2.2,
+        -6.2,
+        8.0
+       ],
+       "blick": -15,
+       "gross": 1.5,
+       "gruppe": "berg"
+      },
+      {
+       "aktion": "hund",
+       "pose": "sitzen",
+       "pos": [
+        2.4,
+        -6.4,
+        8.0
+       ],
+       "blick": 5,
+       "gross": 1.9,
+       "gruppe": "berg"
+      }
+     ]
+    },
+    {
+     "text": "aber jetzt ist der Berg oben zu schwer",
+     "bild": "Der ganze Eisberg schwankt unter der Last, Eis bröckelt",
+     "kamera": {
+      "folgt": "berg",
+      "ziel": [
+       0,
+       0,
+       5.5
+      ],
+      "winkel": -20,
+      "winkel_ende": -4,
+      "hoehe": 9,
+      "abstand": 26,
+      "abstand_ende": 33
+     },
+     "aktionen": [
+      {
+       "aktion": "person",
+       "id": "du",
+       "pose": "weg"
+      },
+      {
+       "aktion": "hund",
+       "pose": "stehen",
+       "pos": [
+        4.6,
+        -5.8,
+        8.0
+       ],
+       "blick": 0,
+       "gross": 1.9,
+       "gruppe": "berg"
+      },
+      {
+       "aktion": "wackeln",
+       "wort": "aber",
+       "ids": [
+        "berg"
+       ],
+       "grad": 10,
+       "tempo": 1.0,
+       "dauer": 2.6,
+       "achse": "y"
+      },
+      {
+       "aktion": "spritzer",
+       "wort": "jetzt",
+       "pos": [
+        5,
+        -10.5,
+        5
+       ],
+       "material": "schnee",
+       "menge": 50,
+       "staerke": 3,
+       "breite": 2.5,
+       "gross": 0.22,
+       "gruppe": "berg"
+      },
+      {
+       "aktion": "spritzer",
+       "wort": "Berg",
+       "pos": [
+        -5,
+        -10.5,
+        5
+       ],
+       "material": "schnee",
+       "menge": 50,
+       "staerke": 3,
+       "breite": 2.5,
+       "gross": 0.22,
+       "gruppe": "berg"
+      },
+      {
+       "aktion": "spritzer",
+       "wort": "oben",
+       "pos": [
+        7,
+        -10.5,
+        5
+       ],
+       "material": "schnee",
+       "menge": 50,
+       "staerke": 3,
+       "breite": 2.5,
+       "gross": 0.22,
+       "gruppe": "berg"
+      },
+      {
+       "aktion": "spritzer",
+       "wort": "schwer",
+       "pos": [
+        -3,
+        -10.5,
+        5
+       ],
+       "material": "schnee",
+       "menge": 50,
+       "staerke": 3,
+       "breite": 2.5,
+       "gross": 0.22,
+       "gruppe": "berg"
+      },
+      {
+       "aktion": "spritzer",
+       "wort": "jetzt",
+       "pos": [
+        3.8,
+        -2,
+        11.6
+       ],
+       "menge": 60,
+       "staerke": 4,
+       "breite": 1.2,
+       "gross": 0.16,
+       "gruppe": "berg"
+      },
+      {
+       "aktion": "spritzer",
+       "wort": "oben",
+       "pos": [
+        -3.8,
+        -2,
+        11.6
+       ],
+       "menge": 60,
+       "staerke": 4,
+       "breite": 1.2,
+       "gross": 0.16,
+       "gruppe": "berg"
+      },
+      {
+       "aktion": "spritzer",
+       "wort": "schwer",
+       "pos": [
+        3.8,
+        -2,
+        11.6
+       ],
+       "menge": 60,
+       "staerke": 4,
+       "breite": 1.2,
+       "gross": 0.16,
+       "gruppe": "berg"
+      }
+     ]
+    },
+    {
+     "text": "und kippt zur Seite.",
+     "bild": "Der Berg kippt, Wasser schwappt aus der Wanne, der Hund rutscht über das Eis",
+     "kamera": {
+      "folgt": "berg",
+      "ziel": [
+       2,
+       0,
+       5.5
+      ],
+      "winkel": 2,
+      "hoehe": 7,
+      "abstand": 33,
+      "abstand_ende": 36,
+      "ruetteln": 1
+     },
+     "aktionen": [
+      {
+       "aktion": "bewegen",
+       "wort": "kippt",
+       "ids": [
+        "berg"
+       ],
+       "dreh": [
+        0,
+        17,
+        0
+       ],
+       "dauer": 0.8,
+       "kurve": "ruck",
+       "versatz": -0.1
+      },
+      {
+       "aktion": "hund",
+       "wort": "kippt",
+       "pose": "liegen",
+       "weg": [
+        [
+         4.6,
+         -5.8,
+         8.1
+        ],
+        [
+         9.3,
+         -5.2,
+         8.1
+        ]
+       ],
+       "dauer": 0.9,
+       "blick": -60,
+       "danach": "liegen",
+       "gross": 1.9,
+       "versatz": 0.1,
+       "gruppe": "berg"
+      },
+      {
+       "aktion": "spritzer",
+       "wort": "zur",
+       "pos": [
+        4,
+        0,
+        11.5
+       ],
+       "menge": 230,
+       "staerke": 5,
+       "breite": 2.6,
+       "gross": 0.26,
+       "richtung": [
+        7,
+        0,
+        -1
+       ],
+       "gruppe": "berg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 6,
+   "rolle": "Lösung",
+   "einstellungen": [
+    {
+     "text": "Also baust du vier lange Arme übers Wasser",
+     "bild": "Vier gelbe Stahlarme fahren Stück für Stück über das Wasser aus",
+     "kamera": {
+      "folgt": "berg",
+      "ziel": [
+       0,
+       -2,
+       6.5
+      ],
+      "winkel": 24,
+      "winkel_ende": 8,
+      "hoehe": 30,
+      "hoehe_ende": 34,
+      "abstand": 48,
+      "abstand_ende": 54
+     },
+     "aktionen": [
+      {
+       "aktion": "bauen",
+       "wort": "baust",
+       "ids": [
+        "ausleger"
+       ],
+       "art": "poppen",
+       "dauer": 1.6,
+       "versatz": -0.15
+      },
+      {
+       "aktion": "hund",
+       "pose": "liegen",
+       "pos": [
+        9.3,
+        -5.2,
+        8.1
+       ],
+       "blick": -60,
+       "gross": 1.9,
+       "gruppe": "berg"
+      }
+     ]
+    },
+    {
+     "text": "und hängst dicke Schwimmer dran.",
+     "bild": "Orange Auftriebskörper klinken sich ein und richten den Berg wieder auf",
+     "kamera": {
+      "folgt": "berg",
+      "ziel": [
+       9,
+       -11,
+       3
+      ],
+      "ziel_ende": [
+       6,
+       -8,
+       5
+      ],
+      "winkel": 30,
+      "winkel_ende": 20,
+      "hoehe": 10,
+      "abstand": 34,
+      "abstand_ende": 40
+     },
+     "aktionen": [
+      {
+       "aktion": "bauen",
+       "ids": [
+        "beine"
+       ],
+       "art": "wachsen",
+       "dauer": 0.45
+      },
+      {
+       "aktion": "bauen",
+       "wort": "hängst",
+       "ids": [
+        "schwimmer"
+       ],
+       "art": "fallen",
+       "dauer": 0.75,
+       "aus": [
+        0,
+        0,
+        7
+       ],
+       "versatz": -0.2
+      },
+      {
+       "aktion": "bewegen",
+       "wort": "Schwimmer",
+       "ids": [
+        "berg"
+       ],
+       "dreh": [
+        0,
+        0,
+        0
+       ],
+       "dauer": 1.3,
+       "kurve": "feder",
+       "versatz": 0.05
+      },
+      {
+       "aktion": "spritzer",
+       "wort": "Schwimmer",
+       "pos": [
+        15.3,
+        15.3,
+        0.3
+       ],
+       "menge": 90,
+       "staerke": 7.5,
+       "breite": 2.5,
+       "gross": 0.22,
+       "versatz": 0.05
+      },
+      {
+       "aktion": "spritzer",
+       "wort": "Schwimmer",
+       "pos": [
+        15.3,
+        -15.3,
+        0.3
+       ],
+       "menge": 90,
+       "staerke": 7.5,
+       "breite": 2.5,
+       "gross": 0.22,
+       "versatz": 0.05
+      },
+      {
+       "aktion": "spritzer",
+       "wort": "Schwimmer",
+       "pos": [
+        -15.3,
+        15.3,
+        0.3
+       ],
+       "menge": 90,
+       "staerke": 7.5,
+       "breite": 2.5,
+       "gross": 0.22,
+       "versatz": 0.05
+      },
+      {
+       "aktion": "spritzer",
+       "wort": "Schwimmer",
+       "pos": [
+        -15.3,
+        -15.3,
+        0.3
+       ],
+       "menge": 90,
+       "staerke": 7.5,
+       "breite": 2.5,
+       "gross": 0.22,
+       "versatz": 0.05
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 7,
+   "rolle": "Problem",
+   "einstellungen": [
+    {
+     "text": "Der Berg steht wieder gerade,",
+     "bild": "Der Berg liegt ruhig zwischen seinen Schwimmern, der Hund schüttelt sich",
+     "kamera": {
+      "folgt": "berg",
+      "ziel": [
+       2,
+       -3,
+       8.5
+      ],
+      "winkel": -20,
+      "winkel_ende": -12,
+      "hoehe": 15,
+      "abstand": 27,
+      "abstand_ende": 24
+     },
+     "aktionen": [
+      {
+       "aktion": "hund",
+       "pose": "stehen",
+       "pos": [
+        4.8,
+        -6,
+        8.0
+       ],
+       "blick": 10,
+       "gross": 1.9,
+       "gruppe": "berg"
+      }
+     ]
+    },
+    {
+     "text": "aber das Meer zieht ihn in die Wärme,",
+     "bild": "Der Eisberg treibt an einer Palmeninsel vorbei, das Licht wird sommerlich",
+     "kamera": {
+      "folgt": "berg",
+      "ziel": [
+       0,
+       0,
+       4.5
+      ],
+      "winkel": -16,
+      "winkel_ende": -4,
+      "hoehe": 12,
+      "abstand": 52,
+      "abstand_ende": 47
+     },
+     "aktionen": [
+      {
+       "aktion": "bewegen",
+       "wort": "Meer",
+       "ids": [
+        "berg"
+       ],
+       "pos": [
+        0,
+        -13,
+        0
+       ],
+       "dauer": 2.2,
+       "versatz": -0.3
+      },
+      {
+       "aktion": "bauen",
+       "ids": [
+        "insel",
+        "palmen",
+        "palme2"
+       ],
+       "art": "sofort",
+       "dauer": 0.1
+      },
+      {
+       "aktion": "bewegen",
+       "ids": [
+        "inselg"
+       ],
+       "pos": [
+        66,
+        0,
+        0
+       ],
+       "dauer": 2.6,
+       "kurve": "linear"
+      },
+      {
+       "aktion": "licht",
+       "wort": "Meer",
+       "stimmung": "mittag",
+       "dauer": 1.2
+      }
+     ]
+    },
+    {
+     "text": "und in der Sonne wird er immer kleiner.",
+     "bild": "In der Sonne schmilzt der Eisberg sichtbar unter dem Bauwerk weg",
+     "kamera": {
+      "folgt": "berg",
+      "ziel": [
+       0,
+       0,
+       5.5
+      ],
+      "winkel": -8,
+      "winkel_ende": 4,
+      "hoehe": 12,
+      "abstand": 41
+     },
+     "aktionen": [
+      {
+       "aktion": "bewegen",
+       "ids": [
+        "eisg"
+       ],
+       "skala": [
+        0.62,
+        0.62,
+        1
+       ],
+       "dauer": 1.85,
+       "kurve": "linear"
+      },
+      {
+       "aktion": "hund",
+       "pose": "stehen",
+       "weg": [
+        [
+         4.8,
+         -6,
+         8.0
+        ],
+        [
+         2.6,
+         -4.7,
+         8.0
+        ]
+       ],
+       "dauer": 1.1,
+       "danach": "stehen",
+       "blick": 20,
+       "gross": 1.9,
+       "gruppe": "berg"
+      },
+      {
+       "aktion": "spritzer",
+       "wort": "Sonne",
+       "pos": [
+        -6,
+        -8,
+        4
+       ],
+       "menge": 70,
+       "staerke": 1.5,
+       "breite": 5,
+       "gross": 0.22,
+       "versatz": 0.1,
+       "gruppe": "berg"
+      },
+      {
+       "aktion": "spritzer",
+       "wort": "Sonne",
+       "pos": [
+        5,
+        -8.5,
+        4
+       ],
+       "menge": 70,
+       "staerke": 1.5,
+       "breite": 5,
+       "gross": 0.22,
+       "versatz": 0.4,
+       "gruppe": "berg"
+      },
+      {
+       "aktion": "spritzer",
+       "wort": "Sonne",
+       "pos": [
+        0,
+        -9,
+        4
+       ],
+       "menge": 70,
+       "staerke": 1.5,
+       "breite": 5,
+       "gross": 0.22,
+       "versatz": 0.8,
+       "gruppe": "berg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 8,
+   "rolle": "Lösung",
+   "einstellungen": [
+    {
+     "text": "Also baust du eine Maschine,",
+     "bild": "Eine Maschine landet neben dem Pool, Rohre verbinden sie mit Eis und Wanne",
+     "kamera": {
+      "folgt": "berg",
+      "ziel": [
+       -2.8,
+       -4,
+       9.6
+      ],
+      "winkel": -24,
+      "winkel_ende": -34,
+      "hoehe": 16,
+      "abstand": 15,
+      "abstand_ende": 12.5
+     },
+     "aktionen": [
+      {
+       "aktion": "person",
+       "id": "du",
+       "pose": "stehen",
+       "pos": [
+        -0.6,
+        -6.3,
+        8.0
+       ],
+       "blick": -60,
+       "gross": 1.5,
+       "gruppe": "berg"
+      },
+      {
+       "aktion": "bauen",
+       "wort": "baust",
+       "ids": [
+        "pumpe"
+       ],
+       "art": "fallen",
+       "dauer": 0.6,
+       "aus": [
+        0,
+        0,
+        9
+       ],
+       "versatz": -0.15
+      },
+      {
+       "aktion": "bauen",
+       "wort": "Maschine",
+       "ids": [
+        "rohr_kalt",
+        "rohr_warm"
+       ],
+       "art": "poppen",
+       "dauer": 0.5,
+       "versatz": 0
+      }
+     ]
+    },
+    {
+     "text": "die dem Eis die Wärme klaut",
+     "bild": "Leuchtende Wärme wandert aus dem Eis in die Pumpe",
+     "kamera": {
+      "folgt": "berg",
+      "ziel": [
+       -5.0,
+       -5.2,
+       7.9
+      ],
+      "winkel": -30,
+      "winkel_ende": -22,
+      "hoehe": 9,
+      "abstand": 13,
+      "abstand_ende": 11.5
+     },
+     "aktionen": [
+      {
+       "aktion": "fluss",
+       "punkte": [
+        [
+         -6.2,
+         -7.6,
+         4.5
+        ],
+        [
+         -6.2,
+         -6.4,
+         7.4
+        ],
+        [
+         -6.0,
+         -5.9,
+         8.65
+        ],
+        [
+         -4.4,
+         -5.9,
+         8.8
+        ]
+       ],
+       "material": "glut",
+       "menge": 16,
+       "gross": 0.17,
+       "tempo": 5,
+       "dauer": 3.1,
+       "versatz": -0.2,
+       "gruppe": "berg"
+      },
+      {
+       "aktion": "fluss",
+       "punkte": [
+        [
+         -9.5,
+         -4.2,
+         5.0
+        ],
+        [
+         -7.4,
+         -4.9,
+         7.7
+        ],
+        [
+         -6.1,
+         -5.9,
+         8.7
+        ],
+        [
+         -4.4,
+         -5.9,
+         8.8
+        ]
+       ],
+       "material": "glut",
+       "menge": 16,
+       "gross": 0.17,
+       "tempo": 5,
+       "dauer": 3.1,
+       "versatz": -0.2,
+       "gruppe": "berg"
+      }
+     ]
+    },
+    {
+     "text": "und sie in den Pool pumpt.",
+     "bild": "Die Wärme fließt durch das rote Rohr in die Wanne, es brodelt",
+     "kamera": {
+      "folgt": "berg",
+      "ziel": [
+       -1.8,
+       -2.4,
+       11.2
+      ],
+      "winkel": -26,
+      "winkel_ende": -10,
+      "hoehe": 27,
+      "abstand": 14.5,
+      "abstand_ende": 13
+     },
+     "aktionen": [
+      {
+       "aktion": "fluss",
+       "punkte": [
+        [
+         -3.4,
+         -5.4,
+         9.5
+        ],
+        [
+         -3.2,
+         -4.9,
+         11.2
+        ],
+        [
+         -2.8,
+         -4.1,
+         12.25
+        ],
+        [
+         -2.3,
+         -3.2,
+         12.2
+        ],
+        [
+         -1.6,
+         -2.2,
+         11.4
+        ]
+       ],
+       "material": "glut",
+       "menge": 14,
+       "gross": 0.18,
+       "tempo": 5.5,
+       "dauer": 1.6,
+       "versatz": -0.1,
+       "gruppe": "berg"
+      },
+      {
+       "aktion": "dampf",
+       "wort": "sie",
+       "pos": [
+        0,
+        0,
+        11.5
+       ],
+       "r": 3.2,
+       "menge": 34,
+       "gross": 0.8,
+       "dauer": 7.2,
+       "hoehe": 4,
+       "gruppe": "berg"
+      },
+      {
+       "aktion": "spritzer",
+       "wort": "Pool",
+       "pos": [
+        -1.4,
+        -1.9,
+        11.4
+       ],
+       "menge": 70,
+       "staerke": 3.5,
+       "breite": 1.5,
+       "gross": 0.14,
+       "gruppe": "berg"
+      }
+     ]
+    },
+    {
+     "text": "Je heißer das Wasser, desto kälter der Berg.",
+     "bild": "Der Eisberg friert wieder zu und wächst",
+     "kamera": {
+      "folgt": "berg",
+      "ziel": [
+       0,
+       0,
+       5
+      ],
+      "winkel": 6,
+      "winkel_ende": 18,
+      "hoehe": 14,
+      "abstand": 36,
+      "abstand_ende": 41
+     },
+     "aktionen": [
+      {
+       "aktion": "person",
+       "id": "du",
+       "pose": "weg"
+      },
+      {
+       "aktion": "hund",
+       "pose": "sitzen",
+       "pos": [
+        3.6,
+        -5.8,
+        8.0
+       ],
+       "blick": -10,
+       "gross": 1.9,
+       "gruppe": "berg"
+      },
+      {
+       "aktion": "weg",
+       "ids": [
+        "insel",
+        "palmen",
+        "palme2"
+       ],
+       "art": "sofort"
+      },
+      {
+       "aktion": "licht",
+       "stimmung": "tag",
+       "dauer": 1.6
+      },
+      {
+       "aktion": "bewegen",
+       "wort": "desto",
+       "ids": [
+        "eisg"
+       ],
+       "skala": [
+        1.04,
+        1.04,
+        1
+       ],
+       "dauer": 1.0,
+       "kurve": "ruck",
+       "versatz": -0.3
+      },
+      {
+       "aktion": "schnee",
+       "wort": "heißer",
+       "pos": [
+        0,
+        -13,
+        12
+       ],
+       "dauer": 2.6
+      }
+     ]
+    },
+    {
+     "text": "Den Strom machen vier Windräder.",
+     "bild": "Auf den vier Schwimmern wachsen Windräder in die Höhe",
+     "kamera": {
+      "folgt": "berg",
+      "ziel": [
+       0,
+       0,
+       8.5
+      ],
+      "winkel": 28,
+      "winkel_ende": 36,
+      "hoehe": 7,
+      "abstand": 60,
+      "abstand_ende": 56
+     },
+     "aktionen": [
+      {
+       "aktion": "bauen",
+       "wort": "Strom",
+       "ids": [
+        "windraeder"
+       ],
+       "art": "wachsen",
+       "dauer": 1.35,
+       "versatz": -0.15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 9,
+   "rolle": "Problem",
+   "einstellungen": [
+    {
+     "text": "Der Wind macht aber auch Wellen,",
+     "bild": "Der Himmel verdunkelt sich, Sturm und Regen ziehen auf",
+     "kamera": {
+      "folgt": "berg",
+      "ziel": [
+       0,
+       0,
+       7
+      ],
+      "winkel": 36,
+      "winkel_ende": 30,
+      "hoehe": 8,
+      "abstand": 50,
+      "abstand_ende": 45
+     },
+     "aktionen": [
+      {
+       "aktion": "licht",
+       "wort": "macht",
+       "stimmung": "sturm",
+       "dauer": 0.8
+      },
+      {
+       "aktion": "sturm",
+       "wort": "macht",
+       "staerke": 1,
+       "dauer": 0.8
+      },
+      {
+       "aktion": "blitz",
+       "wort": "Wellen"
+      },
+      {
+       "aktion": "hund",
+       "pose": "frieren",
+       "pos": [
+        3.6,
+        -5.8,
+        8.0
+       ],
+       "blick": -30,
+       "gross": 1.9,
+       "gruppe": "berg"
+      }
+     ]
+    },
+    {
+     "text": "und die erste spült den Pool leer.",
+     "bild": "Eine haushohe Welle bricht über den Eisberg und reißt das Wasser aus der Wanne",
+     "kamera": {
+      "folgt": "berg",
+      "ziel": [
+       0,
+       0,
+       8.0
+      ],
+      "winkel": 16,
+      "winkel_ende": 8,
+      "hoehe": 16,
+      "abstand": 37,
+      "abstand_ende": 33,
+      "ruetteln": 1.4
+     },
+     "aktionen": [
+      {
+       "aktion": "welle",
+       "wort": "spült",
+       "um": "berg",
+       "hoehe": 14.5,
+       "richtung": 8,
+       "breite": 8,
+       "tempo": 17,
+       "versatz": 0.05
+      },
+      {
+       "aktion": "spritzer",
+       "wort": "spült",
+       "pos": [
+        -9,
+        -4,
+        10.0
+       ],
+       "menge": 200,
+       "staerke": 10,
+       "breite": 6,
+       "gross": 0.36,
+       "richtung": [
+        8,
+        0,
+        0
+       ],
+       "versatz": -0.35,
+       "gruppe": "berg"
+      },
+      {
+       "aktion": "spritzer",
+       "wort": "spült",
+       "pos": [
+        -5,
+        3,
+        10.0
+       ],
+       "menge": 200,
+       "staerke": 10,
+       "breite": 6,
+       "gross": 0.36,
+       "richtung": [
+        8,
+        0,
+        0
+       ],
+       "versatz": -0.2,
+       "gruppe": "berg"
+      },
+      {
+       "aktion": "spritzer",
+       "wort": "spült",
+       "pos": [
+        -3,
+        -2,
+        10.0
+       ],
+       "menge": 200,
+       "staerke": 10,
+       "breite": 6,
+       "gross": 0.36,
+       "richtung": [
+        8,
+        0,
+        0
+       ],
+       "versatz": -0.05,
+       "gruppe": "berg"
+      },
+      {
+       "aktion": "spritzer",
+       "wort": "spült",
+       "pos": [
+        0,
+        0,
+        10.0
+       ],
+       "menge": 200,
+       "staerke": 10,
+       "breite": 6,
+       "gross": 0.36,
+       "richtung": [
+        8,
+        0,
+        0
+       ],
+       "versatz": 0.1,
+       "gruppe": "berg"
+      },
+      {
+       "aktion": "strahl",
+       "wort": "Pool",
+       "pos": [
+        2,
+        0,
+        11.5
+       ],
+       "richtung": [
+        9,
+        -1,
+        3
+       ],
+       "r": 3,
+       "menge": 300,
+       "gross": 0.3,
+       "dauer": 0.5,
+       "versatz": -0.35,
+       "gruppe": "berg"
+      },
+      {
+       "aktion": "bewegen",
+       "wort": "spült",
+       "ids": [
+        "wasser2"
+       ],
+       "pos": [
+        0,
+        0,
+        -0.6
+       ],
+       "dauer": 0.9
+      },
+      {
+       "aktion": "weg",
+       "wort": "leer",
+       "ids": [
+        "wasser2"
+       ],
+       "art": "sofort"
+      },
+      {
+       "aktion": "wackeln",
+       "wort": "spült",
+       "ids": [
+        "berg"
+       ],
+       "grad": 5,
+       "tempo": 0.9,
+       "dauer": 2,
+       "achse": "y"
+      },
+      {
+       "aktion": "blitz",
+       "wort": "leer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 10,
+   "rolle": "Lösung",
+   "einstellungen": [
+    {
+     "text": "Also setzt du eine Kuppel aus Glas darüber,",
+     "bild": "Rund um die Wanne entsteht eine Holzterrasse, die ersten Glasscheiben fliegen ein",
+     "kamera": {
+      "folgt": "berg",
+      "ziel": [
+       0,
+       0,
+       11.6
+      ],
+      "winkel": -20,
+      "winkel_ende": -4,
+      "hoehe": 22,
+      "abstand": 25,
+      "abstand_ende": 22
+     },
+     "aktionen": [
+      {
+       "aktion": "bauen",
+       "ids": [
+        "terrasse"
+       ],
+       "art": "schieben",
+       "aus": [
+        0,
+        0,
+        -2.2
+       ],
+       "dauer": 0.8
+      },
+      {
+       "aktion": "bauen",
+       "wort": "eine",
+       "ids": [
+        "kuppel"
+       ],
+       "art": "schieben",
+       "aus": [
+        0,
+        0,
+        7
+       ],
+       "dauer": 2.5
+      },
+      {
+       "aktion": "hund",
+       "pose": "sitzen",
+       "pos": [
+        4.6,
+        -7.6,
+        8.0
+       ],
+       "blick": 30,
+       "gross": 1.9,
+       "gruppe": "berg"
+      },
+      {
+       "aktion": "sturm",
+       "wort": "darüber",
+       "staerke": 0,
+       "dauer": 1.6
+      }
+     ]
+    },
+    {
+     "text": "Scheibe für Scheibe.",
+     "bild": "Die letzten Scheiben schließen die Kuppel, das Wasser ist wieder heiß",
+     "kamera": {
+      "folgt": "berg",
+      "ziel": [
+       0,
+       0,
+       12.4
+      ],
+      "winkel": 10,
+      "winkel_ende": 24,
+      "hoehe": 34,
+      "hoehe_ende": 30,
+      "abstand": 19,
+      "abstand_ende": 17.5
+     },
+     "aktionen": [
+      {
+       "aktion": "bauen",
+       "ids": [
+        "wasser3"
+       ],
+       "art": "poppen",
+       "dauer": 0.5
+      },
+      {
+       "aktion": "licht",
+       "stimmung": "tag",
+       "dauer": 1.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 11,
+   "rolle": "Problem",
+   "einstellungen": [
+    {
+     "text": "Aber jetzt ist innen alles voller Dampf,",
+     "bild": "Die Glaskuppel beschlägt von innen, man sieht nichts mehr",
+     "kamera": {
+      "folgt": "berg",
+      "ziel": [
+       0,
+       0,
+       12.6
+      ],
+      "winkel": -14,
+      "winkel_ende": -4,
+      "hoehe": 17,
+      "abstand": 20,
+      "abstand_ende": 17
+     },
+     "aktionen": [
+      {
+       "aktion": "hund",
+       "pose": "schwimmen",
+       "pos": [
+        0.2,
+        -1.2,
+        10.3
+       ],
+       "blick": 0,
+       "gross": 1.9,
+       "gruppe": "berg"
+      },
+      {
+       "aktion": "bauen",
+       "wort": "innen",
+       "ids": [
+        "beschlag"
+       ],
+       "art": "poppen",
+       "dauer": 0.9,
+       "versatz": -0.2
+      },
+      {
+       "aktion": "dampf",
+       "pos": [
+        0,
+        0,
+        11.5
+       ],
+       "r": 3.2,
+       "menge": 30,
+       "gross": 0.8,
+       "dauer": 3.6,
+       "hoehe": 3,
+       "wind": 0,
+       "gruppe": "berg"
+      }
+     ]
+    },
+    {
+     "text": "und dein Hund sieht das Meer nicht mehr.",
+     "bild": "Im Pool: Der Hund schwimmt ratlos im Nebel",
+     "kamera": {
+      "folgt": "berg",
+      "ziel": [
+       0.2,
+       -0.9,
+       11.9
+      ],
+      "winkel": -16,
+      "winkel_ende": 10,
+      "hoehe": 11,
+      "abstand": 3.7,
+      "abstand_ende": 3.5,
+      "brennweite": 17
+     },
+     "aktionen": [
+      {
+       "aktion": "hund",
+       "pose": "schwimmen",
+       "pos": [
+        0.1,
+        -0.2,
+        10.3
+       ],
+       "blick": -10,
+       "gross": 1.9,
+       "gruppe": "berg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 12,
+   "rolle": "Lösung",
+   "einstellungen": [
+    {
+     "text": "Also baust du oben einen Ventilator drauf,",
+     "bild": "Ein gelber Ventilator landet genau auf der Kuppelspitze",
+     "kamera": {
+      "folgt": "berg",
+      "ziel": [
+       0,
+       0,
+       15.2
+      ],
+      "winkel": 24,
+      "winkel_ende": 14,
+      "hoehe": 26,
+      "abstand": 17,
+      "abstand_ende": 14.5
+     },
+     "aktionen": [
+      {
+       "aktion": "bauen",
+       "wort": "baust",
+       "ids": [
+        "ventilator"
+       ],
+       "art": "fallen",
+       "dauer": 0.85,
+       "aus": [
+        0,
+        0,
+        9
+       ]
+      }
+     ]
+    },
+    {
+     "text": "und der pustet den Dampf einfach raus.",
+     "bild": "Der Ventilator zieht den Dampf nach oben, die Kuppel wird klar",
+     "kamera": {
+      "folgt": "berg",
+      "ziel": [
+       0,
+       0,
+       15.0
+      ],
+      "winkel": -22,
+      "winkel_ende": -10,
+      "hoehe": 8,
+      "abstand": 27,
+      "abstand_ende": 24
+     },
+     "aktionen": [
+      {
+       "aktion": "dampf",
+       "wort": "pustet",
+       "pos": [
+        0,
+        0,
+        17.3
+       ],
+       "r": 1.1,
+       "menge": 46,
+       "gross": 1.0,
+       "dauer": 4.2,
+       "hoehe": 8,
+       "wind": 2.5,
+       "versatz": -0.2,
+       "gruppe": "berg"
+      },
+      {
+       "aktion": "bewegen",
+       "wort": "pustet",
+       "ids": [
+        "beschlag"
+       ],
+       "pos": [
+        0,
+        0,
+        6.6
+       ],
+       "skala": [
+        0.02,
+        0.02,
+        0.02
+       ],
+       "dauer": 1.0,
+       "kurve": "ein"
+      },
+      {
+       "aktion": "weg",
+       "wort": "raus",
+       "ids": [
+        "beschlag"
+       ],
+       "art": "sofort",
+       "versatz": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 13,
+   "rolle": "Problem",
+   "einstellungen": [
+    {
+     "text": "Endlich kann er wieder was sehen,",
+     "bild": "Der Hund schaut durch das klare Glas",
+     "kamera": {
+      "folgt": "berg",
+      "ziel": [
+       0.2,
+       -1.2,
+       11.9
+      ],
+      "winkel": 14,
+      "winkel_ende": 4,
+      "hoehe": 9,
+      "abstand": 10.5,
+      "abstand_ende": 8.6
+     },
+     "aktionen": [
+      {
+       "aktion": "hund",
+       "pose": "schwimmen",
+       "pos": [
+        0.2,
+        -1.6,
+        10.3
+       ],
+       "blick": 8,
+       "gross": 1.9,
+       "gruppe": "berg"
+      }
+     ]
+    },
+    {
+     "text": "und zwar ein riesiges Schiff,",
+     "bild": "Hinter dem Eisberg taucht ein riesiges Containerschiff auf",
+     "kamera": {
+      "folgt": "welt",
+      "ziel": [
+       -3,
+       10,
+       11
+      ],
+      "winkel": -16,
+      "winkel_ende": -11,
+      "hoehe": 7,
+      "abstand": 150,
+      "abstand_ende": 138,
+      "brennweite": 62
+     },
+     "aktionen": [
+      {
+       "aktion": "bauen",
+       "ids": [
+        "schiff"
+       ],
+       "art": "sofort",
+       "dauer": 0.1
+      },
+      {
+       "aktion": "bewegen",
+       "ids": [
+        "schiffg"
+       ],
+       "pos": [
+        0,
+        -48,
+        0
+       ],
+       "dauer": 6.4,
+       "kurve": "linear"
+      },
+      {
+       "aktion": "strahl",
+       "pos": [
+        -4.4,
+        -27,
+        0.3
+       ],
+       "richtung": [
+        -5,
+        -1,
+        3
+       ],
+       "r": 1.2,
+       "menge": 170,
+       "gross": 0.34,
+       "dauer": 13,
+       "leben": 0.9,
+       "gruppe": "schiffg",
+       "laut": 0.07
+      },
+      {
+       "aktion": "strahl",
+       "pos": [
+        4.4,
+        -27,
+        0.3
+       ],
+       "richtung": [
+        5,
+        -1,
+        3
+       ],
+       "r": 1.2,
+       "menge": 170,
+       "gross": 0.34,
+       "dauer": 13,
+       "leben": 0.9,
+       "gruppe": "schiffg",
+       "laut": 0.07
+      }
+     ]
+    },
+    {
+     "text": "das genau auf euch zufährt.",
+     "bild": "Der rote Bug kommt direkt auf uns zu",
+     "kamera": {
+      "folgt": "schiffg",
+      "ziel": [
+       0,
+       -26,
+       6.5
+      ],
+      "winkel": 26,
+      "winkel_ende": 14,
+      "hoehe": 3,
+      "abstand": 40,
+      "abstand_ende": 31,
+      "ruetteln": 0.5
+     },
+     "aktionen": []
+    },
+    {
+     "text": "Ein Eisberg kann aber nicht lenken,",
+     "bild": "Von oben: Das Schiff hält genau auf den kleinen Eisberg zu",
+     "kamera": {
+      "folgt": "welt",
+      "ziel": [
+       0,
+       34,
+       0
+      ],
+      "ziel_ende": [
+       0,
+       29,
+       0
+      ],
+      "winkel": -12,
+      "winkel_ende": -4,
+      "hoehe": 42,
+      "abstand": 138,
+      "abstand_ende": 122
+     },
+     "aktionen": [
+      {
+       "aktion": "hund",
+       "pose": "frieren",
+       "pos": [
+        3.2,
+        -6.6,
+        8.0
+       ],
+       "blick": 0,
+       "gross": 1.9,
+       "gruppe": "berg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 14,
+   "rolle": "Lösung",
+   "einstellungen": [
+    {
+     "text": "also schraubst du Propeller an die Schwimmer",
+     "bild": "Große orange Propeller klinken sich an die Schwimmer",
+     "kamera": {
+      "folgt": "berg",
+      "ziel": [
+       -16.8,
+       -15.3,
+       1.4
+      ],
+      "winkel": -46,
+      "winkel_ende": -34,
+      "hoehe": 14,
+      "abstand": 15,
+      "abstand_ende": 13
+     },
+     "aktionen": [
+      {
+       "aktion": "bauen",
+       "wort": "schraubst",
+       "ids": [
+        "motor0",
+        "propeller0",
+        "motor1",
+        "propeller1",
+        "motor2",
+        "propeller2",
+        "motor3",
+        "propeller3"
+       ],
+       "art": "poppen",
+       "dauer": 1.1
+      }
+     ]
+    },
+    {
+     "text": "und fährst ihn einfach zur Seite.",
+     "bild": "Die Propeller schäumen, der ganze Eisberg fährt aus dem Weg",
+     "kamera": {
+      "folgt": "welt",
+      "ziel": [
+       8,
+       12,
+       5
+      ],
+      "ziel_ende": [
+       14,
+       6,
+       5
+      ],
+      "winkel": -24,
+      "winkel_ende": -14,
+      "hoehe": 24,
+      "abstand": 104,
+      "abstand_ende": 96
+     },
+     "aktionen": [
+      {
+       "aktion": "bewegen",
+       "ids": [
+        "schiffg"
+       ],
+       "pos": [
+        0,
+        -205,
+        0
+       ],
+       "dauer": 5.6,
+       "kurve": "linear"
+      },
+      {
+       "aktion": "bewegen",
+       "ids": [
+        "berg"
+       ],
+       "pos": [
+        27,
+        -13,
+        0
+       ],
+       "dauer": 1.9,
+       "versatz": -0.15
+      },
+      {
+       "aktion": "wackeln",
+       "ids": [
+        "berg"
+       ],
+       "grad": 4,
+       "tempo": 0.7,
+       "dauer": 3,
+       "achse": "y"
+      },
+      {
+       "aktion": "strahl",
+       "pos": [
+        -18.7,
+        -15.3,
+        0.3
+       ],
+       "richtung": [
+        -12,
+        0,
+        3.4
+       ],
+       "r": 1.3,
+       "menge": 170,
+       "gross": 0.32,
+       "dauer": 2.6,
+       "leben": 0.9,
+       "versatz": -0.2,
+       "laut": 0.12,
+       "gruppe": "berg"
+      },
+      {
+       "aktion": "strahl",
+       "pos": [
+        -18.7,
+        15.3,
+        0.3
+       ],
+       "richtung": [
+        -12,
+        0,
+        3.4
+       ],
+       "r": 1.3,
+       "menge": 170,
+       "gross": 0.32,
+       "dauer": 2.6,
+       "leben": 0.9,
+       "versatz": -0.2,
+       "laut": 0.12,
+       "gruppe": "berg"
+      },
+      {
+       "aktion": "strahl",
+       "pos": [
+        11.9,
+        -15.3,
+        0.3
+       ],
+       "richtung": [
+        -12,
+        0,
+        3.4
+       ],
+       "r": 1.3,
+       "menge": 170,
+       "gross": 0.32,
+       "dauer": 2.6,
+       "leben": 0.9,
+       "versatz": -0.2,
+       "laut": 0.12,
+       "gruppe": "berg"
+      },
+      {
+       "aktion": "strahl",
+       "pos": [
+        11.9,
+        15.3,
+        0.3
+       ],
+       "richtung": [
+        -12,
+        0,
+        3.4
+       ],
+       "r": 1.3,
+       "menge": 170,
+       "gross": 0.32,
+       "dauer": 2.6,
+       "leben": 0.9,
+       "versatz": -0.2,
+       "laut": 0.12,
+       "gruppe": "berg"
+      }
+     ]
+    },
+    {
+     "text": "Das Schiff fährt ganz knapp vorbei.",
+     "bild": "Das Schiff rauscht nur wenige Meter neben dem Eisberg vorbei",
+     "kamera": {
+      "folgt": "berg",
+      "ziel": [
+       -13,
+       2,
+       7
+      ],
+      "ziel_ende": [
+       -11,
+       -4,
+       7
+      ],
+      "winkel": 34,
+      "winkel_ende": 22,
+      "hoehe": 13,
+      "abstand": 56,
+      "abstand_ende": 50,
+      "ruetteln": 0.4
+     },
+     "aktionen": [
+      {
+       "aktion": "hund",
+       "pose": "sitzen",
+       "pos": [
+        2.6,
+        -6.8,
+        8.0
+       ],
+       "blick": -60,
+       "gross": 1.9,
+       "gruppe": "berg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 15,
+   "rolle": "Ausbau",
+   "einstellungen": [
+    {
+     "text": "Jetzt fehlt nur noch der Spaß:",
+     "bild": "Die Sonne geht unter, der Hund wartet schon",
+     "kamera": {
+      "folgt": "berg",
+      "ziel": [
+       1.0,
+       -3,
+       10.6
+      ],
+      "winkel": -24,
+      "winkel_ende": -14,
+      "hoehe": 10,
+      "abstand": 22,
+      "abstand_ende": 19
+     },
+     "aktionen": [
+      {
+       "aktion": "weg",
+       "ids": [
+        "schiff"
+       ],
+       "art": "sofort"
+      },
+      {
+       "aktion": "licht",
+       "stimmung": "abend",
+       "dauer": 0.5,
+       "versatz": -0.2
+      },
+      {
+       "aktion": "hund",
+       "pose": "sitzen",
+       "pos": [
+        2.6,
+        -7.6,
+        8.0
+       ],
+       "blick": -5,
+       "gross": 1.9,
+       "gruppe": "berg"
+      },
+      {
+       "aktion": "person",
+       "id": "du",
+       "pose": "stehen",
+       "pos": [
+        -1.4,
+        -7.4,
+        8.0
+       ],
+       "blick": 10,
+       "gross": 1.5,
+       "gruppe": "berg"
+      }
+     ]
+    },
+    {
+     "text": "eine Treppe,",
+     "bild": "Stufe für Stufe dreht sich eine Treppe zur Terrasse hinauf",
+     "kamera": {
+      "folgt": "berg",
+      "ziel": [
+       2.4,
+       -6.3,
+       9.5
+      ],
+      "winkel": 22,
+      "winkel_ende": 6,
+      "hoehe": 11,
+      "abstand": 13,
+      "abstand_ende": 11.5
+     },
+     "aktionen": [
+      {
+       "aktion": "bauen",
+       "ids": [
+        "wendeltreppe"
+       ],
+       "art": "poppen",
+       "dauer": 0.6
+      },
+      {
+       "aktion": "hund",
+       "pose": "weg"
+      },
+      {
+       "aktion": "person",
+       "id": "du",
+       "pose": "stehen",
+       "pos": [
+        5.4,
+        -7.6,
+        8.0
+       ],
+       "blick": 60,
+       "gross": 1.9,
+       "gruppe": "berg"
+      }
+     ]
+    },
+    {
+     "text": "eine Sauna",
+     "bild": "Ein Saunafass landet im Schnee",
+     "kamera": {
+      "folgt": "berg",
+      "ziel": [
+       -7.4,
+       -3.8,
+       9.3
+      ],
+      "winkel": -34,
+      "winkel_ende": -28,
+      "hoehe": 12,
+      "abstand": 13.5,
+      "abstand_ende": 12
+     },
+     "aktionen": [
+      {
+       "aktion": "bauen",
+       "ids": [
+        "sauna"
+       ],
+       "art": "fallen",
+       "dauer": 0.55,
+       "aus": [
+        0,
+        0,
+        6
+       ]
+      },
+      {
+       "aktion": "staub",
+       "wort": "Sauna",
+       "pos": [
+        -7.4,
+        -3.6,
+        8.1
+       ],
+       "r": 2,
+       "material": "dampf",
+       "versatz": 0.0,
+       "gruppe": "berg"
+      },
+      {
+       "aktion": "dampf",
+       "wort": "Sauna",
+       "pos": [
+        -6.9,
+        -2.9,
+        12.1
+       ],
+       "r": 0.3,
+       "menge": 9,
+       "gross": 0.4,
+       "dauer": 30,
+       "gruppe": "berg"
+      }
+     ]
+    },
+    {
+     "text": "und eine Rutsche direkt ins Meer.",
+     "bild": "Eine orange Rutsche windet sich um den Berg, der Hund saust hinunter ins Wasser",
+     "kamera": {
+      "folgt": "berg",
+      "ziel": [
+       10,
+       -3.5,
+       8
+      ],
+      "ziel_ende": [
+       16.5,
+       5.5,
+       3
+      ],
+      "winkel": 44,
+      "winkel_ende": 62,
+      "hoehe": 19,
+      "abstand": 25,
+      "abstand_ende": 22
+     },
+     "aktionen": [
+      {
+       "aktion": "person",
+       "id": "du",
+       "pose": "weg"
+      },
+      {
+       "aktion": "bauen",
+       "ids": [
+        "rutsche"
+       ],
+       "art": "poppen",
+       "dauer": 0.75
+      },
+      {
+       "aktion": "hund",
+       "wort": "Rutsche",
+       "pose": "liegen",
+       "weg": [
+        [
+         5.4,
+         -2.6,
+         10.68
+        ],
+        [
+         9.8,
+         -5.4,
+         10.08
+        ],
+        [
+         14.6,
+         -5.6,
+         8.68
+        ],
+        [
+         18.2,
+         -1,
+         5.779999999999999
+        ],
+        [
+         18.6,
+         4.4,
+         3.08
+        ],
+        [
+         17.8,
+         9.4,
+         0.53
+        ]
+       ],
+       "dauer": 1.35,
+       "danach": "schwimmen",
+       "kurve": "linear",
+       "gross": 1.9,
+       "versatz": 0.15,
+       "gruppe": "berg"
+      },
+      {
+       "aktion": "spritzer",
+       "wort": "Meer",
+       "pos": [
+        18,
+        10,
+        0.4
+       ],
+       "menge": 200,
+       "staerke": 9,
+       "breite": 2,
+       "gross": 0.26,
+       "versatz": 0.05,
+       "gruppe": "berg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 16,
+   "rolle": "Finale",
+   "einstellungen": [
+    {
+     "text": "Das ist der einzige Eisberg",
+     "bild": "Das fertige Bauwerk unter dem Polarlicht, alle Lichter an",
+     "kamera": {
+      "folgt": "berg",
+      "ziel": [
+       0,
+       0,
+       9.0
+      ],
+      "winkel": -46,
+      "winkel_ende": -18,
+      "hoehe": 10,
+      "hoehe_ende": 14,
+      "abstand": 56,
+      "abstand_ende": 47
+     },
+     "aktionen": [
+      {
+       "aktion": "licht",
+       "stimmung": "nacht",
+       "dauer": 0.5,
+       "versatz": -0.25
+      },
+      {
+       "aktion": "bauen",
+       "ids": [
+        "laternen",
+        "ketten",
+        "liegen"
+       ],
+       "art": "poppen",
+       "dauer": 0.9,
+       "versatz": -0.3
+      },
+      {
+       "aktion": "hund",
+       "pose": "weg"
+      },
+      {
+       "aktion": "person",
+       "id": "gast",
+       "pose": "stehen",
+       "pos": [
+        1.4,
+        -1.6,
+        10.6
+       ],
+       "blick": 20,
+       "gruppe": "berg"
+      },
+      {
+       "aktion": "person",
+       "id": "gast2",
+       "pose": "stehen",
+       "pos": [
+        -1.1,
+        -2.0,
+        10.6
+       ],
+       "blick": -30,
+       "gruppe": "berg"
+      },
+      {
+       "aktion": "dampf",
+       "pos": [
+        0,
+        0,
+        11.4
+       ],
+       "r": 2.6,
+       "menge": 14,
+       "gross": 0.4,
+       "dauer": 30,
+       "hoehe": 1.7,
+       "wind": 0.2,
+       "gruppe": "berg"
+      }
+     ]
+    },
+    {
+     "text": "mit Heizung, Motor und Blick aufs Meer.",
+     "bild": "Blick von schräg oben durch die Glaskuppel in den leuchtenden Pool",
+     "kamera": {
+      "folgt": "berg",
+      "ziel": [
+       0,
+       0,
+       11.4
+      ],
+      "winkel": -16,
+      "winkel_ende": 10,
+      "hoehe": 31,
+      "abstand": 27,
+      "abstand_ende": 21
+     },
+     "aktionen": []
+    },
+    {
+     "text": "Und dein Hund?",
+     "bild": "Im dampfenden Pool baden zwei blaue Gäste, vom Hund keine Spur",
+     "kamera": {
+      "folgt": "berg",
+      "ziel": [
+       0.1,
+       -1.5,
+       11.7
+      ],
+      "winkel": 6,
+      "winkel_ende": 12,
+      "hoehe": 15,
+      "abstand": 8.6,
+      "abstand_ende": 7.9
+     },
+     "aktionen": []
+    },
+    {
+     "text": "Der liegt daneben im Schnee.",
+     "bild": "Der Hund schläft zufrieden im Schnee, die Kamera gibt den Blick auf das ganze Bauwerk frei",
+     "kamera": {
+      "folgt": "berg",
+      "ziel": [
+       3.4,
+       -8.6,
+       8.7
+      ],
+      "ziel_ende": [
+       2.8,
+       -7.4,
+       9.5
+      ],
+      "winkel": 10,
+      "winkel_ende": 15,
+      "hoehe": 9,
+      "hoehe_ende": 11,
+      "abstand": 7.5,
+      "abstand_ende": 13
+     },
+     "aktionen": [
+      {
+       "aktion": "hund",
+       "pose": "schlafen",
+       "pos": [
+        3.4,
+        -8.8,
+        8.0
+       ],
+       "blick": -40,
+       "gross": 1.9,
+       "gruppe": "berg"
+      },
+      {
+       "aktion": "schnee",
+       "pos": [
+        27,
+        -13,
+        13
+       ],
+       "dauer": 9
+      }
+     ]
+    },
+    {
+     "text": "Fertig ist sein Whirlpool.",
+     "bild": "Schlussbild: Das ganze Bauwerk leuchtet unter dem Polarlicht, vorn schläft der Hund",
+     "kamera": {
+      "folgt": "berg",
+      "ziel": [
+       1.0,
+       -3.0,
+       11.4
+      ],
+      "ziel_ende": [
+       0,
+       0,
+       9.2
+      ],
+      "winkel": 20,
+      "winkel_ende": 30,
+      "hoehe": 12,
+      "hoehe_ende": 13,
+      "abstand": 24,
+      "abstand_ende": 47
+     },
+     "aktionen": []
+    }
+   ]
+  }
+ ]
+}

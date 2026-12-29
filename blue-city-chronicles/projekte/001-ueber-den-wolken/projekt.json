@@ -1,0 +1,124 @@
+{
+  "titel": "Was passiert, wenn eine Stadt plötzlich über den Wolken entsteht?",
+  "thema": "Eine Stadt über den Wolken",
+  "idee": "Eine Stadt drei Kilometer über dem Boden überlebt, weil ihre Türme sich gegenseitig stützen und sie ihr Wasser aus den Wolken trinkt.",
+  "beschreibung": "Drei Kilometer über dem Boden, und das Wasser kommt aus den Wolken. ☁️ #Zukunft #Architektur #Megastadt #Stadtderzukunft #Wissen",
+  "umgebung": "wolken",
+  "seed": 1,
+  "fakten": [
+    "Belegt: Nebelnetze zur Trinkwassergewinnung gibt es wirklich, zum Beispiel in Marokko und Chile.",
+    "Belegt: Hohe, schlanke Türme schwingen im Wind; Verbindungen zwischen Türmen können sie versteifen.",
+    "Annahme: Die Stadt selbst, ihre Höhe von drei Kilometern und die Versorgung allein durch Nebelnetze sind erfunden.",
+    "Vereinfachung: Manche Wolken reichen deutlich höher als drei Kilometer, dort scheint also nicht immer die Sonne.",
+    "Darstellung: Das Schwanken des Turms ist zur Verdeutlichung stark überhöht."
+  ],
+  "szenen": [
+    {
+      "nr": 1,
+      "rolle": "Hook",
+      "zeit": "morgen",
+      "einstellungen": [
+        {
+          "shot": "enthuellung",
+          "text": "Was passiert, wenn eine Stadt plötzlich über den Wolken entsteht?"
+        }
+      ]
+    },
+    {
+      "nr": 2,
+      "rolle": "Einleitung",
+      "zeit": "morgen",
+      "einstellungen": [
+        {
+          "shot": "vogel",
+          "text": "Drei Kilometer über dem Boden beginnt hier der Alltag."
+        },
+        {
+          "shot": "wolkenflug",
+          "text": "Unten regnet es. Oben scheint die Sonne."
+        },
+        {
+          "shot": "luftkreis",
+          "text": "Hunderte Türme ragen durch die Wolkendecke, und keiner von ihnen steht allein."
+        }
+      ]
+    },
+    {
+      "nr": 3,
+      "rolle": "Entwicklung",
+      "zeit": "morgen",
+      "einstellungen": [
+        {
+          "shot": "schwingen",
+          "text": "Denn in dieser Höhe bringt der Wind jeden einzelnen Turm zum Schwingen."
+        },
+        {
+          "shot": "bruecke_waechst",
+          "text": "Deshalb halten sich die Häuser gegenseitig fest:"
+        },
+        {
+          "shot": "bruecke",
+          "text": "mit Brücken, so breit wie eine Straße."
+        },
+        {
+          "shot": "strasse",
+          "text": "Hier gehen die Menschen zur Arbeit,"
+        },
+        {
+          "shot": "nahaufnahme",
+          "text": "zur Schule, in den Park."
+        },
+        {
+          "shot": "bahn",
+          "text": "Zwischen den Vierteln gleiten lautlose Bahnen."
+        },
+        {
+          "shot": "tiefblick",
+          "text": "Den Erdboden braucht niemand mehr."
+        }
+      ]
+    },
+    {
+      "nr": 4,
+      "rolle": "Überraschung",
+      "zeit": "morgen",
+      "einstellungen": [
+        {
+          "shot": "turm_orbit",
+          "text": "Doch das Erstaunlichste übersieht man leicht:"
+        },
+        {
+          "shot": "netze_fern",
+          "text": "Diese Stadt trinkt die Wolken."
+        },
+        {
+          "shot": "netze",
+          "text": "Feine Netze zwischen den Türmen fangen den Nebel ein,"
+        },
+        {
+          "shot": "tropfen",
+          "text": "Tropfen für Tropfen."
+        },
+        {
+          "shot": "wasser",
+          "text": "So wird aus Wolken Trinkwasser."
+        }
+      ]
+    },
+    {
+      "nr": 5,
+      "rolle": "Finale",
+      "zeit": "abend",
+      "einstellungen": [
+        {
+          "shot": "kind",
+          "text": "Und irgendwann fragt ein Kind, das hier oben geboren wurde:"
+        },
+        {
+          "shot": "finale",
+          "text": "Wie fühlt sich eigentlich Regen an?"
+        }
+      ]
+    }
+  ]
+}

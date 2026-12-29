@@ -1,0 +1,843 @@
+[
+ {
+  "start": 0.0,
+  "ende": 1.28,
+  "woerter": [
+   "Mein",
+   "Nachbar",
+   "wollte",
+   "nur"
+  ]
+ },
+ {
+  "start": 1.28,
+  "ende": 2.48,
+  "woerter": [
+   "einen",
+   "kleinen",
+   "Pool",
+   "bauen."
+  ]
+ },
+ {
+  "start": 2.48,
+  "ende": 3.28,
+  "woerter": [
+   "Jetzt",
+   "gehört",
+   "ihm"
+  ]
+ },
+ {
+  "start": 3.28,
+  "ende": 4.4,
+  "woerter": [
+   "die",
+   "halbe",
+   "Straße."
+  ]
+ },
+ {
+  "start": 4.4,
+  "ende": 5.36,
+  "woerter": [
+   "Das",
+   "ist",
+   "Günther."
+  ]
+ },
+ {
+  "start": 5.36,
+  "ende": 6.64,
+  "woerter": [
+   "Günther",
+   "hat",
+   "jede",
+   "Woche"
+  ]
+ },
+ {
+  "start": 6.64,
+  "ende": 7.6,
+  "woerter": [
+   "eine",
+   "neue",
+   "Idee."
+  ]
+ },
+ {
+  "start": 7.6,
+  "ende": 8.32,
+  "woerter": [
+   "Heute",
+   "sind",
+   "es"
+  ]
+ },
+ {
+  "start": 8.32,
+  "ende": 9.52,
+  "woerter": [
+   "38",
+   "Grad,"
+  ]
+ },
+ {
+  "start": 9.52,
+  "ende": 10.24,
+  "woerter": [
+   "und",
+   "er",
+   "will",
+   "nur"
+  ]
+ },
+ {
+  "start": 10.24,
+  "ende": 11.52,
+  "woerter": [
+   "seine",
+   "Füße",
+   "abkühlen."
+  ]
+ },
+ {
+  "start": 11.52,
+  "ende": 12.4,
+  "woerter": [
+   "Also",
+   "gräbt",
+   "er",
+   "ein"
+  ]
+ },
+ {
+  "start": 12.4,
+  "ende": 13.52,
+  "woerter": [
+   "Loch",
+   "in",
+   "seinen",
+   "Rasen."
+  ]
+ },
+ {
+  "start": 13.52,
+  "ende": 15.04,
+  "woerter": [
+   "Das",
+   "bin",
+   "ich,",
+   "Norbert."
+  ]
+ },
+ {
+  "start": 15.04,
+  "ende": 15.76,
+  "woerter": [
+   "Ich",
+   "will",
+   "nur",
+   "in"
+  ]
+ },
+ {
+  "start": 15.76,
+  "ende": 17.2,
+  "woerter": [
+   "Ruhe",
+   "meinen",
+   "Tee",
+   "trinken."
+  ]
+ },
+ {
+  "start": 17.2,
+  "ende": 18.16,
+  "woerter": [
+   "Dann",
+   "trifft",
+   "Günther",
+   "mit"
+  ]
+ },
+ {
+  "start": 18.16,
+  "ende": 19.6,
+  "woerter": [
+   "der",
+   "Schaufel",
+   "das",
+   "Wasserrohr."
+  ]
+ },
+ {
+  "start": 19.6,
+  "ende": 20.32,
+  "woerter": [
+   "Sein",
+   "Loch",
+   "ist"
+  ]
+ },
+ {
+  "start": 20.32,
+  "ende": 21.12,
+  "woerter": [
+   "sofort",
+   "voll."
+  ]
+ },
+ {
+  "start": 21.12,
+  "ende": 22.16,
+  "woerter": [
+   "Aber",
+   "bei",
+   "allen",
+   "anderen"
+  ]
+ },
+ {
+  "start": 22.16,
+  "ende": 23.6,
+  "woerter": [
+   "kommt",
+   "kein",
+   "Tropfen",
+   "mehr."
+  ]
+ },
+ {
+  "start": 23.6,
+  "ende": 24.72,
+  "woerter": [
+   "Auch",
+   "nicht",
+   "bei",
+   "Regina,"
+  ]
+ },
+ {
+  "start": 24.72,
+  "ende": 25.92,
+  "woerter": [
+   "die",
+   "gerade",
+   "voller",
+   "Schaum"
+  ]
+ },
+ {
+  "start": 25.92,
+  "ende": 26.96,
+  "woerter": [
+   "unter",
+   "der",
+   "Dusche",
+   "steht."
+  ]
+ },
+ {
+  "start": 26.96,
+  "ende": 28.08,
+  "woerter": [
+   "Günther",
+   "verkauft",
+   "jetzt"
+  ]
+ },
+ {
+  "start": 28.08,
+  "ende": 28.72,
+  "woerter": [
+   "sein",
+   "Wasser,"
+  ]
+ },
+ {
+  "start": 28.72,
+  "ende": 29.6,
+  "woerter": [
+   "aber",
+   "nicht",
+   "für",
+   "Geld."
+  ]
+ },
+ {
+  "start": 29.6,
+  "ende": 30.64,
+  "woerter": [
+   "Ein",
+   "Eimer",
+   "kostet"
+  ]
+ },
+ {
+  "start": 30.64,
+  "ende": 31.6,
+  "woerter": [
+   "ein",
+   "Stück",
+   "Garten."
+  ]
+ },
+ {
+  "start": 31.6,
+  "ende": 32.8,
+  "woerter": [
+   "Einmal",
+   "duschen",
+   "kostet"
+  ]
+ },
+ {
+  "start": 32.8,
+  "ende": 33.76,
+  "woerter": [
+   "den",
+   "ganzen",
+   "Garten."
+  ]
+ },
+ {
+  "start": 33.76,
+  "ende": 34.56,
+  "woerter": [
+   "Nach",
+   "drei",
+   "Tagen"
+  ]
+ },
+ {
+  "start": 34.56,
+  "ende": 35.44,
+  "woerter": [
+   "reicht",
+   "sein",
+   "Pool"
+  ]
+ },
+ {
+  "start": 35.44,
+  "ende": 36.72,
+  "woerter": [
+   "über",
+   "vier",
+   "Grundstücke."
+  ]
+ },
+ {
+  "start": 36.72,
+  "ende": 37.76,
+  "woerter": [
+   "Regina",
+   "lässt",
+   "sich"
+  ]
+ },
+ {
+  "start": 37.76,
+  "ende": 38.64,
+  "woerter": [
+   "das",
+   "nicht",
+   "gefallen."
+  ]
+ },
+ {
+  "start": 38.64,
+  "ende": 39.36,
+  "woerter": [
+   "Sie",
+   "baut",
+   "einen"
+  ]
+ },
+ {
+  "start": 39.36,
+  "ende": 40.08,
+  "woerter": [
+   "eigenen",
+   "Pool,"
+  ]
+ },
+ {
+  "start": 40.08,
+  "ende": 41.12,
+  "woerter": [
+   "doppelt",
+   "so",
+   "tief,"
+  ]
+ },
+ {
+  "start": 41.12,
+  "ende": 42.08,
+  "woerter": [
+   "oben",
+   "auf",
+   "ihr",
+   "Dach."
+  ]
+ },
+ {
+  "start": 42.08,
+  "ende": 43.44,
+  "woerter": [
+   "Günther",
+   "baut",
+   "eine",
+   "Rutsche."
+  ]
+ },
+ {
+  "start": 43.44,
+  "ende": 44.88,
+  "woerter": [
+   "Regina",
+   "baut",
+   "drei."
+  ]
+ },
+ {
+  "start": 44.88,
+  "ende": 46.24,
+  "woerter": [
+   "Und",
+   "dann",
+   "kommt",
+   "Basti."
+  ]
+ },
+ {
+  "start": 46.24,
+  "ende": 47.2,
+  "woerter": [
+   "Basti",
+   "will",
+   "immer"
+  ]
+ },
+ {
+  "start": 47.2,
+  "ende": 47.84,
+  "woerter": [
+   "nur",
+   "helfen."
+  ]
+ },
+ {
+  "start": 47.84,
+  "ende": 48.56,
+  "woerter": [
+   "Er",
+   "will",
+   "die",
+   "zwei"
+  ]
+ },
+ {
+  "start": 48.56,
+  "ende": 50.0,
+  "woerter": [
+   "Pools",
+   "verbinden",
+   "und",
+   "dreht"
+  ]
+ },
+ {
+  "start": 50.0,
+  "ende": 50.96,
+  "woerter": [
+   "am",
+   "falschen",
+   "Rad."
+  ]
+ },
+ {
+  "start": 50.96,
+  "ende": 52.72,
+  "woerter": [
+   "Reginas",
+   "Dachpool",
+   "läuft",
+   "aus,"
+  ]
+ },
+ {
+  "start": 52.72,
+  "ende": 54.08,
+  "woerter": [
+   "einmal",
+   "durchs",
+   "ganze",
+   "Haus,"
+  ]
+ },
+ {
+  "start": 54.08,
+  "ende": 54.96,
+  "woerter": [
+   "und",
+   "kommt",
+   "vorne",
+   "durch"
+  ]
+ },
+ {
+  "start": 54.96,
+  "ende": 56.56,
+  "woerter": [
+   "den",
+   "Briefschlitz",
+   "wieder",
+   "raus."
+  ]
+ },
+ {
+  "start": 56.56,
+  "ende": 57.68,
+  "woerter": [
+   "Jetzt",
+   "steht",
+   "die",
+   "ganze"
+  ]
+ },
+ {
+  "start": 57.68,
+  "ende": 58.8,
+  "woerter": [
+   "Straße",
+   "unter",
+   "Wasser."
+  ]
+ },
+ {
+  "start": 58.8,
+  "ende": 59.52,
+  "woerter": [
+   "Die",
+   "Post",
+   "kommt"
+  ]
+ },
+ {
+  "start": 59.52,
+  "ende": 60.64,
+  "woerter": [
+   "mit",
+   "dem",
+   "Schlauchboot,"
+  ]
+ },
+ {
+  "start": 60.64,
+  "ende": 61.76,
+  "woerter": [
+   "und",
+   "mein",
+   "Auto",
+   "parkt"
+  ]
+ },
+ {
+  "start": 61.76,
+  "ende": 62.56,
+  "woerter": [
+   "in",
+   "einem",
+   "Baum."
+  ]
+ },
+ {
+  "start": 62.56,
+  "ende": 63.6,
+  "woerter": [
+   "Nur",
+   "Oma",
+   "Elli"
+  ]
+ },
+ {
+  "start": 63.6,
+  "ende": 64.32,
+  "woerter": [
+   "bleibt",
+   "ruhig."
+  ]
+ },
+ {
+  "start": 64.32,
+  "ende": 65.6,
+  "woerter": [
+   "Sie",
+   "erfindet",
+   "Maschinen."
+  ]
+ },
+ {
+  "start": 65.6,
+  "ende": 67.36,
+  "woerter": [
+   "Aus",
+   "30",
+   "Staubsaugern",
+   "baut"
+  ]
+ },
+ {
+  "start": 67.36,
+  "ende": 68.72,
+  "woerter": [
+   "sie",
+   "eine",
+   "riesige",
+   "Pumpe."
+  ]
+ },
+ {
+  "start": 68.72,
+  "ende": 70.08,
+  "woerter": [
+   "Die",
+   "saugt",
+   "alles",
+   "weg:"
+  ]
+ },
+ {
+  "start": 70.08,
+  "ende": 71.36,
+  "woerter": [
+   "das",
+   "Wasser,",
+   "die",
+   "Rutschen,"
+  ]
+ },
+ {
+  "start": 71.36,
+  "ende": 72.64,
+  "woerter": [
+   "und",
+   "Günthers",
+   "Haare."
+  ]
+ },
+ {
+  "start": 72.64,
+  "ende": 73.28,
+  "woerter": [
+   "Die",
+   "Straße",
+   "ist"
+  ]
+ },
+ {
+  "start": 73.28,
+  "ende": 74.0,
+  "woerter": [
+   "wieder",
+   "trocken,"
+  ]
+ },
+ {
+  "start": 74.0,
+  "ende": 74.64,
+  "woerter": [
+   "und",
+   "alle",
+   "wollen"
+  ]
+ },
+ {
+  "start": 74.64,
+  "ende": 75.68,
+  "woerter": [
+   "ihre",
+   "Gärten",
+   "zurück."
+  ]
+ },
+ {
+  "start": 75.68,
+  "ende": 77.2,
+  "woerter": [
+   "Aber",
+   "Günther",
+   "hat",
+   "Verträge."
+  ]
+ },
+ {
+  "start": 77.2,
+  "ende": 79.36,
+  "woerter": [
+   "Unterschrieben,",
+   "auf",
+   "nassen",
+   "Handtüchern."
+  ]
+ },
+ {
+  "start": 79.36,
+  "ende": 80.4,
+  "woerter": [
+   "14",
+   "Gärten."
+  ]
+ },
+ {
+  "start": 80.4,
+  "ende": 81.28,
+  "woerter": [
+   "Alles",
+   "seins."
+  ]
+ },
+ {
+  "start": 81.28,
+  "ende": 81.92,
+  "woerter": [
+   "Dann",
+   "lese",
+   "ich"
+  ]
+ },
+ {
+  "start": 81.92,
+  "ende": 83.12,
+  "woerter": [
+   "das",
+   "Kleingedruckte:"
+  ]
+ },
+ {
+  "start": 83.12,
+  "ende": 84.32,
+  "woerter": [
+   "Wer",
+   "den",
+   "Garten",
+   "hat,"
+  ]
+ },
+ {
+  "start": 84.32,
+  "ende": 84.88,
+  "woerter": [
+   "muss",
+   "auch",
+   "den"
+  ]
+ },
+ {
+  "start": 84.88,
+  "ende": 85.84,
+  "woerter": [
+   "Rasen",
+   "mähen."
+  ]
+ },
+ {
+  "start": 85.84,
+  "ende": 86.96,
+  "woerter": [
+   "14",
+   "Gärten."
+  ]
+ },
+ {
+  "start": 86.96,
+  "ende": 88.56,
+  "woerter": [
+   "Bei",
+   "38",
+   "Grad."
+  ]
+ },
+ {
+  "start": 88.56,
+  "ende": 89.52,
+  "woerter": [
+   "Jeden",
+   "Samstag."
+  ]
+ },
+ {
+  "start": 89.52,
+  "ende": 90.48,
+  "woerter": [
+   "Und",
+   "wer",
+   "liegt",
+   "jetzt"
+  ]
+ },
+ {
+  "start": 90.48,
+  "ende": 91.6,
+  "woerter": [
+   "ganz",
+   "allein",
+   "im",
+   "Pool?"
+  ]
+ },
+ {
+  "start": 91.6,
+  "ende": 92.08,
+  "woerter": [
+   "Ich."
+  ]
+ },
+ {
+  "start": 92.08,
+  "ende": 93.04,
+  "woerter": [
+   "Endlich",
+   "Ruhe."
+  ]
+ },
+ {
+  "start": 93.04,
+  "ende": 94.24,
+  "woerter": [
+   "Bis",
+   "nachts",
+   "nebenan"
+  ]
+ },
+ {
+  "start": 94.24,
+  "ende": 95.36,
+  "woerter": [
+   "ein",
+   "Bagger",
+   "angeht."
+  ]
+ },
+ {
+  "start": 95.36,
+  "ende": 96.64,
+  "woerter": [
+   "Regina",
+   "will",
+   "nur",
+   "einen"
+  ]
+ },
+ {
+  "start": 96.64,
+  "ende": 98.01,
+  "woerter": [
+   "kleinen",
+   "Keller",
+   "bauen."
+  ]
+ }
+]

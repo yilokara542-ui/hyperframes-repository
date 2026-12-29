@@ -1,0 +1,763 @@
+[
+ {
+  "start": 0.081,
+  "ende": 0.601,
+  "woerter": [
+   "Dein",
+   "Hund",
+   "will"
+  ]
+ },
+ {
+  "start": 0.601,
+  "ende": 1.241,
+  "woerter": [
+   "ein",
+   "Konzert",
+   "im"
+  ]
+ },
+ {
+  "start": 1.241,
+  "ende": 2.001,
+  "woerter": [
+   "Hafen",
+   "geben."
+  ]
+ },
+ {
+  "start": 2.001,
+  "ende": 2.601,
+  "woerter": [
+   "Also",
+   "baust",
+   "du"
+  ]
+ },
+ {
+  "start": 2.601,
+  "ende": 3.281,
+  "woerter": [
+   "ihm",
+   "eine",
+   "Bühne"
+  ]
+ },
+ {
+  "start": 3.281,
+  "ende": 3.761,
+  "woerter": [
+   "ans",
+   "Wasser"
+  ]
+ },
+ {
+  "start": 3.761,
+  "ende": 4.601,
+  "woerter": [
+   "und",
+   "stellst",
+   "40"
+  ]
+ },
+ {
+  "start": 4.601,
+  "ende": 5.561,
+  "woerter": [
+   "Stühle",
+   "davor."
+  ]
+ },
+ {
+  "start": 5.561,
+  "ende": 6.281,
+  "woerter": [
+   "Doch",
+   "beim",
+   "ersten"
+  ]
+ },
+ {
+  "start": 6.281,
+  "ende": 6.961,
+  "woerter": [
+   "Ton",
+   "rauscht",
+   "ein"
+  ]
+ },
+ {
+  "start": 6.961,
+  "ende": 8.121,
+  "woerter": [
+   "riesiges",
+   "Schiff",
+   "vorbei"
+  ]
+ },
+ {
+  "start": 8.121,
+  "ende": 8.481,
+  "woerter": [
+   "und",
+   "alle"
+  ]
+ },
+ {
+  "start": 8.481,
+  "ende": 9.762,
+  "woerter": [
+   "werden",
+   "klatschnass."
+  ]
+ },
+ {
+  "start": 9.762,
+  "ende": 10.362,
+  "woerter": [
+   "Also",
+   "hebst",
+   "du"
+  ]
+ },
+ {
+  "start": 10.362,
+  "ende": 10.882,
+  "woerter": [
+   "die",
+   "Bühne",
+   "mit"
+  ]
+ },
+ {
+  "start": 10.882,
+  "ende": 11.282,
+  "woerter": [
+   "dem",
+   "Kran"
+  ]
+ },
+ {
+  "start": 11.282,
+  "ende": 11.802,
+  "woerter": [
+   "auf",
+   "das",
+   "alte"
+  ]
+ },
+ {
+  "start": 11.802,
+  "ende": 13.042,
+  "woerter": [
+   "Lagerhaus",
+   "nebenan."
+  ]
+ },
+ {
+  "start": 13.042,
+  "ende": 13.642,
+  "woerter": [
+   "Nur",
+   "stehen",
+   "die"
+  ]
+ },
+ {
+  "start": 13.642,
+  "ende": 14.722,
+  "woerter": [
+   "Zuschauer",
+   "jetzt",
+   "unten"
+  ]
+ },
+ {
+  "start": 14.722,
+  "ende": 15.162,
+  "woerter": [
+   "und",
+   "finden"
+  ]
+ },
+ {
+  "start": 15.162,
+  "ende": 16.162,
+  "woerter": [
+   "keine",
+   "Treppe."
+  ]
+ },
+ {
+  "start": 16.162,
+  "ende": 16.762,
+  "woerter": [
+   "Deshalb",
+   "baust",
+   "du"
+  ]
+ },
+ {
+  "start": 16.762,
+  "ende": 17.895,
+  "woerter": [
+   "eine",
+   "Rolltreppe",
+   "quer"
+  ]
+ },
+ {
+  "start": 17.895,
+  "ende": 18.802,
+  "woerter": [
+   "durchs",
+   "Lagerhaus,"
+  ]
+ },
+ {
+  "start": 18.802,
+  "ende": 20.042,
+  "woerter": [
+   "82",
+   "Meter",
+   "lang"
+  ]
+ },
+ {
+  "start": 20.042,
+  "ende": 20.642,
+  "woerter": [
+   "und",
+   "krumm",
+   "wie"
+  ]
+ },
+ {
+  "start": 20.642,
+  "ende": 21.603,
+  "woerter": [
+   "eine",
+   "Wurst."
+  ]
+ },
+ {
+  "start": 21.603,
+  "ende": 22.163,
+  "woerter": [
+   "Oben",
+   "sieht",
+   "die"
+  ]
+ },
+ {
+  "start": 22.163,
+  "ende": 22.91,
+  "woerter": [
+   "letzte",
+   "Reihe",
+   "aber"
+  ]
+ },
+ {
+  "start": 22.91,
+  "ende": 23.923,
+  "woerter": [
+   "nur",
+   "Hinterköpfe."
+  ]
+ },
+ {
+  "start": 23.923,
+  "ende": 24.563,
+  "woerter": [
+   "Also",
+   "baust",
+   "du"
+  ]
+ },
+ {
+  "start": 24.563,
+  "ende": 25.283,
+  "woerter": [
+   "die",
+   "Sitze",
+   "rund"
+  ]
+ },
+ {
+  "start": 25.283,
+  "ende": 26.003,
+  "woerter": [
+   "um",
+   "die",
+   "Bühne,"
+  ]
+ },
+ {
+  "start": 26.003,
+  "ende": 26.523,
+  "woerter": [
+   "Reihe",
+   "für"
+  ]
+ },
+ {
+  "start": 26.523,
+  "ende": 27.203,
+  "woerter": [
+   "Reihe",
+   "höher,"
+  ]
+ },
+ {
+  "start": 27.203,
+  "ende": 27.443,
+  "woerter": [
+   "wie",
+   "an"
+  ]
+ },
+ {
+  "start": 27.443,
+  "ende": 28.563,
+  "woerter": [
+   "einem",
+   "Weinberg."
+  ]
+ },
+ {
+  "start": 28.563,
+  "ende": 30.283,
+  "woerter": [
+   "Jetzt",
+   "passen",
+   "2.100"
+  ]
+ },
+ {
+  "start": 30.283,
+  "ende": 30.963,
+  "woerter": [
+   "Leute",
+   "hinein,"
+  ]
+ },
+ {
+  "start": 30.963,
+  "ende": 31.723,
+  "woerter": [
+   "und",
+   "jeder",
+   "sieht"
+  ]
+ },
+ {
+  "start": 31.723,
+  "ende": 32.643,
+  "woerter": [
+   "deinen",
+   "Hund."
+  ]
+ },
+ {
+  "start": 32.643,
+  "ende": 33.363,
+  "woerter": [
+   "Doch",
+   "dann",
+   "hupt"
+  ]
+ },
+ {
+  "start": 33.363,
+  "ende": 33.763,
+  "woerter": [
+   "das",
+   "Schiff"
+  ]
+ },
+ {
+  "start": 33.763,
+  "ende": 34.243,
+  "woerter": [
+   "so",
+   "laut,"
+  ]
+ },
+ {
+  "start": 34.243,
+  "ende": 34.563,
+  "woerter": [
+   "dass",
+   "der"
+  ]
+ },
+ {
+  "start": 34.563,
+  "ende": 35.683,
+  "woerter": [
+   "Saal",
+   "zittert."
+  ]
+ },
+ {
+  "start": 35.683,
+  "ende": 36.323,
+  "woerter": [
+   "Darum",
+   "hebst",
+   "du"
+  ]
+ },
+ {
+  "start": 36.323,
+  "ende": 36.963,
+  "woerter": [
+   "den",
+   "Saal",
+   "hoch"
+  ]
+ },
+ {
+  "start": 36.963,
+  "ende": 37.603,
+  "woerter": [
+   "und",
+   "stellst",
+   "ihn"
+  ]
+ },
+ {
+  "start": 37.603,
+  "ende": 39.043,
+  "woerter": [
+   "auf",
+   "362"
+  ]
+ },
+ {
+  "start": 39.043,
+  "ende": 40.03,
+  "woerter": [
+   "dicke",
+   "Federn."
+  ]
+ },
+ {
+  "start": 40.03,
+  "ende": 40.563,
+  "woerter": [
+   "Die",
+   "schlucken"
+  ]
+ },
+ {
+  "start": 40.563,
+  "ende": 41.603,
+  "woerter": [
+   "jedes",
+   "Zittern."
+  ]
+ },
+ {
+  "start": 41.603,
+  "ende": 42.323,
+  "woerter": [
+   "Mit",
+   "Wänden",
+   "und"
+  ]
+ },
+ {
+  "start": 42.323,
+  "ende": 43.003,
+  "woerter": [
+   "Dach",
+   "hallt",
+   "es"
+  ]
+ },
+ {
+  "start": 43.003,
+  "ende": 43.843,
+  "woerter": [
+   "wie",
+   "im",
+   "Badezimmer,"
+  ]
+ },
+ {
+  "start": 43.843,
+  "ende": 44.643,
+  "woerter": [
+   "weil",
+   "jeder",
+   "Ton"
+  ]
+ },
+ {
+  "start": 44.643,
+  "ende": 45.043,
+  "woerter": [
+   "hin",
+   "und"
+  ]
+ },
+ {
+  "start": 45.043,
+  "ende": 45.923,
+  "woerter": [
+   "her",
+   "springt."
+  ]
+ },
+ {
+  "start": 45.923,
+  "ende": 46.803,
+  "woerter": [
+   "Deshalb",
+   "klebst",
+   "du"
+  ]
+ },
+ {
+  "start": 46.803,
+  "ende": 48.083,
+  "woerter": [
+   "10.000",
+   "weiße",
+   "Platten"
+  ]
+ },
+ {
+  "start": 48.083,
+  "ende": 48.883,
+  "woerter": [
+   "an",
+   "die",
+   "Wände."
+  ]
+ },
+ {
+  "start": 48.883,
+  "ende": 49.603,
+  "woerter": [
+   "Jede",
+   "lenkt",
+   "den"
+  ]
+ },
+ {
+  "start": 49.603,
+  "ende": 50.163,
+  "woerter": [
+   "Ton",
+   "in",
+   "eine"
+  ]
+ },
+ {
+  "start": 50.163,
+  "ende": 51.363,
+  "woerter": [
+   "andere",
+   "Richtung."
+  ]
+ },
+ {
+  "start": 51.363,
+  "ende": 51.843,
+  "woerter": [
+   "Rund",
+   "um",
+   "den"
+  ]
+ },
+ {
+  "start": 51.843,
+  "ende": 52.643,
+  "woerter": [
+   "Saal",
+   "stapelst",
+   "du"
+  ]
+ },
+ {
+  "start": 52.643,
+  "ende": 53.203,
+  "woerter": [
+   "ein",
+   "Hotel"
+  ]
+ },
+ {
+  "start": 53.203,
+  "ende": 54.003,
+  "woerter": [
+   "und",
+   "Wohnungen,"
+  ]
+ },
+ {
+  "start": 54.003,
+  "ende": 54.643,
+  "woerter": [
+   "packst",
+   "alles",
+   "in"
+  ]
+ },
+ {
+  "start": 54.643,
+  "ende": 55.843,
+  "woerter": [
+   "1.100",
+   "Glasscheiben"
+  ]
+ },
+ {
+  "start": 55.843,
+  "ende": 56.456,
+  "woerter": [
+   "und",
+   "ziehst",
+   "das"
+  ]
+ },
+ {
+  "start": 56.456,
+  "ende": 56.923,
+  "woerter": [
+   "Dach",
+   "an",
+   "den"
+  ]
+ },
+ {
+  "start": 56.923,
+  "ende": 57.55,
+  "woerter": [
+   "Ecken",
+   "hoch,"
+  ]
+ },
+ {
+  "start": 57.55,
+  "ende": 58.883,
+  "woerter": [
+   "wie",
+   "riesige",
+   "Wellen."
+  ]
+ },
+ {
+  "start": 58.883,
+  "ende": 59.723,
+  "woerter": [
+   "Dazwischen",
+   "bleibt",
+   "ein"
+  ]
+ },
+ {
+  "start": 59.723,
+  "ende": 60.123,
+  "woerter": [
+   "Platz",
+   "mit"
+  ]
+ },
+ {
+  "start": 60.123,
+  "ende": 61.203,
+  "woerter": [
+   "Hafenblick",
+   "frei."
+  ]
+ },
+ {
+  "start": 61.203,
+  "ende": 61.843,
+  "woerter": [
+   "Jetzt",
+   "hupt",
+   "das"
+  ]
+ },
+ {
+  "start": 61.843,
+  "ende": 62.563,
+  "woerter": [
+   "Schiff",
+   "wieder,"
+  ]
+ },
+ {
+  "start": 62.563,
+  "ende": 63.283,
+  "woerter": [
+   "aber",
+   "drinnen",
+   "hört"
+  ]
+ },
+ {
+  "start": 63.283,
+  "ende": 64.083,
+  "woerter": [
+   "es",
+   "keiner."
+  ]
+ },
+ {
+  "start": 64.083,
+  "ende": 64.803,
+  "woerter": [
+   "Du",
+   "hast",
+   "gerade"
+  ]
+ },
+ {
+  "start": 64.803,
+  "ende": 65.843,
+  "woerter": [
+   "die",
+   "Elbphilharmonie",
+   "in"
+  ]
+ },
+ {
+  "start": 65.843,
+  "ende": 66.723,
+  "woerter": [
+   "Hamburg",
+   "gebaut,"
+  ]
+ },
+ {
+  "start": 66.723,
+  "ende": 68.216,
+  "woerter": [
+   "110",
+   "Meter",
+   "hoch."
+  ]
+ },
+ {
+  "start": 68.216,
+  "ende": 68.723,
+  "woerter": [
+   "Fertig",
+   "ist"
+  ]
+ },
+ {
+  "start": 68.723,
+  "ende": 69.9,
+  "woerter": [
+   "sein",
+   "Konzerthaus."
+  ]
+ }
+]

@@ -1,0 +1,146 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Schatten,Montserrat ExtraBold,68,&H40000000,&H00000000,&H40000000,&H00000000,0,0,0,0,100,100,0,0,1,5,0,2,90,90,496,1
+Style: Text,Montserrat ExtraBold,68,&H00FFFFFF,&H00FFFFFF,&H70000000,&H00000000,0,0,0,0,100,100,0,0,1,1.6,0,2,90,90,500,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.08,0:00:00.80,Schatten,,0,0,0,,{\blur9\fad(60,50)}Dein Hund will ein
+Dialogue: 1,0:00:00.08,0:00:00.80,Text,,0,0,0,,{\fad(60,50)}Dein Hund will ein
+Dialogue: 0,0:00:00.80,0:00:01.92,Schatten,,0,0,0,,{\blur9\fad(60,50)}Hotel für Einbrecher.
+Dialogue: 1,0:00:00.80,0:00:01.92,Text,,0,0,0,,{\fad(60,50)}Hotel für Einbrecher.
+Dialogue: 0,0:00:01.92,0:00:02.92,Schatten,,0,0,0,,{\blur9\fad(60,50)}Also stellst du fünf
+Dialogue: 1,0:00:01.92,0:00:02.92,Text,,0,0,0,,{\fad(60,50)}Also stellst du fünf
+Dialogue: 0,0:00:02.92,0:00:03.96,Schatten,,0,0,0,,{\blur9\fad(60,50)}Türen ohne Schloss auf
+Dialogue: 1,0:00:02.92,0:00:03.96,Text,,0,0,0,,{\fad(60,50)}Türen ohne Schloss auf
+Dialogue: 0,0:00:03.96,0:00:04.96,Schatten,,0,0,0,,{\blur9\fad(60,50)}den leeren Platz.
+Dialogue: 1,0:00:03.96,0:00:04.96,Text,,0,0,0,,{\fad(60,50)}den leeren Platz.
+Dialogue: 0,0:00:04.96,0:00:05.76,Schatten,,0,0,0,,{\blur9\fad(60,50)}Warum er das will,
+Dialogue: 1,0:00:04.96,0:00:05.76,Text,,0,0,0,,{\fad(60,50)}Warum er das will,
+Dialogue: 0,0:00:05.76,0:00:06.77,Schatten,,0,0,0,,{\blur9\fad(60,50)}verrät er nicht.
+Dialogue: 1,0:00:05.76,0:00:06.77,Text,,0,0,0,,{\fad(60,50)}verrät er nicht.
+Dialogue: 0,0:00:06.77,0:00:07.76,Schatten,,0,0,0,,{\blur9\fad(60,50)}Dahinter baust du vier
+Dialogue: 1,0:00:06.77,0:00:07.76,Text,,0,0,0,,{\fad(60,50)}Dahinter baust du vier
+Dialogue: 0,0:00:07.76,0:00:09.36,Schatten,,0,0,0,,{\blur9\fad(60,50)}Etagen mit 20 Zimmern,
+Dialogue: 1,0:00:07.76,0:00:09.36,Text,,0,0,0,,{\fad(60,50)}Etagen mit 20 Zimmern,
+Dialogue: 0,0:00:09.36,0:00:10.32,Schatten,,0,0,0,,{\blur9\fad(60,50)}in jedes Zimmer kommt
+Dialogue: 1,0:00:09.36,0:00:10.32,Text,,0,0,0,,{\fad(60,50)}in jedes Zimmer kommt
+Dialogue: 0,0:00:10.32,0:00:11.47,Schatten,,0,0,0,,{\blur9\fad(60,50)}ein weiches Bett,
+Dialogue: 1,0:00:10.32,0:00:11.47,Text,,0,0,0,,{\fad(60,50)}ein weiches Bett,
+Dialogue: 0,0:00:11.47,0:00:12.37,Schatten,,0,0,0,,{\blur9\fad(60,50)}und außen führt eine
+Dialogue: 1,0:00:11.47,0:00:12.37,Text,,0,0,0,,{\fad(60,50)}und außen führt eine
+Dialogue: 0,0:00:12.37,0:00:13.44,Schatten,,0,0,0,,{\blur9\fad(60,50)}Treppe nach oben.
+Dialogue: 1,0:00:12.37,0:00:13.44,Text,,0,0,0,,{\fad(60,50)}Treppe nach oben.
+Dialogue: 0,0:00:13.44,0:00:14.32,Schatten,,0,0,0,,{\blur9\fad(60,50)}Aufs Dach stellst du
+Dialogue: 1,0:00:13.44,0:00:14.32,Text,,0,0,0,,{\fad(60,50)}Aufs Dach stellst du
+Dialogue: 0,0:00:14.32,0:00:15.71,Schatten,,0,0,0,,{\blur9\fad(60,50)}ein riesiges Schild.
+Dialogue: 1,0:00:14.32,0:00:15.71,Text,,0,0,0,,{\fad(60,50)}ein riesiges Schild.
+Dialogue: 0,0:00:15.71,0:00:16.40,Schatten,,0,0,0,,{\blur9\fad(60,50)}Am Abend ist
+Dialogue: 1,0:00:15.71,0:00:16.40,Text,,0,0,0,,{\fad(60,50)}Am Abend ist
+Dialogue: 0,0:00:16.40,0:00:17.68,Schatten,,0,0,0,,{\blur9\fad(60,50)}jedes Zimmer voll.
+Dialogue: 1,0:00:16.40,0:00:17.68,Text,,0,0,0,,{\fad(60,50)}jedes Zimmer voll.
+Dialogue: 0,0:00:17.68,0:00:18.60,Schatten,,0,0,0,,{\blur9\fad(60,50)}Doch am Morgen sind
+Dialogue: 1,0:00:17.68,0:00:18.60,Text,,0,0,0,,{\fad(60,50)}Doch am Morgen sind
+Dialogue: 0,0:00:18.60,0:00:19.36,Schatten,,0,0,0,,{\blur9\fad(60,50)}alle Betten weg,
+Dialogue: 1,0:00:18.60,0:00:19.36,Text,,0,0,0,,{\fad(60,50)}alle Betten weg,
+Dialogue: 0,0:00:19.36,0:00:19.92,Schatten,,0,0,0,,{\blur9\fad(60,50)}denn die Gäste
+Dialogue: 1,0:00:19.36,0:00:19.92,Text,,0,0,0,,{\fad(60,50)}denn die Gäste
+Dialogue: 0,0:00:19.92,0:00:21.04,Schatten,,0,0,0,,{\blur9\fad(60,50)}haben sie mitgenommen.
+Dialogue: 1,0:00:19.92,0:00:21.04,Text,,0,0,0,,{\fad(60,50)}haben sie mitgenommen.
+Dialogue: 0,0:00:21.04,0:00:22.00,Schatten,,0,0,0,,{\blur9\fad(60,50)}Also hängst du neue
+Dialogue: 1,0:00:21.04,0:00:22.00,Text,,0,0,0,,{\fad(60,50)}Also hängst du neue
+Dialogue: 0,0:00:22.00,0:00:22.99,Schatten,,0,0,0,,{\blur9\fad(60,50)}Betten an die Decke,
+Dialogue: 1,0:00:22.00,0:00:22.99,Text,,0,0,0,,{\fad(60,50)}Betten an die Decke,
+Dialogue: 0,0:00:22.99,0:00:23.92,Schatten,,0,0,0,,{\blur9\fad(60,50)}und nur zum Schlafen
+Dialogue: 1,0:00:22.99,0:00:23.92,Text,,0,0,0,,{\fad(60,50)}und nur zum Schlafen
+Dialogue: 0,0:00:23.92,0:00:25.20,Schatten,,0,0,0,,{\blur9\fad(60,50)}fahren sie nach unten.
+Dialogue: 1,0:00:23.92,0:00:25.20,Text,,0,0,0,,{\fad(60,50)}fahren sie nach unten.
+Dialogue: 0,0:00:25.20,0:00:26.38,Schatten,,0,0,0,,{\blur9\fad(60,50)}Doch 20 Einbrecher
+Dialogue: 1,0:00:25.20,0:00:26.38,Text,,0,0,0,,{\fad(60,50)}Doch 20 Einbrecher
+Dialogue: 0,0:00:26.38,0:00:27.36,Schatten,,0,0,0,,{\blur9\fad(60,50)}schnarchen so laut,
+Dialogue: 1,0:00:26.38,0:00:27.36,Text,,0,0,0,,{\fad(60,50)}schnarchen so laut,
+Dialogue: 0,0:00:27.36,0:00:29.28,Schatten,,0,0,0,,{\blur9\fad(60,50)}dass die ganze\NStraße wackelt.
+Dialogue: 1,0:00:27.36,0:00:29.28,Text,,0,0,0,,{\fad(60,50)}dass die ganze\NStraße wackelt.
+Dialogue: 0,0:00:29.28,0:00:30.40,Schatten,,0,0,0,,{\blur9\fad(60,50)}Darum setzt\Ndu vor jedes
+Dialogue: 1,0:00:29.28,0:00:30.40,Text,,0,0,0,,{\fad(60,50)}Darum setzt\Ndu vor jedes
+Dialogue: 0,0:00:30.40,0:00:31.68,Schatten,,0,0,0,,{\blur9\fad(60,50)}Zimmer eine\Ndicke Scheibe,
+Dialogue: 1,0:00:30.40,0:00:31.68,Text,,0,0,0,,{\fad(60,50)}Zimmer eine\Ndicke Scheibe,
+Dialogue: 0,0:00:31.68,0:00:33.32,Schatten,,0,0,0,,{\blur9\fad(60,50)}und draußen\Nist es still.
+Dialogue: 1,0:00:31.68,0:00:33.32,Text,,0,0,0,,{\fad(60,50)}und draußen\Nist es still.
+Dialogue: 0,0:00:33.32,0:00:34.08,Schatten,,0,0,0,,{\blur9\fad(60,50)}Dann bellt dein Hund
+Dialogue: 1,0:00:33.32,0:00:34.08,Text,,0,0,0,,{\fad(60,50)}Dann bellt dein Hund
+Dialogue: 0,0:00:34.08,0:00:34.80,Schatten,,0,0,0,,{\blur9\fad(60,50)}die Gäste an,
+Dialogue: 1,0:00:34.08,0:00:34.80,Text,,0,0,0,,{\fad(60,50)}die Gäste an,
+Dialogue: 0,0:00:34.80,0:00:35.84,Schatten,,0,0,0,,{\blur9\fad(60,50)}und alle rennen vor
+Dialogue: 1,0:00:34.80,0:00:35.84,Text,,0,0,0,,{\fad(60,50)}und alle rennen vor
+Dialogue: 0,0:00:35.84,0:00:36.77,Schatten,,0,0,0,,{\blur9\fad(60,50)}Angst aufs Dach.
+Dialogue: 1,0:00:35.84,0:00:36.77,Text,,0,0,0,,{\fad(60,50)}Angst aufs Dach.
+Dialogue: 0,0:00:36.77,0:00:37.60,Schatten,,0,0,0,,{\blur9\fad(60,50)}Deshalb baust du ihm
+Dialogue: 1,0:00:36.77,0:00:37.60,Text,,0,0,0,,{\fad(60,50)}Deshalb baust du ihm
+Dialogue: 0,0:00:37.60,0:00:38.99,Schatten,,0,0,0,,{\blur9\fad(60,50)}einen Empfang\Nmit Klingel,
+Dialogue: 1,0:00:37.60,0:00:38.99,Text,,0,0,0,,{\fad(60,50)}einen Empfang\Nmit Klingel,
+Dialogue: 0,0:00:38.99,0:00:39.72,Schatten,,0,0,0,,{\blur9\fad(60,50)}und jetzt gibt er
+Dialogue: 1,0:00:38.99,0:00:39.72,Text,,0,0,0,,{\fad(60,50)}und jetzt gibt er
+Dialogue: 0,0:00:39.72,0:00:41.12,Schatten,,0,0,0,,{\blur9\fad(60,50)}jedem Gast die Pfote.
+Dialogue: 1,0:00:39.72,0:00:41.12,Text,,0,0,0,,{\fad(60,50)}jedem Gast die Pfote.
+Dialogue: 0,0:00:41.12,0:00:42.12,Schatten,,0,0,0,,{\blur9\fad(60,50)}In der Nacht klauen
+Dialogue: 1,0:00:41.12,0:00:42.12,Text,,0,0,0,,{\fad(60,50)}In der Nacht klauen
+Dialogue: 0,0:00:42.12,0:00:43.23,Schatten,,0,0,0,,{\blur9\fad(60,50)}vier Gäste die Treppe,
+Dialogue: 1,0:00:42.12,0:00:43.23,Text,,0,0,0,,{\fad(60,50)}vier Gäste die Treppe,
+Dialogue: 0,0:00:43.23,0:00:43.92,Schatten,,0,0,0,,{\blur9\fad(60,50)}und oben kommt
+Dialogue: 1,0:00:43.23,0:00:43.92,Text,,0,0,0,,{\fad(60,50)}und oben kommt
+Dialogue: 0,0:00:43.92,0:00:45.02,Schatten,,0,0,0,,{\blur9\fad(60,50)}keiner mehr herunter.
+Dialogue: 1,0:00:43.92,0:00:45.02,Text,,0,0,0,,{\fad(60,50)}keiner mehr herunter.
+Dialogue: 0,0:00:45.02,0:00:45.68,Schatten,,0,0,0,,{\blur9\fad(60,50)}Dafür baust du
+Dialogue: 1,0:00:45.02,0:00:45.68,Text,,0,0,0,,{\fad(60,50)}Dafür baust du
+Dialogue: 0,0:00:45.68,0:00:46.62,Schatten,,0,0,0,,{\blur9\fad(60,50)}eine lange Rutsche
+Dialogue: 1,0:00:45.68,0:00:46.62,Text,,0,0,0,,{\fad(60,50)}eine lange Rutsche
+Dialogue: 0,0:00:46.62,0:00:47.28,Schatten,,0,0,0,,{\blur9\fad(60,50)}vom Dach bis
+Dialogue: 1,0:00:46.62,0:00:47.28,Text,,0,0,0,,{\fad(60,50)}vom Dach bis
+Dialogue: 0,0:00:47.28,0:00:48.35,Schatten,,0,0,0,,{\blur9\fad(60,50)}auf die Straße.
+Dialogue: 1,0:00:47.28,0:00:48.35,Text,,0,0,0,,{\fad(60,50)}auf die Straße.
+Dialogue: 0,0:00:48.35,0:00:48.88,Schatten,,0,0,0,,{\blur9\fad(60,50)}Damit sind die
+Dialogue: 1,0:00:48.35,0:00:48.88,Text,,0,0,0,,{\fad(60,50)}Damit sind die
+Dialogue: 0,0:00:48.88,0:00:50.03,Schatten,,0,0,0,,{\blur9\fad(60,50)}Einbrecher\Nnoch schneller,
+Dialogue: 1,0:00:48.88,0:00:50.03,Text,,0,0,0,,{\fad(60,50)}Einbrecher\Nnoch schneller,
+Dialogue: 0,0:00:50.03,0:00:51.44,Schatten,,0,0,0,,{\blur9\fad(60,50)}und morgens\Nstehen alle Autos
+Dialogue: 1,0:00:50.03,0:00:51.44,Text,,0,0,0,,{\fad(60,50)}und morgens\Nstehen alle Autos
+Dialogue: 0,0:00:51.44,0:00:52.99,Schatten,,0,0,0,,{\blur9\fad(60,50)}der Straße\Nauf dem Dach.
+Dialogue: 1,0:00:51.44,0:00:52.99,Text,,0,0,0,,{\fad(60,50)}der Straße\Nauf dem Dach.
+Dialogue: 0,0:00:52.99,0:00:53.56,Schatten,,0,0,0,,{\blur9\fad(60,50)}Also baust du an
+Dialogue: 1,0:00:52.99,0:00:53.56,Text,,0,0,0,,{\fad(60,50)}Also baust du an
+Dialogue: 0,0:00:53.56,0:00:54.72,Schatten,,0,0,0,,{\blur9\fad(60,50)}die Rutsche\Neine Weiche,
+Dialogue: 1,0:00:53.56,0:00:54.72,Text,,0,0,0,,{\fad(60,50)}die Rutsche\Neine Weiche,
+Dialogue: 0,0:00:54.72,0:00:55.68,Schatten,,0,0,0,,{\blur9\fad(60,50)}und die neue Kurve
+Dialogue: 1,0:00:54.72,0:00:55.68,Text,,0,0,0,,{\fad(60,50)}und die neue Kurve
+Dialogue: 0,0:00:55.68,0:00:56.72,Schatten,,0,0,0,,{\blur9\fad(60,50)}führt über die Straße
+Dialogue: 1,0:00:55.68,0:00:56.72,Text,,0,0,0,,{\fad(60,50)}führt über die Straße
+Dialogue: 0,0:00:56.72,0:00:57.20,Schatten,,0,0,0,,{\blur9\fad(60,50)}bis in die
+Dialogue: 1,0:00:56.72,0:00:57.20,Text,,0,0,0,,{\fad(60,50)}bis in die
+Dialogue: 0,0:00:57.20,0:00:58.40,Schatten,,0,0,0,,{\blur9\fad(60,50)}Zelle der Polizei.
+Dialogue: 1,0:00:57.20,0:00:58.40,Text,,0,0,0,,{\fad(60,50)}Zelle der Polizei.
+Dialogue: 0,0:00:58.40,0:00:59.20,Schatten,,0,0,0,,{\blur9\fad(60,50)}Dein Hund drückt auf
+Dialogue: 1,0:00:58.40,0:00:59.20,Text,,0,0,0,,{\fad(60,50)}Dein Hund drückt auf
+Dialogue: 0,0:00:59.20,0:01:00.40,Schatten,,0,0,0,,{\blur9\fad(60,50)}die Klingel und bellt,
+Dialogue: 1,0:00:59.20,0:01:00.40,Text,,0,0,0,,{\fad(60,50)}die Klingel und bellt,
+Dialogue: 0,0:01:00.40,0:01:01.71,Schatten,,0,0,0,,{\blur9\fad(60,50)}alle rennen\Nzur Rutsche,
+Dialogue: 1,0:01:00.40,0:01:01.71,Text,,0,0,0,,{\fad(60,50)}alle rennen\Nzur Rutsche,
+Dialogue: 0,0:01:01.71,0:01:02.84,Schatten,,0,0,0,,{\blur9\fad(60,50)}und 20 Einbrecher
+Dialogue: 1,0:01:01.71,0:01:02.84,Text,,0,0,0,,{\fad(60,50)}und 20 Einbrecher
+Dialogue: 0,0:01:02.84,0:01:04.06,Schatten,,0,0,0,,{\blur9\fad(60,50)}landen hinter Gittern.
+Dialogue: 1,0:01:02.84,0:01:04.06,Text,,0,0,0,,{\fad(60,50)}landen hinter Gittern.
+Dialogue: 0,0:01:04.06,0:01:05.55,Schatten,,0,0,0,,{\blur9\fad(60,50)}Nur ein Sack\Nbleibt liegen,
+Dialogue: 1,0:01:04.06,0:01:05.55,Text,,0,0,0,,{\fad(60,50)}Nur ein Sack\Nbleibt liegen,
+Dialogue: 0,0:01:05.55,0:01:06.24,Schatten,,0,0,0,,{\blur9\fad(60,50)}und darin steckt
+Dialogue: 1,0:01:05.55,0:01:06.24,Text,,0,0,0,,{\fad(60,50)}und darin steckt
+Dialogue: 0,0:01:06.24,0:01:07.60,Schatten,,0,0,0,,{\blur9\fad(60,50)}sein geklauter Knochen.
+Dialogue: 1,0:01:06.24,0:01:07.60,Text,,0,0,0,,{\fad(60,50)}sein geklauter Knochen.
+Dialogue: 0,0:01:07.60,0:01:09.21,Schatten,,0,0,0,,{\blur9\fad(60,50)}Fertig ist sein Hotel.
+Dialogue: 1,0:01:07.60,0:01:09.21,Text,,0,0,0,,{\fad(60,50)}Fertig ist sein Hotel.

@@ -1,0 +1,4677 @@
+{
+  "titel": "Dein Hund will ein Lagerfeuer unter Wasser",
+  "idee": "Eine verankerte Glasglocke am Meeresgrund wird Problem für Problem zum Grillplatz mit Frischluftboje, Blasenkamin und Walbesuch.",
+  "beschreibung": "Streichhölzer helfen hier unten nicht weiter. Was soll dein Hund als Nächstes bekommen? 🔥🐋 #deinhundwill #hund #lagerfeuer #unterwasser #hundeliebe",
+  "fakten": [
+    "Belegt: Eine unten offene Glocke hält Luft unter Wasser fest. Nach diesem Prinzip arbeiten Taucherglocken.",
+    "Belegt: Eingeschlossene Luft erzeugt starken Auftrieb, deshalb braucht eine solche Glocke viel Ballast oder eine feste Verankerung.",
+    "Belegt: Feuer verbraucht Sauerstoff und erlischt ohne Nachschub. Taucherglocken lassen sich über Schläuche von oben mit Luft versorgen.",
+    "Belegt: Die Luft in der Glocke steht unter dem Wasserdruck am unteren Rand. Dieser ist höher als der Druck am Dach, deshalb strömt Gas dort durch ein Ventil hinaus.",
+    "Vereinfacht: Ein echtes Feuer in einer Glocke wäre durch Kohlenmonoxid, Hitze und Druck lebensgefährlich. Nicht nachmachen.",
+    "Erfunden: das Bauwerk selbst, der grillende Hund und der Wal, den der Feuerschein anlockt."
+  ],
+  "umgebung": "unterwasser",
+  "hauptobjekt": [
+    "kuppel",
+    "rand",
+    "fuesse",
+    "steine",
+    "holz",
+    "glutkern",
+    "flamme",
+    "flammen_o",
+    "flammen_g",
+    "ketten",
+    "anker_schaft",
+    "anker_arme",
+    "anker_stock",
+    "anker_oese",
+    "boje_rumpf",
+    "boje_ring",
+    "boje_mast",
+    "boje_licht",
+    "boje_pumpe",
+    "boje_kolben",
+    "schlauch",
+    "stutzen",
+    "flansch",
+    "kamin",
+    "kaminring",
+    "ventil",
+    "klappe",
+    "blasen1",
+    "blasen2",
+    "bank_fuss",
+    "bank_sitz",
+    "st_pfosten",
+    "st_stange",
+    "st_haken",
+    "wuerste",
+    "lat_draht",
+    "lat_kappe",
+    "lat_glas",
+    "wegsteine"
+  ],
+  "personen": [
+    {
+      "id": "du",
+      "art": "mann",
+      "palette": 1
+    }
+  ],
+  "gruppen": {
+    "wunschg": {
+      "pos": [
+        1.25,
+        -3,
+        5.8
+      ]
+    },
+    "buendelg": {
+      "pos": [
+        -1.4,
+        -1.2,
+        3.2
+      ]
+    },
+    "streichg": {
+      "pos": [
+        -1.4,
+        -1.0,
+        3.35
+      ]
+    },
+    "glocke": {
+      "pos": [
+        0,
+        0,
+        2.3
+      ]
+    },
+    "klappeg": {
+      "in": "glocke",
+      "pos": [
+        0.7,
+        0,
+        9.58
+      ]
+    },
+    "feuer": {
+      "pos": [
+        0,
+        0,
+        2.6
+      ]
+    },
+    "bojeg": {
+      "pos": [
+        6.5,
+        1,
+        22
+      ]
+    },
+    "blaseng": {
+      "pos": [
+        0,
+        0,
+        13
+      ]
+    },
+    "spiessg": {
+      "pos": [
+        0,
+        -1.75,
+        3.9
+      ]
+    },
+    "walbahn": {
+      "pos": [
+        0,
+        0,
+        0
+      ]
+    },
+    "wal": {
+      "in": "walbahn",
+      "pos": [
+        0,
+        -15,
+        9
+      ]
+    }
+  },
+  "teile": [
+    {
+      "id": "plateau",
+      "form": "massiv",
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "r": 5.2,
+      "h": 2.6,
+      "tief": 1,
+      "unten": "breit",
+      "material": "felsberg",
+      "seed": 4,
+      "von_anfang": true
+    },
+    {
+      "id": "riff1",
+      "form": "koralle",
+      "pos": [
+        -14.5,
+        5,
+        0
+      ],
+      "h": 2.2,
+      "material": "rosa",
+      "von_anfang": true
+    },
+    {
+      "id": "riff2",
+      "form": "koralle",
+      "pos": [
+        -13.5,
+        9,
+        0
+      ],
+      "h": 1.6,
+      "material": "orange",
+      "von_anfang": true
+    },
+    {
+      "id": "riff3",
+      "form": "koralle",
+      "pos": [
+        14.5,
+        7,
+        0
+      ],
+      "h": 2.4,
+      "material": "rot",
+      "von_anfang": true
+    },
+    {
+      "id": "riff4",
+      "form": "koralle",
+      "pos": [
+        13,
+        11,
+        0
+      ],
+      "h": 1.7,
+      "material": "gelb",
+      "von_anfang": true
+    },
+    {
+      "id": "riff5",
+      "form": "koralle",
+      "pos": [
+        -4.6,
+        -15.5,
+        0
+      ],
+      "h": 1.2,
+      "material": "rosa",
+      "von_anfang": true
+    },
+    {
+      "id": "riff6",
+      "form": "koralle",
+      "pos": [
+        8,
+        -21,
+        0
+      ],
+      "h": 1.2,
+      "material": "orange",
+      "von_anfang": true
+    },
+    {
+      "id": "riff7",
+      "form": "koralle",
+      "pos": [
+        -5.2,
+        -20,
+        0
+      ],
+      "h": 1.0,
+      "material": "gelb",
+      "von_anfang": true
+    },
+    {
+      "id": "riff8",
+      "form": "koralle",
+      "pos": [
+        2,
+        17,
+        0
+      ],
+      "h": 2.0,
+      "material": "tuerkis",
+      "von_anfang": true
+    },
+    {
+      "id": "fels1",
+      "form": "fels",
+      "pos": [
+        -16,
+        1,
+        0
+      ],
+      "r": 1.4,
+      "seed": 2,
+      "von_anfang": true
+    },
+    {
+      "id": "fels2",
+      "form": "fels",
+      "pos": [
+        16.5,
+        3,
+        0
+      ],
+      "r": 1.6,
+      "seed": 5,
+      "von_anfang": true
+    },
+    {
+      "id": "fels3",
+      "form": "fels",
+      "pos": [
+        -6,
+        17,
+        0
+      ],
+      "r": 1.8,
+      "seed": 8,
+      "von_anfang": true
+    },
+    {
+      "id": "fels4",
+      "form": "fels",
+      "pos": [
+        -12.5,
+        -6,
+        0
+      ],
+      "r": 0.7,
+      "seed": 9,
+      "von_anfang": true
+    },
+    {
+      "id": "wunsch_p",
+      "form": "kugel",
+      "pos": [
+        -0.95,
+        0,
+        -0.75
+      ],
+      "gruppe": "wunschg",
+      "r": 0.1,
+      "material": "weiss"
+    },
+    {
+      "id": "wunsch_q",
+      "form": "kugel",
+      "pos": [
+        -0.72,
+        0,
+        -0.42
+      ],
+      "gruppe": "wunschg",
+      "r": 0.17,
+      "material": "weiss"
+    },
+    {
+      "id": "wunsch_platte",
+      "form": "zylinder",
+      "pos": [
+        0,
+        0,
+        -0.1
+      ],
+      "gruppe": "wunschg",
+      "r": 0.8,
+      "h": 0.1,
+      "material": "sand"
+    },
+    {
+      "id": "wunsch_holz",
+      "form": "rohr",
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "gruppe": "wunschg",
+      "punkte": [
+        [
+          0,
+          -0.5,
+          0.07
+        ],
+        [
+          0,
+          -0.22,
+          0.33
+        ],
+        [
+          0,
+          0.02,
+          0.6
+        ]
+      ],
+      "r": 0.07,
+      "material": "holz",
+      "kreis": {
+        "n": 6,
+        "r": 0.05,
+        "start": 0
+      }
+    },
+    {
+      "id": "wunsch_flamme",
+      "form": "zylinder",
+      "pos": [
+        0,
+        0,
+        0.05
+      ],
+      "gruppe": "wunschg",
+      "r": 0.28,
+      "r2": 0.02,
+      "h": 1.05,
+      "material": "glut"
+    },
+    {
+      "id": "wunsch_flamme2",
+      "form": "zylinder",
+      "pos": [
+        0,
+        0,
+        0.05
+      ],
+      "gruppe": "wunschg",
+      "r": 0.13,
+      "r2": 0.01,
+      "h": 0.6,
+      "material": "orange",
+      "kreis": {
+        "n": 5,
+        "r": 0.27,
+        "start": 36
+      }
+    },
+    {
+      "id": "buendel1",
+      "form": "rohr",
+      "pos": [
+        -0.2,
+        0,
+        0
+      ],
+      "gruppe": "buendelg",
+      "punkte": [
+        [
+          0,
+          -0.6,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0.6,
+          0
+        ]
+      ],
+      "r": 0.1,
+      "material": "holz2",
+      "reihe": {
+        "n": 3,
+        "schritt": [
+          0.2,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "buendel2",
+      "form": "rohr",
+      "pos": [
+        -0.1,
+        0,
+        0.18
+      ],
+      "gruppe": "buendelg",
+      "punkte": [
+        [
+          0,
+          -0.6,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0.6,
+          0
+        ]
+      ],
+      "r": 0.1,
+      "material": "holz2",
+      "reihe": {
+        "n": 2,
+        "schritt": [
+          0.2,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "stapel1",
+      "form": "kiste",
+      "pos": [
+        0,
+        -0.55,
+        2.6
+      ],
+      "b": 1.6,
+      "t": 0.28,
+      "h": 0.25,
+      "material": "holz2",
+      "reihe": {
+        "n": 3,
+        "schritt": [
+          0,
+          0.55,
+          0
+        ]
+      }
+    },
+    {
+      "id": "stapel2",
+      "form": "kiste",
+      "pos": [
+        -0.55,
+        0,
+        2.85
+      ],
+      "b": 0.28,
+      "t": 1.6,
+      "h": 0.25,
+      "material": "holz",
+      "reihe": {
+        "n": 3,
+        "schritt": [
+          0.55,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "stapel3",
+      "form": "kiste",
+      "pos": [
+        0,
+        -0.55,
+        3.1
+      ],
+      "b": 1.6,
+      "t": 0.28,
+      "h": 0.25,
+      "material": "holz2",
+      "reihe": {
+        "n": 3,
+        "schritt": [
+          0,
+          0.55,
+          0
+        ]
+      }
+    },
+    {
+      "id": "streich_stiel",
+      "form": "rohr",
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "gruppe": "streichg",
+      "punkte": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0.4,
+          0,
+          0.2
+        ],
+        [
+          0.8,
+          0,
+          0.4
+        ]
+      ],
+      "r": 0.06,
+      "material": "holz_hell"
+    },
+    {
+      "id": "streich_kopf",
+      "form": "kugel",
+      "pos": [
+        0.84,
+        0,
+        0.42
+      ],
+      "gruppe": "streichg",
+      "r": 0.13,
+      "material": "rot"
+    },
+    {
+      "id": "streich_flamme",
+      "form": "zylinder",
+      "pos": [
+        0.84,
+        0,
+        0.48
+      ],
+      "gruppe": "streichg",
+      "r": 0.17,
+      "r2": 0.01,
+      "h": 0.65,
+      "material": "glut"
+    },
+    {
+      "id": "streich_alt",
+      "form": "rohr",
+      "pos": [
+        -1.1,
+        -2.2,
+        2.65
+      ],
+      "punkte": [
+        [
+          0,
+          -0.35,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0.35,
+          0
+        ]
+      ],
+      "r": 0.045,
+      "material": "dunkel",
+      "reihe": {
+        "n": 5,
+        "schritt": [
+          0.3,
+          0.06,
+          0
+        ]
+      }
+    },
+    {
+      "id": "kuppel",
+      "form": "kuppel",
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "gruppe": "glocke",
+      "r": 7.4,
+      "felder": 16,
+      "ringe": 5,
+      "stauch": 0.85
+    },
+    {
+      "id": "rand",
+      "form": "ring",
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "gruppe": "glocke",
+      "r": 7.5,
+      "dicke": 0.22,
+      "material": "stahl"
+    },
+    {
+      "id": "fuesse",
+      "form": "zylinder",
+      "pos": [
+        0,
+        0,
+        -2.3
+      ],
+      "gruppe": "glocke",
+      "r": 0.16,
+      "h": 2.3,
+      "material": "stahl",
+      "kreis": {
+        "n": 8,
+        "r": 7.5,
+        "start": 22.5
+      }
+    },
+    {
+      "id": "steine",
+      "form": "kugel",
+      "pos": [
+        0,
+        0,
+        2.7
+      ],
+      "r": 0.24,
+      "material": "fels",
+      "kreis": {
+        "n": 10,
+        "r": 1.2,
+        "start": 0
+      }
+    },
+    {
+      "id": "holz1",
+      "form": "rohr",
+      "pos": [
+        0,
+        0,
+        2.6
+      ],
+      "punkte": [
+        [
+          0,
+          -0.7,
+          0.1
+        ],
+        [
+          0,
+          -0.32,
+          0.55
+        ],
+        [
+          0,
+          0.02,
+          1.0
+        ]
+      ],
+      "r": 0.1,
+      "material": "holz_hell",
+      "kreis": {
+        "n": 6,
+        "r": 0.05,
+        "start": 0
+      }
+    },
+    {
+      "id": "holz",
+      "form": "rohr",
+      "pos": [
+        0,
+        0,
+        2.6
+      ],
+      "punkte": [
+        [
+          0,
+          -0.7,
+          0.1
+        ],
+        [
+          0,
+          -0.32,
+          0.55
+        ],
+        [
+          0,
+          0.02,
+          1.0
+        ]
+      ],
+      "r": 0.1,
+      "material": "holz_hell",
+      "kreis": {
+        "n": 6,
+        "r": 0.05,
+        "start": 0
+      }
+    },
+    {
+      "id": "glutkern",
+      "form": "kugel",
+      "pos": [
+        0,
+        0,
+        0.28
+      ],
+      "gruppe": "feuer",
+      "r": 0.25,
+      "material": "licht"
+    },
+    {
+      "id": "flamme",
+      "form": "zylinder",
+      "pos": [
+        0,
+        0,
+        0.05
+      ],
+      "gruppe": "feuer",
+      "r": 0.42,
+      "r2": 0.02,
+      "h": 1.55,
+      "material": "glut"
+    },
+    {
+      "id": "flammen_o",
+      "form": "zylinder",
+      "pos": [
+        0,
+        0,
+        0.05
+      ],
+      "gruppe": "feuer",
+      "r": 0.2,
+      "r2": 0.01,
+      "h": 1.0,
+      "material": "orange",
+      "kreis": {
+        "n": 5,
+        "r": 0.38,
+        "start": 0
+      }
+    },
+    {
+      "id": "flammen_g",
+      "form": "zylinder",
+      "pos": [
+        0,
+        0,
+        0.05
+      ],
+      "gruppe": "feuer",
+      "r": 0.15,
+      "r2": 0.01,
+      "h": 0.65,
+      "material": "gelb",
+      "kreis": {
+        "n": 5,
+        "r": 0.5,
+        "start": 36
+      }
+    },
+    {
+      "id": "ketten",
+      "form": "seil",
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "a": [
+        0,
+        0,
+        2.3
+      ],
+      "b": [
+        0,
+        -4.0,
+        1.4
+      ],
+      "durchhang": 0.1,
+      "r": 0.08,
+      "material": "stahl",
+      "kreis": {
+        "n": 8,
+        "r": 7.5,
+        "start": 22.5
+      }
+    },
+    {
+      "id": "anker_schaft",
+      "form": "zylinder",
+      "pos": [
+        0,
+        0,
+        0.1
+      ],
+      "r": 0.13,
+      "h": 1.3,
+      "material": "kupfer",
+      "kreis": {
+        "n": 8,
+        "r": 11.5,
+        "start": 22.5
+      }
+    },
+    {
+      "id": "anker_arme",
+      "form": "rohr",
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "punkte": [
+        [
+          -0.85,
+          0,
+          0.75
+        ],
+        [
+          -0.55,
+          0,
+          0.25
+        ],
+        [
+          0,
+          0,
+          0.1
+        ],
+        [
+          0.55,
+          0,
+          0.25
+        ],
+        [
+          0.85,
+          0,
+          0.75
+        ]
+      ],
+      "r": 0.12,
+      "material": "kupfer",
+      "kreis": {
+        "n": 8,
+        "r": 11.5,
+        "start": 22.5
+      }
+    },
+    {
+      "id": "anker_stock",
+      "form": "kiste",
+      "pos": [
+        0,
+        0,
+        1.05
+      ],
+      "b": 1.1,
+      "t": 0.14,
+      "h": 0.14,
+      "material": "holz2",
+      "kreis": {
+        "n": 8,
+        "r": 11.5,
+        "start": 22.5
+      }
+    },
+    {
+      "id": "anker_oese",
+      "form": "kugel",
+      "pos": [
+        0,
+        0,
+        1.42
+      ],
+      "r": 0.18,
+      "material": "kupfer",
+      "kreis": {
+        "n": 8,
+        "r": 11.5,
+        "start": 22.5
+      }
+    },
+    {
+      "id": "wellen",
+      "form": "wasser_rund",
+      "pos": [
+        0,
+        0,
+        22
+      ],
+      "r": 14
+    },
+    {
+      "id": "boje_rumpf",
+      "form": "zylinder",
+      "pos": [
+        0,
+        0,
+        -0.5
+      ],
+      "gruppe": "bojeg",
+      "r": 1.7,
+      "h": 1.1,
+      "material": "rot"
+    },
+    {
+      "id": "boje_ring",
+      "form": "ring",
+      "pos": [
+        0,
+        0,
+        0.25
+      ],
+      "gruppe": "bojeg",
+      "r": 1.72,
+      "dicke": 0.16,
+      "material": "weiss"
+    },
+    {
+      "id": "boje_mast",
+      "form": "zylinder",
+      "pos": [
+        0,
+        0.75,
+        0.6
+      ],
+      "gruppe": "bojeg",
+      "r": 0.5,
+      "r2": 0.18,
+      "h": 2.0,
+      "material": "orange"
+    },
+    {
+      "id": "boje_licht",
+      "form": "kugel",
+      "pos": [
+        0,
+        0.75,
+        2.8
+      ],
+      "gruppe": "bojeg",
+      "r": 0.26,
+      "material": "licht"
+    },
+    {
+      "id": "boje_pumpe",
+      "form": "waermepumpe",
+      "pos": [
+        -0.35,
+        -0.7,
+        0.6
+      ],
+      "gruppe": "bojeg",
+      "b": 1.0,
+      "h": 0.8
+    },
+    {
+      "id": "boje_kolben",
+      "form": "zylinder",
+      "pos": [
+        0.85,
+        -0.6,
+        0.6
+      ],
+      "gruppe": "bojeg",
+      "r": 0.22,
+      "h": 0.8,
+      "material": "stahl"
+    },
+    {
+      "id": "schlauch",
+      "form": "rohr",
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "punkte": [
+        [
+          6.5,
+          1,
+          21.8
+        ],
+        [
+          7.4,
+          1.2,
+          17
+        ],
+        [
+          6.2,
+          0.9,
+          12
+        ],
+        [
+          5.4,
+          0.8,
+          8.5
+        ],
+        [
+          5.2,
+          0.8,
+          6.7
+        ],
+        [
+          4.6,
+          0.7,
+          4.2
+        ],
+        [
+          3.6,
+          0.55,
+          2.9
+        ]
+      ],
+      "r": 0.16,
+      "material": "gelb"
+    },
+    {
+      "id": "stutzen",
+      "form": "kugel",
+      "pos": [
+        5.2,
+        0.8,
+        6.72
+      ],
+      "r": 0.36,
+      "material": "stahl"
+    },
+    {
+      "id": "rauch",
+      "form": "wolke",
+      "pos": [
+        0,
+        0,
+        5.5
+      ],
+      "r": 1.3,
+      "seed": 3,
+      "material": "dunkel",
+      "kreis": {
+        "n": 6,
+        "r": 2.8,
+        "start": 0
+      }
+    },
+    {
+      "id": "flansch",
+      "form": "zylinder",
+      "pos": [
+        0,
+        0,
+        6.05
+      ],
+      "gruppe": "glocke",
+      "r": 1.0,
+      "h": 0.4,
+      "material": "stahl"
+    },
+    {
+      "id": "kamin",
+      "form": "zylinder",
+      "pos": [
+        0,
+        0,
+        6.4
+      ],
+      "gruppe": "glocke",
+      "r": 0.55,
+      "h": 2.6,
+      "material": "kupfer"
+    },
+    {
+      "id": "kaminring",
+      "form": "ring",
+      "pos": [
+        0,
+        0,
+        7.7
+      ],
+      "gruppe": "glocke",
+      "r": 0.58,
+      "dicke": 0.09,
+      "material": "stahl"
+    },
+    {
+      "id": "ventil",
+      "form": "zylinder",
+      "pos": [
+        0,
+        0,
+        8.95
+      ],
+      "gruppe": "glocke",
+      "r": 0.75,
+      "h": 0.6,
+      "material": "gelb"
+    },
+    {
+      "id": "klappe",
+      "form": "zylinder",
+      "pos": [
+        -0.7,
+        0,
+        0
+      ],
+      "gruppe": "klappeg",
+      "r": 0.7,
+      "h": 0.12,
+      "material": "rot"
+    },
+    {
+      "id": "blasen1",
+      "form": "kugel",
+      "pos": [
+        0.15,
+        0,
+        0
+      ],
+      "gruppe": "blaseng",
+      "r": 0.42,
+      "material": "stahl",
+      "reihe": {
+        "n": 7,
+        "schritt": [
+          0,
+          0,
+          1.25
+        ]
+      }
+    },
+    {
+      "id": "blasen2",
+      "form": "kugel",
+      "pos": [
+        -0.4,
+        0.15,
+        0.6
+      ],
+      "gruppe": "blaseng",
+      "r": 0.27,
+      "material": "weiss",
+      "reihe": {
+        "n": 6,
+        "schritt": [
+          0.05,
+          0,
+          1.25
+        ]
+      }
+    },
+    {
+      "id": "bank_fuss",
+      "form": "kiste",
+      "pos": [
+        0,
+        0,
+        2.6
+      ],
+      "b": 1.4,
+      "t": 0.32,
+      "h": 0.4,
+      "material": "holz2",
+      "kreis": {
+        "n": 4,
+        "r": 3.0,
+        "start": 45
+      }
+    },
+    {
+      "id": "bank_sitz",
+      "form": "rohr",
+      "pos": [
+        0,
+        0,
+        3.2
+      ],
+      "punkte": [
+        [
+          -0.95,
+          0,
+          0.02
+        ],
+        [
+          -0.3,
+          0.04,
+          0
+        ],
+        [
+          0.35,
+          -0.03,
+          0.02
+        ],
+        [
+          0.95,
+          0.02,
+          0.05
+        ]
+      ],
+      "r": 0.22,
+      "material": "holz_hell",
+      "kreis": {
+        "n": 4,
+        "r": 3.0,
+        "start": 45
+      }
+    },
+    {
+      "id": "st_pfosten",
+      "form": "zylinder",
+      "pos": [
+        -1.7,
+        0,
+        2.6
+      ],
+      "r": 0.08,
+      "h": 2.35,
+      "material": "holz",
+      "reihe": {
+        "n": 2,
+        "schritt": [
+          3.4,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "st_stange",
+      "form": "rohr",
+      "pos": [
+        0,
+        0,
+        4.92
+      ],
+      "punkte": [
+        [
+          -1.9,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1.9,
+          0,
+          0
+        ]
+      ],
+      "r": 0.07,
+      "material": "holz_hell"
+    },
+    {
+      "id": "st_haken",
+      "form": "zylinder",
+      "pos": [
+        -0.75,
+        0,
+        4.68
+      ],
+      "r": 0.02,
+      "h": 0.24,
+      "material": "stahl",
+      "reihe": {
+        "n": 4,
+        "schritt": [
+          0.5,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "wuerste",
+      "form": "rohr",
+      "pos": [
+        -0.75,
+        0,
+        4.5
+      ],
+      "punkte": [
+        [
+          0,
+          0,
+          0.2
+        ],
+        [
+          0.06,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -0.2
+        ]
+      ],
+      "r": 0.09,
+      "material": "ziegel",
+      "reihe": {
+        "n": 4,
+        "schritt": [
+          0.5,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "lat_draht",
+      "form": "zylinder",
+      "pos": [
+        0,
+        0,
+        1.47
+      ],
+      "r": 0.025,
+      "h": 0.32,
+      "material": "dunkel",
+      "kreis": {
+        "n": 8,
+        "r": 9.5,
+        "start": 22.5
+      }
+    },
+    {
+      "id": "lat_kappe",
+      "form": "zylinder",
+      "pos": [
+        0,
+        0,
+        1.4
+      ],
+      "r": 0.3,
+      "r2": 0.06,
+      "h": 0.16,
+      "material": "dunkel",
+      "kreis": {
+        "n": 8,
+        "r": 9.5,
+        "start": 22.5
+      }
+    },
+    {
+      "id": "lat_glas",
+      "form": "kugel",
+      "pos": [
+        0,
+        0,
+        1.16
+      ],
+      "r": 0.3,
+      "material": "licht",
+      "kreis": {
+        "n": 8,
+        "r": 9.5,
+        "start": 22.5
+      }
+    },
+    {
+      "id": "wegsteine",
+      "form": "zylinder",
+      "pos": [
+        0,
+        -8.6,
+        0
+      ],
+      "r": 0.75,
+      "h": 0.12,
+      "material": "sand",
+      "reihe": {
+        "n": 7,
+        "schritt": [
+          0,
+          -2,
+          0
+        ]
+      }
+    },
+    {
+      "id": "spiess",
+      "form": "rohr",
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "gruppe": "spiessg",
+      "punkte": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0.6,
+          -0.12
+        ],
+        [
+          0,
+          1.15,
+          -0.25
+        ]
+      ],
+      "r": 0.06,
+      "material": "holz_hell"
+    },
+    {
+      "id": "spiess_wurst",
+      "form": "rohr",
+      "pos": [
+        0,
+        1.05,
+        -0.22
+      ],
+      "gruppe": "spiessg",
+      "punkte": [
+        [
+          -0.38,
+          0,
+          0.07
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0.38,
+          0,
+          0.07
+        ]
+      ],
+      "r": 0.17,
+      "material": "ziegel"
+    },
+    {
+      "id": "wal1",
+      "form": "kugel",
+      "pos": [
+        4.2,
+        0,
+        0
+      ],
+      "gruppe": "wal",
+      "r": 1.5,
+      "material": "beton"
+    },
+    {
+      "id": "wal2",
+      "form": "kugel",
+      "pos": [
+        2.6,
+        0,
+        0
+      ],
+      "gruppe": "wal",
+      "r": 1.95,
+      "material": "beton"
+    },
+    {
+      "id": "wal3",
+      "form": "kugel",
+      "pos": [
+        0.8,
+        0,
+        0
+      ],
+      "gruppe": "wal",
+      "r": 2.1,
+      "material": "beton"
+    },
+    {
+      "id": "wal4",
+      "form": "kugel",
+      "pos": [
+        -1.0,
+        0,
+        0
+      ],
+      "gruppe": "wal",
+      "r": 1.95,
+      "material": "beton"
+    },
+    {
+      "id": "wal5",
+      "form": "kugel",
+      "pos": [
+        -2.7,
+        0,
+        0
+      ],
+      "gruppe": "wal",
+      "r": 1.55,
+      "material": "beton"
+    },
+    {
+      "id": "wal6",
+      "form": "kugel",
+      "pos": [
+        -4.2,
+        0,
+        0
+      ],
+      "gruppe": "wal",
+      "r": 1.1,
+      "material": "beton"
+    },
+    {
+      "id": "wal7",
+      "form": "kugel",
+      "pos": [
+        -5.4,
+        0,
+        0
+      ],
+      "gruppe": "wal",
+      "r": 0.7,
+      "material": "beton"
+    },
+    {
+      "id": "wal8",
+      "form": "kugel",
+      "pos": [
+        -6.3,
+        0,
+        0
+      ],
+      "gruppe": "wal",
+      "r": 0.45,
+      "material": "beton"
+    },
+    {
+      "id": "wal_bauch1",
+      "form": "kugel",
+      "pos": [
+        3.4,
+        0,
+        -0.4
+      ],
+      "gruppe": "wal",
+      "r": 1.55,
+      "material": "weiss"
+    },
+    {
+      "id": "wal_bauch2",
+      "form": "kugel",
+      "pos": [
+        2.1,
+        0,
+        -0.4
+      ],
+      "gruppe": "wal",
+      "r": 1.78,
+      "material": "weiss"
+    },
+    {
+      "id": "wal_bauch3",
+      "form": "kugel",
+      "pos": [
+        0.6,
+        0,
+        -0.4
+      ],
+      "gruppe": "wal",
+      "r": 1.85,
+      "material": "weiss"
+    },
+    {
+      "id": "wal_auge1",
+      "form": "kugel",
+      "pos": [
+        4.2,
+        1.42,
+        0.3
+      ],
+      "gruppe": "wal",
+      "r": 0.2,
+      "material": "weiss"
+    },
+    {
+      "id": "wal_auge2",
+      "form": "kugel",
+      "pos": [
+        4.2,
+        -1.42,
+        0.3
+      ],
+      "gruppe": "wal",
+      "r": 0.2,
+      "material": "weiss"
+    },
+    {
+      "id": "wal_pupille1",
+      "form": "kugel",
+      "pos": [
+        4.24,
+        1.56,
+        0.32
+      ],
+      "gruppe": "wal",
+      "r": 0.11,
+      "material": "dunkel"
+    },
+    {
+      "id": "wal_pupille2",
+      "form": "kugel",
+      "pos": [
+        4.24,
+        -1.56,
+        0.32
+      ],
+      "gruppe": "wal",
+      "r": 0.11,
+      "material": "dunkel"
+    },
+    {
+      "id": "wal_flosse1",
+      "form": "kiste",
+      "pos": [
+        1.5,
+        2.6,
+        -0.9
+      ],
+      "dreh": [
+        -20,
+        0,
+        25
+      ],
+      "gruppe": "wal",
+      "b": 1.1,
+      "t": 2.4,
+      "h": 0.16,
+      "material": "beton"
+    },
+    {
+      "id": "wal_flosse2",
+      "form": "kiste",
+      "pos": [
+        1.5,
+        -2.6,
+        -0.9
+      ],
+      "dreh": [
+        20,
+        0,
+        -25
+      ],
+      "gruppe": "wal",
+      "b": 1.1,
+      "t": 2.4,
+      "h": 0.16,
+      "material": "beton"
+    },
+    {
+      "id": "wal_fluke1",
+      "form": "kiste",
+      "pos": [
+        -6.9,
+        0.85,
+        -0.08
+      ],
+      "dreh": [
+        0,
+        0,
+        25
+      ],
+      "gruppe": "wal",
+      "b": 1.0,
+      "t": 1.9,
+      "h": 0.16,
+      "material": "beton"
+    },
+    {
+      "id": "wal_fluke2",
+      "form": "kiste",
+      "pos": [
+        -6.9,
+        -0.85,
+        -0.08
+      ],
+      "dreh": [
+        0,
+        0,
+        -25
+      ],
+      "gruppe": "wal",
+      "b": 1.0,
+      "t": 1.9,
+      "h": 0.16,
+      "material": "beton"
+    },
+    {
+      "id": "wal_finne",
+      "form": "zylinder",
+      "pos": [
+        -1.6,
+        0,
+        1.65
+      ],
+      "gruppe": "wal",
+      "r": 0.5,
+      "r2": 0.05,
+      "h": 0.9,
+      "material": "beton"
+    },
+    {
+      "id": "plateau_platte",
+      "form": "zylinder",
+      "pos": [
+        0,
+        0,
+        0.4
+      ],
+      "r": 3.5,
+      "h": 2.21,
+      "material": "fels",
+      "von_anfang": true
+    },
+    {
+      "id": "meer_gross",
+      "form": "wasser_rund",
+      "pos": [
+        0,
+        0,
+        22
+      ],
+      "r": 90
+    },
+    {
+      "id": "rauch2",
+      "form": "wolke",
+      "pos": [
+        0,
+        0,
+        4.0
+      ],
+      "r": 1.2,
+      "seed": 6,
+      "material": "grau",
+      "kreis": {
+        "n": 8,
+        "r": 4.4,
+        "start": 22.5
+      }
+    },
+    {
+      "id": "rauch3",
+      "form": "wolke",
+      "pos": [
+        0,
+        0,
+        6.3
+      ],
+      "r": 1.3,
+      "seed": 9,
+      "material": "dunkel"
+    }
+  ],
+  "szenen": [
+    {
+      "nr": 1,
+      "rolle": "Wunsch",
+      "einstellungen": [
+        {
+          "text": "Dein Hund will ein Lagerfeuer unter Wasser.",
+          "bild": "Hund auf leerem Felsplateau am Meeresgrund, über seinem Kopf erscheint ein kleines Lagerfeuer",
+          "kamera": {
+            "ziel": [
+              0.5,
+              -3,
+              4.7
+            ],
+            "winkel": -22,
+            "winkel_ende": -10,
+            "hoehe": 8,
+            "abstand": 9,
+            "abstand_ende": 7.8
+          },
+          "aktionen": [
+            {
+              "aktion": "licht",
+              "stimmung": "tiefe"
+            },
+            {
+              "aktion": "hund",
+              "pose": "sitzen",
+              "pos": [
+                0,
+                -3,
+                2.6
+              ],
+              "blick": -12,
+              "gross": 1.9
+            },
+            {
+              "aktion": "bauen",
+              "ids": [
+                "wunsch_p",
+                "wunsch_q",
+                "wunsch_platte",
+                "wunsch_holz"
+              ],
+              "art": "poppen",
+              "dauer": 0.6,
+              "versatz": 0.15
+            },
+            {
+              "aktion": "bauen",
+              "wort": "Lagerfeuer",
+              "ids": [
+                "wunsch_flamme",
+                "wunsch_flamme2"
+              ],
+              "art": "poppen",
+              "dauer": 0.4
+            },
+            {
+              "aktion": "dampf",
+              "wort": "Wasser",
+              "pos": [
+                0,
+                -3.6,
+                4.4
+              ],
+              "r": 0.4,
+              "menge": 12,
+              "gross": 0.18,
+              "dauer": 1.2
+            }
+          ]
+        },
+        {
+          "text": "Also baust du es.",
+          "bild": "Weit: leeres Riff, der blaue Bauherr marschiert über das Plateau los",
+          "kamera": {
+            "ziel": [
+              -0.4,
+              -1.5,
+              3.4
+            ],
+            "winkel": 26,
+            "winkel_ende": 16,
+            "hoehe": 16,
+            "abstand": 19,
+            "abstand_ende": 16
+          },
+          "aktionen": [
+            {
+              "aktion": "weg",
+              "ids": [
+                "wunsch_p",
+                "wunsch_q",
+                "wunsch_platte",
+                "wunsch_holz",
+                "wunsch_flamme",
+                "wunsch_flamme2"
+              ],
+              "art": "sofort"
+            },
+            {
+              "aktion": "hund",
+              "pose": "stehen",
+              "pos": [
+                2.3,
+                -2.0,
+                2.6
+              ],
+              "blick": -40,
+              "gross": 1.9
+            },
+            {
+              "aktion": "person",
+              "id": "du",
+              "pose": "gehen",
+              "weg": [
+                [
+                  -4.2,
+                  -2.4,
+                  2.6
+                ],
+                [
+                  -1.4,
+                  -2.0,
+                  2.6
+                ]
+              ],
+              "dauer": 1.6,
+              "danach": "stehen",
+              "gross": 1.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": 2,
+      "rolle": "Bau",
+      "einstellungen": [
+        {
+          "text": "Du tauchst mit Brennholz zum Meeresgrund",
+          "bild": "Der Bauherr sinkt mit einem Bündel Brennholz von oben herab, Blasen steigen auf",
+          "kamera": {
+            "ziel": [
+              -1.4,
+              -1.4,
+              9.5
+            ],
+            "ziel_ende": [
+              0,
+              -1.2,
+              4
+            ],
+            "winkel": -36,
+            "winkel_ende": -26,
+            "hoehe": 6,
+            "abstand": 17,
+            "abstand_ende": 13.5
+          },
+          "aktionen": [
+            {
+              "aktion": "hund",
+              "pose": "sitzen",
+              "pos": [
+                2.4,
+                -1.6,
+                2.6
+              ],
+              "blick": -60,
+              "gross": 1.9
+            },
+            {
+              "aktion": "bauen",
+              "ids": [
+                "buendel1",
+                "buendel2"
+              ],
+              "art": "poppen",
+              "dauer": 0.01
+            },
+            {
+              "aktion": "bewegen",
+              "ids": [
+                "buendelg"
+              ],
+              "pos": [
+                -0.9,
+                -0.6,
+                8.4
+              ],
+              "dauer": 0.01
+            },
+            {
+              "aktion": "person",
+              "id": "du",
+              "pose": "gehen",
+              "weg": [
+                [
+                  -3.0,
+                  -1.8,
+                  11
+                ],
+                [
+                  -2.1,
+                  -1.2,
+                  2.6
+                ]
+              ],
+              "dauer": 2.0,
+              "kurve": "linear",
+              "blick": 90,
+              "danach": "stehen",
+              "gross": 1.5,
+              "versatz": 0.02
+            },
+            {
+              "aktion": "bewegen",
+              "ids": [
+                "buendelg"
+              ],
+              "pos": [
+                0,
+                0,
+                0
+              ],
+              "dauer": 2.0,
+              "kurve": "linear",
+              "versatz": 0.02
+            },
+            {
+              "aktion": "dampf",
+              "wort": "tauchst",
+              "pos": [
+                -2.5,
+                -1.5,
+                8
+              ],
+              "r": 0.7,
+              "menge": 24,
+              "gross": 0.22,
+              "dauer": 1.8
+            },
+            {
+              "aktion": "staub",
+              "wort": "Meeresgrund",
+              "pos": [
+                -2.0,
+                -1.2,
+                2.65
+              ],
+              "r": 1.0,
+              "versatz": 0.3
+            }
+          ]
+        },
+        {
+          "text": "und stapelst es ordentlich auf.",
+          "bild": "Scheit für Scheit landet kreuzweise auf dem Stapel, der Hund schaut zu",
+          "kamera": {
+            "ziel": [
+              0.3,
+              -0.3,
+              3.4
+            ],
+            "winkel": 14,
+            "winkel_ende": 6,
+            "hoehe": 28,
+            "abstand": 11.5,
+            "abstand_ende": 10.5
+          },
+          "aktionen": [
+            {
+              "aktion": "weg",
+              "ids": [
+                "buendel1",
+                "buendel2"
+              ],
+              "art": "sofort"
+            },
+            {
+              "aktion": "person",
+              "id": "du",
+              "pose": "stehen",
+              "pos": [
+                -2.0,
+                -1.0,
+                2.6
+              ],
+              "blick": 105,
+              "gross": 1.5
+            },
+            {
+              "aktion": "bauen",
+              "wort": "stapelst",
+              "ids": [
+                "stapel1"
+              ],
+              "art": "fallen",
+              "aus": [
+                0,
+                0,
+                2.2
+              ],
+              "dauer": 0.35,
+              "versatz": -0.1
+            },
+            {
+              "aktion": "bauen",
+              "wort": "ordentlich",
+              "ids": [
+                "stapel2"
+              ],
+              "art": "fallen",
+              "aus": [
+                0,
+                0,
+                2.2
+              ],
+              "dauer": 0.35
+            },
+            {
+              "aktion": "bauen",
+              "wort": "auf",
+              "ids": [
+                "stapel3"
+              ],
+              "art": "fallen",
+              "aus": [
+                0,
+                0,
+                2.2
+              ],
+              "dauer": 0.35,
+              "versatz": -0.05
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": 3,
+      "rolle": "Problem",
+      "einstellungen": [
+        {
+          "text": "Doch das Meer löscht jedes Streichholz,",
+          "bild": "Nah: Ein Streichholz glimmt kurz auf, eine Strömung bläst es aus, verbrauchte Hölzer liegen herum",
+          "kamera": {
+            "ziel": [
+              -0.8,
+              -1.0,
+              3.8
+            ],
+            "winkel": -14,
+            "winkel_ende": -4,
+            "hoehe": 14,
+            "abstand": 6.6,
+            "abstand_ende": 5.8
+          },
+          "aktionen": [
+            {
+              "aktion": "person",
+              "id": "du",
+              "pose": "stehen",
+              "pos": [
+                -1.95,
+                -1.0,
+                2.6
+              ],
+              "blick": 90,
+              "gross": 1.5
+            },
+            {
+              "aktion": "hund",
+              "pose": "weg"
+            },
+            {
+              "aktion": "bauen",
+              "ids": [
+                "streich_stiel",
+                "streich_kopf"
+              ],
+              "art": "poppen",
+              "dauer": 0.1
+            },
+            {
+              "aktion": "bauen",
+              "ids": [
+                "streich_flamme"
+              ],
+              "art": "poppen",
+              "dauer": 0.15,
+              "versatz": 0.1
+            },
+            {
+              "aktion": "weg",
+              "wort": "löscht",
+              "ids": [
+                "streich_flamme"
+              ],
+              "art": "schrumpfen",
+              "versatz": 0.1
+            },
+            {
+              "aktion": "spritzer",
+              "wort": "löscht",
+              "pos": [
+                -0.56,
+                -1.0,
+                3.95
+              ],
+              "menge": 45,
+              "staerke": 3,
+              "breite": 0.4,
+              "gross": 0.08,
+              "material": "gischt",
+              "versatz": 0.1
+            },
+            {
+              "aktion": "dampf",
+              "wort": "löscht",
+              "pos": [
+                -0.56,
+                -1.0,
+                4.0
+              ],
+              "r": 0.2,
+              "menge": 12,
+              "gross": 0.14,
+              "dauer": 1.0,
+              "versatz": 0.15
+            },
+            {
+              "aktion": "bauen",
+              "wort": "jedes",
+              "ids": [
+                "streich_alt"
+              ],
+              "art": "fallen",
+              "aus": [
+                0,
+                0,
+                1.2
+              ],
+              "dauer": 0.5
+            }
+          ]
+        },
+        {
+          "text": "bevor es überhaupt brennt.",
+          "bild": "Die Strömung packt den Stapel und reißt die Scheite über den Rand davon",
+          "kamera": {
+            "ziel": [
+              0.8,
+              -0.5,
+              3.6
+            ],
+            "winkel": -20,
+            "winkel_ende": -12,
+            "hoehe": 18,
+            "abstand": 13,
+            "abstand_ende": 14.5,
+            "ruetteln": 0.7
+          },
+          "aktionen": [
+            {
+              "aktion": "strahl",
+              "pos": [
+                -6.5,
+                -0.4,
+                4.0
+              ],
+              "richtung": [
+                11,
+                0.5,
+                0.4
+              ],
+              "r": 1.2,
+              "menge": 180,
+              "gross": 0.18,
+              "dauer": 1.4
+            },
+            {
+              "aktion": "hund",
+              "pose": "frieren",
+              "pos": [
+                2.6,
+                -2.6,
+                2.6
+              ],
+              "blick": -50,
+              "gross": 1.9
+            },
+            {
+              "aktion": "weg",
+              "wort": "überhaupt",
+              "ids": [
+                "stapel1",
+                "stapel2",
+                "stapel3"
+              ],
+              "art": "fliegen",
+              "richtung": [
+                9,
+                3,
+                3
+              ]
+            },
+            {
+              "aktion": "spritzer",
+              "wort": "überhaupt",
+              "pos": [
+                0,
+                0,
+                3.2
+              ],
+              "menge": 70,
+              "staerke": 5,
+              "breite": 1.2,
+              "gross": 0.16,
+              "material": "holz",
+              "richtung": [
+                6,
+                1,
+                0
+              ]
+            },
+            {
+              "aktion": "weg",
+              "wort": "brennt",
+              "ids": [
+                "streich_stiel",
+                "streich_kopf",
+                "streich_alt"
+              ],
+              "art": "fliegen",
+              "richtung": [
+                8,
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": 4,
+      "rolle": "Lösung",
+      "einstellungen": [
+        {
+          "text": "Du versenkst eine riesige Glasglocke voller Luft",
+          "bild": "Eine gewaltige Glasglocke sinkt als Ganzes von oben über Hund und Plateau und setzt mit ihren Füßen auf",
+          "kamera": {
+            "ziel": [
+              0,
+              -1,
+              10
+            ],
+            "ziel_ende": [
+              0,
+              -1,
+              5
+            ],
+            "winkel": -26,
+            "winkel_ende": -16,
+            "hoehe": 9,
+            "abstand": 32,
+            "abstand_ende": 25
+          },
+          "aktionen": [
+            {
+              "aktion": "person",
+              "id": "du",
+              "pose": "stehen",
+              "pos": [
+                -6.2,
+                -8.2,
+                0
+              ],
+              "blick": 140,
+              "gross": 1.5
+            },
+            {
+              "aktion": "hund",
+              "pose": "sitzen",
+              "pos": [
+                2.4,
+                -1.8,
+                2.6
+              ],
+              "blick": -20,
+              "gross": 1.9
+            },
+            {
+              "aktion": "bewegen",
+              "ids": [
+                "glocke"
+              ],
+              "pos": [
+                0,
+                0,
+                14
+              ],
+              "dauer": 0.01
+            },
+            {
+              "aktion": "bauen",
+              "ids": [
+                "kuppel",
+                "rand",
+                "fuesse"
+              ],
+              "art": "poppen",
+              "dauer": 0.01
+            },
+            {
+              "aktion": "bewegen",
+              "wort": "versenkst",
+              "ids": [
+                "glocke"
+              ],
+              "pos": [
+                0,
+                0,
+                0
+              ],
+              "dauer": 1.5,
+              "kurve": "weich",
+              "versatz": -0.1
+            },
+            {
+              "aktion": "spritzer",
+              "wort": "Luft",
+              "pos": [
+                0,
+                -7.5,
+                0.3
+              ],
+              "menge": 80,
+              "staerke": 4,
+              "breite": 5,
+              "gross": 0.18,
+              "material": "gischt"
+            }
+          ]
+        },
+        {
+          "text": "und legst trockenes Holz hinein.",
+          "bild": "Durch das Glas: Steinkreis und helles, trockenes Holz fügen sich zur Feuerstelle",
+          "kamera": {
+            "ziel": [
+              0,
+              -0.4,
+              3.4
+            ],
+            "winkel": 20,
+            "winkel_ende": 10,
+            "hoehe": 32,
+            "abstand": 12.5,
+            "abstand_ende": 11
+          },
+          "aktionen": [
+            {
+              "aktion": "person",
+              "id": "du",
+              "pose": "stehen",
+              "pos": [
+                -2.3,
+                -1.2,
+                2.6
+              ],
+              "blick": 110,
+              "gross": 1.5
+            },
+            {
+              "aktion": "bauen",
+              "wort": "legst",
+              "ids": [
+                "steine"
+              ],
+              "art": "poppen",
+              "dauer": 0.45,
+              "versatz": -0.15
+            },
+            {
+              "aktion": "bauen",
+              "wort": "trockenes",
+              "ids": [
+                "holz1"
+              ],
+              "art": "fallen",
+              "aus": [
+                0,
+                0,
+                2
+              ],
+              "dauer": 0.6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": 5,
+      "rolle": "Problem",
+      "einstellungen": [
+        {
+          "text": "Genau diese Luft reißt die Glocke wieder nach oben,",
+          "bild": "Die Luft drückt gegen das Glas, die Glocke bricht vom Grund los und schießt hoch, Holz wirbelt davon",
+          "kamera": {
+            "ziel": [
+              0,
+              -1,
+              4.5
+            ],
+            "ziel_ende": [
+              0,
+              -1,
+              9.5
+            ],
+            "winkel": -10,
+            "winkel_ende": -20,
+            "hoehe": 5,
+            "abstand": 26,
+            "abstand_ende": 28,
+            "ruetteln": 1
+          },
+          "aktionen": [
+            {
+              "aktion": "person",
+              "id": "du",
+              "pose": "stehen",
+              "pos": [
+                -3.0,
+                -1.4,
+                2.6
+              ],
+              "blick": 40,
+              "gross": 1.5
+            },
+            {
+              "aktion": "hund",
+              "pose": "stehen",
+              "pos": [
+                0.6,
+                -7.4,
+                -2.25
+              ],
+              "blick": 10,
+              "gross": 1.9,
+              "gruppe": "glocke"
+            },
+            {
+              "aktion": "fluss",
+              "wort": "Luft",
+              "punkte": [
+                [
+                  -2.5,
+                  0,
+                  3.2
+                ],
+                [
+                  -2.2,
+                  0,
+                  5
+                ],
+                [
+                  -1.5,
+                  0,
+                  7.4
+                ]
+              ],
+              "material": "kalt",
+              "gross": 0.16,
+              "menge": 14,
+              "tempo": 8,
+              "dauer": 1.0
+            },
+            {
+              "aktion": "fluss",
+              "wort": "Luft",
+              "punkte": [
+                [
+                  2.5,
+                  0,
+                  3.2
+                ],
+                [
+                  2.2,
+                  0,
+                  5
+                ],
+                [
+                  1.5,
+                  0,
+                  7.4
+                ]
+              ],
+              "material": "kalt",
+              "gross": 0.16,
+              "menge": 14,
+              "tempo": 8,
+              "dauer": 1.0
+            },
+            {
+              "aktion": "bewegen",
+              "wort": "reißt",
+              "ids": [
+                "glocke"
+              ],
+              "pos": [
+                0,
+                0,
+                8
+              ],
+              "dreh": [
+                0,
+                5,
+                0
+              ],
+              "dauer": 1.7,
+              "kurve": "ein"
+            },
+            {
+              "aktion": "staub",
+              "wort": "reißt",
+              "pos": [
+                0,
+                0,
+                0.2
+              ],
+              "r": 8
+            },
+            {
+              "aktion": "hund",
+              "wort": "wieder",
+              "pose": "schwimmen",
+              "pos": [
+                0.6,
+                -7.4,
+                -1.8
+              ],
+              "blick": 10,
+              "gross": 1.9,
+              "gruppe": "glocke"
+            },
+            {
+              "aktion": "weg",
+              "wort": "Glocke",
+              "ids": [
+                "holz1"
+              ],
+              "art": "fliegen",
+              "richtung": [
+                3,
+                -2,
+                6
+              ]
+            },
+            {
+              "aktion": "spritzer",
+              "wort": "Glocke",
+              "pos": [
+                0,
+                0,
+                3.2
+              ],
+              "menge": 60,
+              "staerke": 6,
+              "breite": 1.2,
+              "gross": 0.16,
+              "material": "holz"
+            }
+          ]
+        },
+        {
+          "text": "samt Hund.",
+          "bild": "Nah am Rand: Der Hund hängt strampelnd unter der aufsteigenden Glocke",
+          "kamera": {
+            "ziel": [
+              0.6,
+              -7,
+              10.2
+            ],
+            "ziel_ende": [
+              0.6,
+              -7,
+              13.6
+            ],
+            "winkel": 24,
+            "winkel_ende": 30,
+            "hoehe": 6,
+            "abstand": 10.5,
+            "abstand_ende": 9.5
+          },
+          "aktionen": [
+            {
+              "aktion": "person",
+              "id": "du",
+              "pose": "weg"
+            },
+            {
+              "aktion": "hund",
+              "pose": "schwimmen",
+              "pos": [
+                0.6,
+                -7.4,
+                -1.8
+              ],
+              "blick": 25,
+              "gross": 1.9,
+              "gruppe": "glocke"
+            },
+            {
+              "aktion": "bewegen",
+              "ids": [
+                "glocke"
+              ],
+              "pos": [
+                0,
+                0,
+                12
+              ],
+              "dreh": [
+                0,
+                10,
+                0
+              ],
+              "dauer": 1.2,
+              "kurve": "linear"
+            },
+            {
+              "aktion": "dampf",
+              "wort": "Hund",
+              "pos": [
+                0.6,
+                -7.6,
+                12
+              ],
+              "r": 0.8,
+              "menge": 22,
+              "gross": 0.2,
+              "dauer": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": 6,
+      "rolle": "Lösung",
+      "einstellungen": [
+        {
+          "text": "Du kettest den Rand rundherum an alte Schiffsanker,",
+          "bild": "Von schräg oben: Acht Ketten spannen sich vom Rand nach außen, acht rostige Anker schlagen in den Sand",
+          "kamera": {
+            "ziel": [
+              0,
+              0,
+              2.5
+            ],
+            "winkel": -24,
+            "winkel_ende": -4,
+            "hoehe": 36,
+            "abstand": 37,
+            "abstand_ende": 35
+          },
+          "aktionen": [
+            {
+              "aktion": "bewegen",
+              "ids": [
+                "glocke"
+              ],
+              "pos": [
+                0,
+                0,
+                0
+              ],
+              "dreh": [
+                0,
+                0,
+                0
+              ],
+              "dauer": 0.6,
+              "kurve": "aus"
+            },
+            {
+              "aktion": "hund",
+              "pose": "sitzen",
+              "pos": [
+                2.6,
+                -2.0,
+                2.6
+              ],
+              "blick": 10,
+              "gross": 1.9
+            },
+            {
+              "aktion": "person",
+              "id": "du",
+              "pose": "stehen",
+              "pos": [
+                -8.8,
+                -8.8,
+                0
+              ],
+              "blick": 135,
+              "gross": 1.5
+            },
+            {
+              "aktion": "bauen",
+              "wort": "kettest",
+              "ids": [
+                "ketten"
+              ],
+              "art": "wachsen",
+              "dauer": 0.8,
+              "versatz": 0.1
+            },
+            {
+              "aktion": "bauen",
+              "wort": "rundherum",
+              "ids": [
+                "anker_schaft",
+                "anker_arme",
+                "anker_stock",
+                "anker_oese"
+              ],
+              "art": "fallen",
+              "aus": [
+                0,
+                0,
+                9
+              ],
+              "dauer": 0.6
+            }
+          ]
+        },
+        {
+          "text": "und die Glocke hält.",
+          "bild": "Tief am Anker: Die Glocke ruckt noch einmal an den Ketten und steht dann still",
+          "kamera": {
+            "ziel": [
+              2.5,
+              -6.5,
+              3.2
+            ],
+            "winkel": 34,
+            "winkel_ende": 26,
+            "hoehe": 7,
+            "abstand": 13.5,
+            "abstand_ende": 15
+          },
+          "aktionen": [
+            {
+              "aktion": "wackeln",
+              "ids": [
+                "glocke"
+              ],
+              "grad": 0.8,
+              "tempo": 2.5,
+              "dauer": 0.8,
+              "achse": "y"
+            },
+            {
+              "aktion": "hund",
+              "pose": "stehen",
+              "pos": [
+                1.8,
+                -3.4,
+                2.6
+              ],
+              "blick": 25,
+              "gross": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": 7,
+      "rolle": "Problem",
+      "einstellungen": [
+        {
+          "text": "Endlich brennt das Feuer,",
+          "bild": "Durch das Glas: Neues Holz liegt bereit, Flammen schlagen hoch, der Hund wärmt sich",
+          "kamera": {
+            "ziel": [
+              0.4,
+              -0.6,
+              3.8
+            ],
+            "winkel": -26,
+            "winkel_ende": -16,
+            "hoehe": 16,
+            "abstand": 11.5,
+            "abstand_ende": 10
+          },
+          "aktionen": [
+            {
+              "aktion": "licht",
+              "stimmung": "tiefe"
+            },
+            {
+              "aktion": "person",
+              "id": "du",
+              "pose": "stehen",
+              "pos": [
+                -2.6,
+                -0.6,
+                2.6
+              ],
+              "blick": 100,
+              "gross": 1.5
+            },
+            {
+              "aktion": "hund",
+              "pose": "sitzen",
+              "pos": [
+                2.5,
+                -1.4,
+                2.6
+              ],
+              "blick": -70,
+              "gross": 1.9
+            },
+            {
+              "aktion": "bauen",
+              "ids": [
+                "holz"
+              ],
+              "art": "fallen",
+              "aus": [
+                0,
+                0,
+                1.5
+              ],
+              "dauer": 0.3
+            },
+            {
+              "aktion": "bauen",
+              "wort": "brennt",
+              "ids": [
+                "glutkern",
+                "flamme",
+                "flammen_o",
+                "flammen_g"
+              ],
+              "art": "wachsen",
+              "dauer": 0.45,
+              "versatz": -0.1
+            },
+            {
+              "aktion": "spritzer",
+              "wort": "brennt",
+              "pos": [
+                0,
+                0,
+                3.6
+              ],
+              "menge": 50,
+              "staerke": 3,
+              "breite": 0.6,
+              "gross": 0.07,
+              "material": "glut"
+            },
+            {
+              "aktion": "wackeln",
+              "wort": "Feuer",
+              "ids": [
+                "flamme",
+                "flammen_o"
+              ],
+              "grad": 5,
+              "tempo": 3,
+              "dauer": 1.2,
+              "achse": "y"
+            }
+          ]
+        },
+        {
+          "text": "doch es frisst den Sauerstoff",
+          "bild": "Von oben durch die Kuppel: Luft strömt von allen Seiten ins Feuer und verschwindet",
+          "kamera": {
+            "ziel": [
+              0,
+              0,
+              3.6
+            ],
+            "winkel": 12,
+            "winkel_ende": 24,
+            "hoehe": 50,
+            "abstand": 16,
+            "abstand_ende": 14.5
+          },
+          "aktionen": [
+            {
+              "aktion": "fluss",
+              "wort": "frisst",
+              "punkte": [
+                [
+                  -5,
+                  0,
+                  4.4
+                ],
+                [
+                  -2.5,
+                  0,
+                  3.9
+                ],
+                [
+                  -0.4,
+                  0,
+                  3.1
+                ]
+              ],
+              "material": "kalt",
+              "gross": 0.13,
+              "menge": 16,
+              "tempo": 7,
+              "dauer": 1.3,
+              "versatz": -0.1
+            },
+            {
+              "aktion": "fluss",
+              "wort": "frisst",
+              "punkte": [
+                [
+                  5,
+                  0,
+                  4.4
+                ],
+                [
+                  2.5,
+                  0,
+                  3.9
+                ],
+                [
+                  0.4,
+                  0,
+                  3.1
+                ]
+              ],
+              "material": "kalt",
+              "gross": 0.13,
+              "menge": 16,
+              "tempo": 7,
+              "dauer": 1.3,
+              "versatz": -0.1
+            },
+            {
+              "aktion": "fluss",
+              "wort": "frisst",
+              "punkte": [
+                [
+                  0,
+                  5,
+                  4.4
+                ],
+                [
+                  0,
+                  2.5,
+                  3.9
+                ],
+                [
+                  0,
+                  0.4,
+                  3.1
+                ]
+              ],
+              "material": "kalt",
+              "gross": 0.13,
+              "menge": 16,
+              "tempo": 7,
+              "dauer": 1.3,
+              "versatz": -0.1
+            },
+            {
+              "aktion": "fluss",
+              "wort": "frisst",
+              "punkte": [
+                [
+                  0,
+                  -5,
+                  4.4
+                ],
+                [
+                  0,
+                  -2.5,
+                  3.9
+                ],
+                [
+                  0,
+                  -0.4,
+                  3.1
+                ]
+              ],
+              "material": "kalt",
+              "gross": 0.13,
+              "menge": 16,
+              "tempo": 7,
+              "dauer": 1.3,
+              "versatz": -0.1
+            },
+            {
+              "aktion": "bewegen",
+              "wort": "Sauerstoff",
+              "ids": [
+                "feuer"
+              ],
+              "skala": 0.65,
+              "dauer": 0.7
+            }
+          ]
+        },
+        {
+          "text": "und wird immer kleiner.",
+          "bild": "Die Flamme schrumpft zum Flämmchen, es wird dunkel, der Hund zittert",
+          "kamera": {
+            "ziel": [
+              0.8,
+              -0.8,
+              3.6
+            ],
+            "winkel": 4,
+            "winkel_ende": -4,
+            "hoehe": 14,
+            "abstand": 11.5,
+            "abstand_ende": 9.5
+          },
+          "aktionen": [
+            {
+              "aktion": "licht",
+              "stimmung": "nacht"
+            },
+            {
+              "aktion": "hund",
+              "pose": "frieren",
+              "pos": [
+                2.1,
+                -1.0,
+                2.6
+              ],
+              "blick": -60,
+              "gross": 1.9
+            },
+            {
+              "aktion": "bewegen",
+              "wort": "immer",
+              "ids": [
+                "feuer"
+              ],
+              "skala": 0.35,
+              "dauer": 0.9
+            },
+            {
+              "aktion": "dampf",
+              "wort": "kleiner",
+              "pos": [
+                0,
+                0,
+                3.4
+              ],
+              "r": 0.3,
+              "menge": 10,
+              "gross": 0.18,
+              "dauer": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": 8,
+      "rolle": "Lösung",
+      "einstellungen": [
+        {
+          "text": "Auf die Wellen setzt du eine Boje,",
+          "bild": "Über der Wasseroberfläche: Eine rote Boje mit Pumpe klatscht auf das offene Meer und schaukelt",
+          "kamera": {
+            "ziel": [
+              6.5,
+              1,
+              23
+            ],
+            "winkel": -28,
+            "winkel_ende": -14,
+            "hoehe": 20,
+            "abstand": 14,
+            "abstand_ende": 11.5
+          },
+          "aktionen": [
+            {
+              "aktion": "licht",
+              "stimmung": "tag"
+            },
+            {
+              "aktion": "person",
+              "id": "du",
+              "pose": "weg"
+            },
+            {
+              "aktion": "bauen",
+              "ids": [
+                "meer_gross"
+              ],
+              "art": "poppen",
+              "dauer": 0.01
+            },
+            {
+              "aktion": "bauen",
+              "wort": "Wellen",
+              "ids": [
+                "boje_rumpf",
+                "boje_ring",
+                "boje_mast",
+                "boje_licht",
+                "boje_pumpe",
+                "boje_kolben"
+              ],
+              "art": "fallen",
+              "aus": [
+                0,
+                0,
+                7
+              ],
+              "dauer": 0.5,
+              "versatz": -0.2
+            },
+            {
+              "aktion": "spritzer",
+              "wort": "setzt",
+              "pos": [
+                6.5,
+                1,
+                22.2
+              ],
+              "menge": 130,
+              "staerke": 6,
+              "breite": 2,
+              "gross": 0.18
+            },
+            {
+              "aktion": "wackeln",
+              "wort": "Boje",
+              "ids": [
+                "bojeg"
+              ],
+              "grad": 5,
+              "tempo": 1,
+              "dauer": 1.2,
+              "achse": "x"
+            }
+          ]
+        },
+        {
+          "text": "deren Pumpe Frischluft durch einen Schlauch hinunterdrückt.",
+          "bild": "Totale: Der gelbe Schlauch wächst von der Boje bis in die Glocke, Luft jagt hinab, das Feuer erholt sich",
+          "kamera": {
+            "ziel": [
+              2.5,
+              0,
+              13
+            ],
+            "ziel_ende": [
+              2,
+              0,
+              12
+            ],
+            "winkel": 14,
+            "winkel_ende": 4,
+            "hoehe": 4,
+            "abstand": 34,
+            "abstand_ende": 30
+          },
+          "aktionen": [
+            {
+              "aktion": "licht",
+              "stimmung": "tiefe"
+            },
+            {
+              "aktion": "weg",
+              "ids": [
+                "meer_gross"
+              ],
+              "art": "sofort"
+            },
+            {
+              "aktion": "bauen",
+              "ids": [
+                "wellen"
+              ],
+              "art": "poppen",
+              "dauer": 0.01
+            },
+            {
+              "aktion": "bewegen",
+              "wort": "Pumpe",
+              "ids": [
+                "boje_kolben"
+              ],
+              "pos": [
+                0,
+                0,
+                0.5
+              ],
+              "dauer": 0.3
+            },
+            {
+              "aktion": "bewegen",
+              "wort": "Frischluft",
+              "ids": [
+                "boje_kolben"
+              ],
+              "pos": [
+                0,
+                0,
+                0
+              ],
+              "dauer": 0.3
+            },
+            {
+              "aktion": "bauen",
+              "wort": "Pumpe",
+              "ids": [
+                "schlauch"
+              ],
+              "art": "wachsen",
+              "dauer": 0.9
+            },
+            {
+              "aktion": "bauen",
+              "wort": "Frischluft",
+              "ids": [
+                "stutzen"
+              ],
+              "art": "poppen",
+              "dauer": 0.3,
+              "versatz": 0.3
+            },
+            {
+              "aktion": "fluss",
+              "wort": "Schlauch",
+              "punkte": [
+                [
+                  6.5,
+                  1,
+                  21.8
+                ],
+                [
+                  7.4,
+                  1.2,
+                  17
+                ],
+                [
+                  6.2,
+                  0.9,
+                  12
+                ],
+                [
+                  5.4,
+                  0.8,
+                  8.5
+                ],
+                [
+                  5.2,
+                  0.8,
+                  6.7
+                ],
+                [
+                  4.6,
+                  0.7,
+                  4.2
+                ],
+                [
+                  3.6,
+                  0.55,
+                  2.9
+                ],
+                [
+                  0.8,
+                  0.1,
+                  3.0
+                ]
+              ],
+              "material": "kalt",
+              "gross": 0.32,
+              "menge": 30,
+              "tempo": 16,
+              "dauer": 2.0,
+              "versatz": -0.2
+            },
+            {
+              "aktion": "bewegen",
+              "wort": "hinunterdrückt",
+              "ids": [
+                "feuer"
+              ],
+              "skala": 1,
+              "dauer": 0.7,
+              "versatz": 0.2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": 9,
+      "rolle": "Problem",
+      "einstellungen": [
+        {
+          "text": "Jetzt lodert das Feuer so kräftig,",
+          "bild": "Die Flammen schießen fast mannshoch über den Hund, Funken fliegen, er weicht zurück",
+          "kamera": {
+            "ziel": [
+              0.9,
+              -0.8,
+              4.4
+            ],
+            "winkel": -12,
+            "winkel_ende": -4,
+            "hoehe": 11,
+            "abstand": 12.5,
+            "abstand_ende": 11,
+            "ruetteln": 0.4
+          },
+          "aktionen": [
+            {
+              "aktion": "bewegen",
+              "wort": "lodert",
+              "ids": [
+                "feuer"
+              ],
+              "skala": 1.8,
+              "dauer": 0.5,
+              "kurve": "feder"
+            },
+            {
+              "aktion": "spritzer",
+              "wort": "lodert",
+              "pos": [
+                0,
+                0,
+                4.4
+              ],
+              "menge": 110,
+              "staerke": 5,
+              "breite": 1.0,
+              "gross": 0.08,
+              "material": "glut"
+            },
+            {
+              "aktion": "wackeln",
+              "wort": "Feuer",
+              "ids": [
+                "flamme",
+                "flammen_o",
+                "flammen_g"
+              ],
+              "grad": 6,
+              "tempo": 3,
+              "dauer": 1.6,
+              "achse": "x"
+            },
+            {
+              "aktion": "hund",
+              "wort": "Feuer",
+              "pose": "gehen",
+              "weg": [
+                [
+                  2.1,
+                  -1.0,
+                  2.6
+                ],
+                [
+                  3.3,
+                  -2.4,
+                  2.6
+                ]
+              ],
+              "dauer": 0.8,
+              "danach": "frieren",
+              "blick_danach": -50,
+              "gross": 1.9
+            }
+          ]
+        },
+        {
+          "text": "dass dichter Rauch die ganze Glocke füllt.",
+          "bild": "Von außen: Dunkle Schwaden quellen unter das Glas und füllen die Glocke, bis das Feuer verschwindet",
+          "kamera": {
+            "ziel": [
+              0,
+              0,
+              5
+            ],
+            "winkel": -38,
+            "winkel_ende": -28,
+            "hoehe": 13,
+            "abstand": 19,
+            "abstand_ende": 21
+          },
+          "aktionen": [
+            {
+              "aktion": "bauen",
+              "wort": "dichter",
+              "ids": [
+                "rauch3",
+                "rauch"
+              ],
+              "art": "wachsen",
+              "dauer": 0.9,
+              "versatz": -0.1
+            },
+            {
+              "aktion": "bauen",
+              "wort": "Rauch",
+              "ids": [
+                "rauch2"
+              ],
+              "art": "wachsen",
+              "dauer": 1.1,
+              "versatz": 0.1
+            },
+            {
+              "aktion": "hund",
+              "wort": "ganze",
+              "pose": "liegen",
+              "pos": [
+                2.6,
+                -3.4,
+                2.6
+              ],
+              "blick": -30,
+              "gross": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": 10,
+      "rolle": "Lösung",
+      "einstellungen": [
+        {
+          "text": "Du setzt einen Kamin aufs Dach,",
+          "bild": "Ein Kupferkamin senkt sich auf den Scheitel der Glocke und rastet im Flansch ein",
+          "kamera": {
+            "ziel": [
+              0,
+              0,
+              9.6
+            ],
+            "winkel": -12,
+            "winkel_ende": 0,
+            "hoehe": 24,
+            "abstand": 16,
+            "abstand_ende": 13.5
+          },
+          "aktionen": [
+            {
+              "aktion": "bauen",
+              "wort": "setzt",
+              "ids": [
+                "flansch"
+              ],
+              "art": "fallen",
+              "aus": [
+                0,
+                0,
+                4
+              ],
+              "dauer": 0.35,
+              "versatz": -0.1
+            },
+            {
+              "aktion": "bauen",
+              "wort": "Kamin",
+              "ids": [
+                "kamin",
+                "kaminring"
+              ],
+              "art": "fallen",
+              "aus": [
+                0,
+                0,
+                7
+              ],
+              "dauer": 0.6
+            },
+            {
+              "aktion": "staub",
+              "wort": "Dach",
+              "pos": [
+                0,
+                0,
+                8.8
+              ],
+              "r": 1.0,
+              "material": "dampf"
+            }
+          ]
+        },
+        {
+          "text": "und der Überdruck presst den Rauch hinaus.",
+          "bild": "Der Rauch strömt zum Scheitel und schießt oben aus dem Kamin, die Glocke wird klar",
+          "kamera": {
+            "ziel": [
+              0,
+              0,
+              7.5
+            ],
+            "ziel_ende": [
+              0,
+              0,
+              8.5
+            ],
+            "winkel": 40,
+            "winkel_ende": 30,
+            "hoehe": 7,
+            "abstand": 22,
+            "abstand_ende": 23
+          },
+          "aktionen": [
+            {
+              "aktion": "fluss",
+              "wort": "Überdruck",
+              "punkte": [
+                [
+                  -4,
+                  0,
+                  4.4
+                ],
+                [
+                  -2.2,
+                  0,
+                  6.4
+                ],
+                [
+                  0,
+                  0,
+                  8.3
+                ],
+                [
+                  0,
+                  0,
+                  11.4
+                ]
+              ],
+              "material": "kalt",
+              "gross": 0.2,
+              "menge": 18,
+              "tempo": 9,
+              "dauer": 1.6
+            },
+            {
+              "aktion": "fluss",
+              "wort": "Überdruck",
+              "punkte": [
+                [
+                  4,
+                  -1,
+                  4.4
+                ],
+                [
+                  2.2,
+                  -0.5,
+                  6.4
+                ],
+                [
+                  0,
+                  0,
+                  8.3
+                ],
+                [
+                  0,
+                  0,
+                  11.4
+                ]
+              ],
+              "material": "kalt",
+              "gross": 0.2,
+              "menge": 18,
+              "tempo": 9,
+              "dauer": 1.6
+            },
+            {
+              "aktion": "weg",
+              "wort": "presst",
+              "ids": [
+                "rauch2",
+                "rauch",
+                "rauch3"
+              ],
+              "art": "schrumpfen"
+            },
+            {
+              "aktion": "strahl",
+              "wort": "presst",
+              "pos": [
+                0,
+                0,
+                11.4
+              ],
+              "richtung": [
+                0,
+                0,
+                8
+              ],
+              "r": 0.45,
+              "menge": 180,
+              "gross": 0.3,
+              "dauer": 1.1
+            },
+            {
+              "aktion": "dampf",
+              "wort": "presst",
+              "pos": [
+                0,
+                0,
+                12.2
+              ],
+              "r": 0.6,
+              "menge": 18,
+              "gross": 0.5,
+              "dauer": 0.8
+            },
+            {
+              "aktion": "bewegen",
+              "wort": "hinaus",
+              "ids": [
+                "feuer"
+              ],
+              "skala": 1,
+              "dauer": 0.5
+            },
+            {
+              "aktion": "hund",
+              "wort": "hinaus",
+              "pose": "stehen",
+              "pos": [
+                2.6,
+                -3.0,
+                2.6
+              ],
+              "blick": 10,
+              "gross": 1.9
+            }
+          ]
+        },
+        {
+          "text": "Ein Rückschlagventil sperrt das Meer aus,",
+          "bild": "Ganz nah: Das gelbe Ventil sitzt auf dem Kamin, die rote Klappe schlägt zu und Wasser prallt ab",
+          "kamera": {
+            "ziel": [
+              0,
+              0,
+              11.6
+            ],
+            "winkel": -24,
+            "winkel_ende": -34,
+            "hoehe": 18,
+            "abstand": 8.4,
+            "abstand_ende": 7.4
+          },
+          "aktionen": [
+            {
+              "aktion": "bewegen",
+              "ids": [
+                "klappeg"
+              ],
+              "dreh": [
+                0,
+                60,
+                0
+              ],
+              "dauer": 0.01
+            },
+            {
+              "aktion": "bauen",
+              "ids": [
+                "ventil"
+              ],
+              "art": "fallen",
+              "aus": [
+                0,
+                0,
+                3
+              ],
+              "dauer": 0.35
+            },
+            {
+              "aktion": "bauen",
+              "wort": "Rückschlagventil",
+              "ids": [
+                "klappe"
+              ],
+              "art": "poppen",
+              "dauer": 0.2,
+              "versatz": 0.3
+            },
+            {
+              "aktion": "bewegen",
+              "wort": "sperrt",
+              "ids": [
+                "klappeg"
+              ],
+              "dreh": [
+                0,
+                0,
+                0
+              ],
+              "dauer": 0.2,
+              "kurve": "ein"
+            },
+            {
+              "aktion": "fluss",
+              "wort": "sperrt",
+              "punkte": [
+                [
+                  0.4,
+                  0,
+                  15.5
+                ],
+                [
+                  0.1,
+                  0,
+                  13.8
+                ],
+                [
+                  0,
+                  0,
+                  12.2
+                ]
+              ],
+              "material": "kalt",
+              "gross": 0.14,
+              "menge": 16,
+              "tempo": 8,
+              "dauer": 1.1
+            },
+            {
+              "aktion": "spritzer",
+              "wort": "Meer",
+              "pos": [
+                0,
+                0,
+                12.15
+              ],
+              "menge": 80,
+              "staerke": 4,
+              "breite": 0.8,
+              "gross": 0.12,
+              "material": "gischt"
+            }
+          ]
+        },
+        {
+          "text": "und oben steigt eine silberne Blasensäule auf.",
+          "bild": "Die Klappe öffnet sich, eine silberne Blasensäule steigt vom Kamin bis zu den Wellen",
+          "kamera": {
+            "ziel": [
+              1.5,
+              0,
+              12.5
+            ],
+            "ziel_ende": [
+              2,
+              0,
+              14.5
+            ],
+            "winkel": 18,
+            "winkel_ende": 26,
+            "hoehe": 3,
+            "abstand": 21,
+            "abstand_ende": 25
+          },
+          "aktionen": [
+            {
+              "aktion": "bewegen",
+              "wort": "oben",
+              "ids": [
+                "klappeg"
+              ],
+              "dreh": [
+                0,
+                50,
+                0
+              ],
+              "dauer": 0.3
+            },
+            {
+              "aktion": "strahl",
+              "wort": "steigt",
+              "pos": [
+                0,
+                0,
+                12.4
+              ],
+              "richtung": [
+                0,
+                0,
+                7
+              ],
+              "r": 0.5,
+              "menge": 240,
+              "gross": 0.2,
+              "dauer": 2.4
+            },
+            {
+              "aktion": "bauen",
+              "wort": "silberne",
+              "ids": [
+                "blasen1",
+                "blasen2"
+              ],
+              "art": "wachsen",
+              "dauer": 0.9,
+              "versatz": -0.1
+            },
+            {
+              "aktion": "bewegen",
+              "wort": "Blasensäule",
+              "ids": [
+                "blaseng"
+              ],
+              "pos": [
+                0,
+                0,
+                0.6
+              ],
+              "dauer": 1.4,
+              "kurve": "linear"
+            },
+            {
+              "aktion": "spritzer",
+              "wort": "auf",
+              "pos": [
+                0,
+                0,
+                22.1
+              ],
+              "menge": 60,
+              "staerke": 3,
+              "breite": 1.2,
+              "gross": 0.16
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": 11,
+      "rolle": "Ausbau",
+      "einstellungen": [
+        {
+          "text": "Ums Feuer stellst du Bänke aus Treibholz",
+          "bild": "Von oben durchs Glas: Vier krumme Treibholzbänke landen rund um das Feuer",
+          "kamera": {
+            "ziel": [
+              0,
+              0,
+              3.2
+            ],
+            "winkel": -20,
+            "winkel_ende": -6,
+            "hoehe": 40,
+            "abstand": 15.5,
+            "abstand_ende": 13.5
+          },
+          "aktionen": [
+            {
+              "aktion": "person",
+              "id": "du",
+              "pose": "stehen",
+              "pos": [
+                -3.7,
+                0,
+                2.6
+              ],
+              "blick": 90,
+              "gross": 1.5
+            },
+            {
+              "aktion": "hund",
+              "pose": "stehen",
+              "pos": [
+                3.7,
+                0.1,
+                2.6
+              ],
+              "blick": -80,
+              "gross": 1.9
+            },
+            {
+              "aktion": "bauen",
+              "wort": "Feuer",
+              "ids": [
+                "bank_fuss"
+              ],
+              "art": "fallen",
+              "aus": [
+                0,
+                0,
+                2
+              ],
+              "dauer": 0.4
+            },
+            {
+              "aktion": "bauen",
+              "wort": "stellst",
+              "ids": [
+                "bank_sitz"
+              ],
+              "art": "fallen",
+              "aus": [
+                0,
+                0,
+                2.4
+              ],
+              "dauer": 0.5,
+              "versatz": 0.1
+            }
+          ]
+        },
+        {
+          "text": "und einen Ständer für Würste.",
+          "bild": "Über dem Feuer wächst ein Holzgestell, vier Würste ploppen an die Haken",
+          "kamera": {
+            "ziel": [
+              0.4,
+              -0.4,
+              4.1
+            ],
+            "winkel": 14,
+            "winkel_ende": 6,
+            "hoehe": 12,
+            "abstand": 12,
+            "abstand_ende": 10.8
+          },
+          "aktionen": [
+            {
+              "aktion": "hund",
+              "pose": "sitzen",
+              "pos": [
+                3.1,
+                0.1,
+                2.6
+              ],
+              "blick": -70,
+              "gross": 1.9
+            },
+            {
+              "aktion": "bauen",
+              "ids": [
+                "st_pfosten"
+              ],
+              "art": "wachsen",
+              "dauer": 0.4
+            },
+            {
+              "aktion": "bauen",
+              "wort": "Ständer",
+              "ids": [
+                "st_stange",
+                "st_haken"
+              ],
+              "art": "fallen",
+              "aus": [
+                0,
+                0,
+                1.5
+              ],
+              "dauer": 0.35
+            },
+            {
+              "aktion": "bauen",
+              "wort": "Würste",
+              "ids": [
+                "wuerste"
+              ],
+              "art": "poppen",
+              "dauer": 0.4,
+              "versatz": -0.1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": 12,
+      "rolle": "Ausbau",
+      "einstellungen": [
+        {
+          "text": "An die Ketten hängst du Laternen,",
+          "bild": "Es wird Nacht, an jeder Ankerkette leuchtet eine Laterne auf",
+          "kamera": {
+            "ziel": [
+              3.4,
+              -8.6,
+              2.2
+            ],
+            "winkel": -6,
+            "winkel_ende": 8,
+            "hoehe": 13,
+            "abstand": 11,
+            "abstand_ende": 13
+          },
+          "aktionen": [
+            {
+              "aktion": "licht",
+              "stimmung": "nacht"
+            },
+            {
+              "aktion": "person",
+              "id": "du",
+              "pose": "stehen",
+              "pos": [
+                1.4,
+                -9.4,
+                0.1
+              ],
+              "blick": 80,
+              "gross": 1.5
+            },
+            {
+              "aktion": "bauen",
+              "wort": "Ketten",
+              "ids": [
+                "lat_draht",
+                "lat_kappe"
+              ],
+              "art": "poppen",
+              "dauer": 0.3,
+              "versatz": -0.1
+            },
+            {
+              "aktion": "bauen",
+              "wort": "hängst",
+              "ids": [
+                "lat_glas"
+              ],
+              "art": "poppen",
+              "dauer": 0.5
+            }
+          ]
+        },
+        {
+          "text": "die den Weg durchs Riff beleuchten.",
+          "bild": "Trittsteine führen zwischen Korallen zur leuchtenden Glocke, der Hund läuft darauf heim",
+          "kamera": {
+            "ziel": [
+              0,
+              -13,
+              2
+            ],
+            "ziel_ende": [
+              0,
+              -8,
+              3
+            ],
+            "winkel": 32,
+            "winkel_ende": 22,
+            "hoehe": 22,
+            "abstand": 21,
+            "abstand_ende": 25
+          },
+          "aktionen": [
+            {
+              "aktion": "person",
+              "id": "du",
+              "pose": "weg"
+            },
+            {
+              "aktion": "bewegen",
+              "ids": [
+                "walbahn"
+              ],
+              "dreh": [
+                0,
+                0,
+                150
+              ],
+              "dauer": 0.01
+            },
+            {
+              "aktion": "bewegen",
+              "ids": [
+                "wal"
+              ],
+              "pos": [
+                -26,
+                -8,
+                2
+              ],
+              "dauer": 0.01
+            },
+            {
+              "aktion": "bauen",
+              "ids": [
+                "wegsteine"
+              ],
+              "art": "poppen",
+              "dauer": 0.6
+            },
+            {
+              "aktion": "hund",
+              "pose": "gehen",
+              "weg": [
+                [
+                  0,
+                  -19,
+                  0.12
+                ],
+                [
+                  0,
+                  -10.6,
+                  0.12
+                ]
+              ],
+              "dauer": 2.4,
+              "danach": "stehen",
+              "blick_danach": 180,
+              "gross": 1.9
+            },
+            {
+              "aktion": "fluss",
+              "wort": "beleuchten",
+              "punkte": [
+                [
+                  0,
+                  -20.6,
+                  0.4
+                ],
+                [
+                  0,
+                  -14,
+                  0.4
+                ],
+                [
+                  0,
+                  -8.6,
+                  0.4
+                ]
+              ],
+              "material": "licht",
+              "gross": 0.09,
+              "menge": 16,
+              "tempo": 9,
+              "dauer": 1.2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": 13,
+      "rolle": "Finale",
+      "einstellungen": [
+        {
+          "text": "Der Feuerschein lockt einen Wal an,",
+          "bild": "Hinter der leuchtenden Glocke gleitet ein Wal aus dem Dunkel heran",
+          "kamera": {
+            "ziel": [
+              4,
+              1,
+              7.5
+            ],
+            "winkel": -12,
+            "winkel_ende": -4,
+            "hoehe": 7,
+            "abstand": 33,
+            "abstand_ende": 29
+          },
+          "aktionen": [
+            {
+              "aktion": "bauen",
+              "ids": [
+                "wal1",
+                "wal2",
+                "wal3",
+                "wal4",
+                "wal5",
+                "wal6",
+                "wal7",
+                "wal8",
+                "wal_bauch1",
+                "wal_bauch2",
+                "wal_bauch3",
+                "wal_auge1",
+                "wal_auge2",
+                "wal_pupille1",
+                "wal_pupille2",
+                "wal_flosse1",
+                "wal_flosse2",
+                "wal_fluke1",
+                "wal_fluke2",
+                "wal_finne"
+              ],
+              "art": "poppen",
+              "dauer": 0.01
+            },
+            {
+              "aktion": "hund",
+              "pose": "sitzen",
+              "pos": [
+                0,
+                -3.1,
+                2.6
+              ],
+              "blick": 60,
+              "gross": 1.9
+            },
+            {
+              "aktion": "wackeln",
+              "wort": "Feuerschein",
+              "ids": [
+                "flamme",
+                "flammen_o",
+                "flammen_g"
+              ],
+              "grad": 5,
+              "tempo": 2.5,
+              "dauer": 2.0,
+              "achse": "y"
+            },
+            {
+              "aktion": "bewegen",
+              "wort": "lockt",
+              "ids": [
+                "wal"
+              ],
+              "pos": [
+                0,
+                0,
+                0
+              ],
+              "dauer": 1.6,
+              "kurve": "aus",
+              "versatz": -0.4
+            },
+            {
+              "aktion": "strahl",
+              "pos": [
+                0,
+                0,
+                12.4
+              ],
+              "richtung": [
+                0,
+                0,
+                7
+              ],
+              "r": 0.5,
+              "menge": 160,
+              "gross": 0.18,
+              "dauer": 2.4
+            }
+          ]
+        },
+        {
+          "text": "der langsam um die Glocke kreist.",
+          "bild": "Totale von schräg oben: Der Wal zieht hinter Kamin und Blasensäule seinen Bogen",
+          "kamera": {
+            "ziel": [
+              0,
+              3,
+              8.5
+            ],
+            "winkel": -20,
+            "winkel_ende": -8,
+            "hoehe": 11,
+            "abstand": 35,
+            "abstand_ende": 32
+          },
+          "aktionen": [
+            {
+              "aktion": "bewegen",
+              "ids": [
+                "walbahn"
+              ],
+              "dreh": [
+                0,
+                0,
+                205
+              ],
+              "dauer": 2.4,
+              "kurve": "linear"
+            },
+            {
+              "aktion": "wackeln",
+              "wort": "langsam",
+              "ids": [
+                "wal_fluke1",
+                "wal_fluke2"
+              ],
+              "grad": 10,
+              "tempo": 0.8,
+              "dauer": 2.0,
+              "achse": "y"
+            },
+            {
+              "aktion": "strahl",
+              "pos": [
+                0,
+                0,
+                12.4
+              ],
+              "richtung": [
+                0,
+                0,
+                7
+              ],
+              "r": 0.5,
+              "menge": 160,
+              "gross": 0.18,
+              "dauer": 2.4
+            }
+          ]
+        },
+        {
+          "text": "Dein Hund grillt seine Wurst",
+          "bild": "Nah: Der Hund hält seine Wurst am Spieß in die Glut, hinter dem Glas zieht der Wal vorbei",
+          "kamera": {
+            "ziel": [
+              -0.2,
+              -1.5,
+              4.3
+            ],
+            "winkel": 54,
+            "winkel_ende": 46,
+            "hoehe": 7,
+            "abstand": 10,
+            "abstand_ende": 9
+          },
+          "aktionen": [
+            {
+              "aktion": "hund",
+              "pose": "sitzen",
+              "pos": [
+                0,
+                -2.75,
+                2.6
+              ],
+              "blick": 180,
+              "gross": 1.9
+            },
+            {
+              "aktion": "bauen",
+              "ids": [
+                "spiess",
+                "spiess_wurst"
+              ],
+              "art": "poppen",
+              "dauer": 0.15
+            },
+            {
+              "aktion": "bewegen",
+              "ids": [
+                "wal"
+              ],
+              "pos": [
+                0,
+                0,
+                -2.2
+              ],
+              "dauer": 0.01
+            },
+            {
+              "aktion": "bewegen",
+              "ids": [
+                "walbahn"
+              ],
+              "dreh": [
+                0,
+                0,
+                222
+              ],
+              "dauer": 1.8,
+              "kurve": "linear"
+            },
+            {
+              "aktion": "spritzer",
+              "wort": "grillt",
+              "pos": [
+                0,
+                -0.6,
+                3.6
+              ],
+              "menge": 25,
+              "staerke": 2.5,
+              "breite": 0.4,
+              "gross": 0.05,
+              "material": "glut"
+            },
+            {
+              "aktion": "dampf",
+              "wort": "Wurst",
+              "pos": [
+                0,
+                -0.7,
+                3.9
+              ],
+              "r": 0.15,
+              "menge": 8,
+              "gross": 0.12,
+              "dauer": 1.0
+            }
+          ]
+        },
+        {
+          "text": "und stellt sich schützend davor.",
+          "bild": "Der Hund baut sich zwischen Wal und Wurst auf, dann zieht die Kamera zurück: Glocke, Laternen, Kamin, Blasensäule, Boje und Wal in der Nacht",
+          "kamera": {
+            "ziel": [
+              -0.3,
+              -1.5,
+              4.2
+            ],
+            "ziel_ende": [
+              -0.5,
+              0,
+              12
+            ],
+            "winkel": -16,
+            "winkel_ende": 4,
+            "hoehe": 8,
+            "hoehe_ende": 5,
+            "abstand": 12,
+            "abstand_ende": 37
+          },
+          "aktionen": [
+            {
+              "aktion": "bewegen",
+              "ids": [
+                "walbahn"
+              ],
+              "dreh": [
+                0,
+                0,
+                227
+              ],
+              "dauer": 2.6,
+              "kurve": "linear"
+            },
+            {
+              "aktion": "bewegen",
+              "ids": [
+                "wal"
+              ],
+              "pos": [
+                0,
+                0,
+                0.5
+              ],
+              "dauer": 2.4,
+              "kurve": "weich"
+            },
+            {
+              "aktion": "bewegen",
+              "ids": [
+                "spiessg"
+              ],
+              "pos": [
+                0,
+                0,
+                -1.2
+              ],
+              "dreh": [
+                20,
+                0,
+                0
+              ],
+              "dauer": 0.3
+            },
+            {
+              "aktion": "hund",
+              "wort": "stellt",
+              "pose": "gehen",
+              "weg": [
+                [
+                  0,
+                  -2.75,
+                  2.6
+                ],
+                [
+                  -0.8,
+                  -2.0,
+                  2.6
+                ]
+              ],
+              "dauer": 0.5,
+              "danach": "stehen",
+              "blick_danach": -75,
+              "gross": 1.9,
+              "versatz": -0.1
+            },
+            {
+              "aktion": "wackeln",
+              "wort": "schützend",
+              "ids": [
+                "flamme",
+                "flammen_o",
+                "flammen_g"
+              ],
+              "grad": 5,
+              "tempo": 2.5,
+              "dauer": 2.0,
+              "achse": "y"
+            },
+            {
+              "aktion": "strahl",
+              "pos": [
+                0,
+                0,
+                12.4
+              ],
+              "richtung": [
+                0,
+                0,
+                7
+              ],
+              "r": 0.5,
+              "menge": 200,
+              "gross": 0.2,
+              "dauer": 3.0
+            },
+            {
+              "aktion": "spritzer",
+              "wort": "davor",
+              "pos": [
+                0,
+                0,
+                22.1
+              ],
+              "menge": 50,
+              "staerke": 3,
+              "breite": 1.2,
+              "gross": 0.16
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "format": "bau",
+  "thema": "Dein Hund will ein Lagerfeuer unter Wasser | Das Meer löscht jedes Streichholz → du versenkst eine riesige Glasglocke voller Luft → der Auftrieb reißt sie wieder nach oben → du kettest sie an alte Schiffsanker → das Feuer frisst den Sauerstoff → du pumpst Luft durch einen Schlauch von einer Boje herab → der Rauch füllt die Glocke → ein Kamin mit Rückschlagventil bläst ihn als Blasensäule nach oben → der Feuerschein lockt einen Wal an, der um die Glocke kreist, während dein Hund seine Wurst grillt.",
+  "seed": 3
+}

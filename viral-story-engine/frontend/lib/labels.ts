@@ -1,0 +1,25 @@
+export const GENRE: Record<string, string> = { mystery: "Mystery", survival: "Survival", psychothriller: "Psychothriller", horror: "Horror", adventure: "Abenteuer", disaster: "Katastrophe", scifi: "Sci-Fi", crime: "Krimi", social: "Soziales Experiment" };
+export const LENGTHS = [30, 60, 90, 120, 150, 180];
+export const TENSION: Record<string, string> = { moderat: "Moderat", hoch: "Hoch", extrem: "Extrem" };
+export const STRUCTURE: Record<string, string> = { einzel: "Einzelgeschichte", zweiteiler: "Zweiteiler", dreiteiler: "Dreiteiler", serie: "Fortlaufende Serie" };
+export const PERSPECTIVE: Record<string, string> = { du: "Du", ich: "Ich", erzaehler: "Erzähler", wechselnd: "Wechselnd" };
+export const LANGUAGE: Record<string, string> = { de: "Deutsch", en: "Englisch" };
+export const STATUS: Record<string, string> = { entwurf: "Entwurf", skript: "Skript fertig", szenen: "Szenen fertig", produktion: "In Produktion", fertig: "Video fertig", freigegeben: "Freigegeben", fehler: "Fehler" };
+export const SECTION: Record<string, string> = { hook: "Hook", setup: "Setup", escalation: "Steigerung", twist: "Twist", cliffhanger: "Cliffhanger", payoff: "Auflösung" };
+export const SCORE: Record<string, string> = { hook: "Hook", tension: "Spannung", originality: "Originalität", clarity: "Verständlichkeit", emotion: "Emotion", visual: "Bildkraft", twist: "Twist", cliffhanger: "Ende" };
+export const MOVE: Record<string, string> = { zoom_rein: "Langsam hinein", zoom_raus: "Langsam hinaus", schwenk_links: "Schwenk links", schwenk_rechts: "Schwenk rechts", fahrt_hoch: "Fahrt nach oben", fahrt_runter: "Fahrt nach unten", handkamera: "Handkamera", ruhig: "Ruhig" };
+export const INTENSITY: Record<string, string> = { leicht: "Leicht", mittel: "Mittel", stark: "Stark" };
+export const EFFECT: Record<string, string> = { regen: "Regen", schnee: "Schnee", nebel: "Nebel", feuer: "Feuer", staub: "Staub", lichtflackern: "Lichtflackern", blitz: "Blitz" };
+export const TRANSITION: Record<string, string> = { schnitt: "Harter Schnitt", blende: "Überblendung", schwarz: "Über Schwarz", weiss: "Über Weiß" };
+export const SOUND: Record<string, string> = { schritte: "Schritte", tuer: "Tür", wind: "Wind", regen: "Regen", herzschlag: "Herzschlag", spannung: "Spannung", atmosphaere: "Atmosphäre", schreck: "Schreckmoment", handy: "Handy", zug: "Zug", feuer: "Feuer", wasser: "Wasser", uhr: "Uhr", glas: "Glas", alarm: "Alarm", wald: "Wald", stadt: "Stadt" };
+export const MOOD: Record<string, string> = { dunkel: "Dunkel", spannung: "Spannung", geheimnis: "Geheimnis", gefuehl: "Gefühl", hoffnung: "Hoffnung", stille: "Stille" };
+export const VOICE: Record<string, string> = { mann: "Männlicher Erzähler", frau: "Weiblicher Erzähler", ruhig: "Ruhig", dramatisch: "Dramatisch", emotional: "Emotional", geheimnisvoll: "Geheimnisvoll" };
+export const SPEED: Record<string, string> = { langsam: "Langsam", normal: "Normal", schnell: "Schnell" };
+export const TONE: Record<string, string> = { ruhig: "Ruhig", angespannt: "Angespannt", panisch: "Panisch", traurig: "Traurig", warm: "Warm" };
+export const RELATION: Record<string, string> = { kopie: "Kopie", variante: "Variante", abtest: "A/B-Test", fortsetzung: "Fortsetzung" };
+export const JOB: Record<string, string> = { ideen: "Ideen", skript: "Skript", verbessern: "Überarbeitung", szenen: "Szenen", produktion: "Video", szene: "Szene", referenz: "Figurenbild", variante: "Variante", abtest: "A/B-Test", aufraeumen: "Aufräumen" };
+
+export const sec = (s: number | null | undefined) => (s == null ? "–" : `${Math.floor(Math.round(s) / 60)}:${String(Math.round(s) % 60).padStart(2, "0")}`);
+export const usd = (n: number) => n.toLocaleString("de-DE", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + " $";
+export const num = (n: number | null | undefined, digits = 0) => (n == null ? "–" : n.toLocaleString("de-DE", { maximumFractionDigits: digits }));
+export const day = (s: string) => new Date(s).toLocaleDateString("de-DE", { day: "numeric", month: "short", year: "numeric" });

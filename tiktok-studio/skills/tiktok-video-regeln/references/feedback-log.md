@@ -1,0 +1,132 @@
+# Feedback-Log
+
+Neueste Einträge oben. Format:
+
+    ## JJJJ-MM-TT – Videotitel
+    - O-Ton: "..."
+    - Regel: ... (dauerhaft | einmalig)
+
+## 2026-12-28 – Dein Hund will ein Hotel für Einbrecher (gilt für alle „Dein Hund will …“-Videos)
+- O-Ton: "wichtig das video sollte immer zwischen 70 bis 80 sekunden sein"
+- Regel: Jedes Video 70–80 s, 235–255 Wörter, automatisch geprüft (`config.yaml`, `regeln.py`) (dauerhaft). Ersetzt 62–75 s
+- O-Ton: "mache alles nach den regeln der analyse"
+- Regel: Erkenntnisse aus der Analyse von @survialinstinctsi als eigener Abschnitt in SKILL.md (dauerhaft)
+
+## 2026-12-27 – Neue Serie THE CRAZY NEIGHBORHOOD
+- O-Ton: "Ich gebe dir jetzt meine komplett eigene Idee, analysiere und setze genau so um", "NEUER ANIMATIONSSTIL: HIGH-QUALITY 3D CARTOON",
+  "Erstelle wiederverwendbare 3D-Charaktermodelle und speichere deren genaue visuelle Eigenschaften", "Videolänge von mindestens 60 Sekunden"
+- Regel: eigenes Format mit eigenen Regeln in `nachbarschaft.md`, feste Figuren in `assets/serie/figuren.json` (dauerhaft)
+- Das Konzert-Video (008) wurde vom Nutzer abgebrochen
+
+## 2026-12-27 – Dein Hund will ein Konzert im Hafen geben (nach drei neuen Referenzvideos)
+- O-Ton: "Analysiere diese Videos ganz genau. Mache mir dannach genau so ein Video aber alles auf Deutsch ."
+- Regel: Schickt der Nutzer solche Architektur-Videos als Vorlage, entsteht ein eigenes deutsches Video nach demselben Muster
+  („Echtes Bauwerk“, siehe SKILL.md): Alltagswunsch, Problem-Lösungs-Kette, sichtbare Umformung, Auflösung als echtes Gebäude (V, abgeleitet)
+- Nicht übernommen, weil frühere Vorgaben gelten: Musik, schwarze Figuren, Sprüche und Running Gags, Nachtszene am Ende, quadratisches Format
+- Untertitel wie in den Vorlagen höchstens 3 Wörter je Einblendung, nur für dieses Muster (V)
+
+## 2026-12-26 – Einheitlicher visueller Stil (alle Videos)
+- O-Ton: "70 % natürliche, neutrale Farben, 20 % dezente Akzentfarben, 10 % stärkere Farben für wichtige Objekte", "Keine
+  unnötigen Zooms oder Kamerafahrten", "Ein verrücktes Ereignis in einer normalen Umgebung ist genau der gewünschte Kontrast",
+  "Erstelle vor jedem Rendern eine visuelle Qualitätskontrolle. Vergleiche alle Szenen miteinander."
+- Regel: feste natürliche Palette, weiches Licht, matte Materialien, ruhige Kamera, automatische Stilprüfung vor dem Rendern (dauerhaft)
+- Ersetzt: "farbenfroh und kontrastreich", eigene bunte Farbwelt je Geschichte, bunte Bauteilgruppen
+
+## 2026-12-26 – Umgebung passt zum Thema (alle Videos)
+- O-Ton: "Verwende nicht automatisch eine grüne Wiese als Hintergrund", "Jede Geschichte bekommt eine eigene, passende Umgebung",
+  "Erstelle eine kurze Umgebungsplanung für jede Szene"
+- Regel: umgebungsplan ist Pflicht, eigene zusammenhängende Welt mit passenden Details, keine Wiederholung (dauerhaft)
+- Ersetzt: leeres Grundstück auf einer Wiese als Standard
+
+## 2026-12-26 – Dein Hund klaut aus Versehen das Auto von deinem Nachbarn
+- O-Ton: "Mache mir ein komplettes video mit dem thema "Dein Hund klaut ausversehen, dass Auto von deinem Nachbarn""
+- Regel: Gibt der Nutzer den Themensatz selbst vor, ist er wörtlich (Rechtschreibung bereinigt) der erste Satz, auch ohne „will“. Feld `einstieg` in projekt.json. Alles andere bleibt gleich (V, abgeleitet)
+
+## 2026-12-26 – Dein Hund will einen Garten unter deinem Garten (gilt für alle Videos)
+- O-Ton: "Mache das Ende länger lasse das Video länger laufen, sodass es immer über einer Minute ist"
+- O-Ton: "Lass am Ende ohne was neues zu machen nur das Video länger laufen"
+- Regel: Jedes Video 62–75 s; das letzte Bild läuft nach dem Schlusssatz mindestens 5 s weiter, keine neuen Szenen, automatisch geprüft (dauerhaft)
+- Ersetzt: 55–65 s, Ende 2 s nach dem Schlusssatz
+- O-Ton: "Entferne den Satz "also baust du Ihn einen" fange direkt an mit "also...." und erwähne sofort die erste Handlung"
+- Regel: Satz 2 beginnt mit „Also“ und nennt sofort die erste sichtbare Handlung, automatisch geprüft (dauerhaft)
+- Ersetzt: „Also baust du ihm einen/eine/eins.“ als fester zweiter Satz
+
+## 2026-12-26 – Story-Upgrade, erstes Video „Garten unter deinem Garten“ (gilt für alle Videos)
+- O-Ton: "Auf jedes Problem muss direkt eine kreative und nachvollziehbare Lösung folgen." / "ungefähr 3–5 unterschiedliche Probleme"
+- Regel: 3–5 Probleme je Video, direkt danach die Lösung (dauerhaft). Ersetzt zwei bis drei Probleme
+- O-Ton: "Entwickle mindestens 8 unterschiedliche mögliche Probleme." / "Jede Episode braucht ihre eigene Ideenwelt."
+- Regel: Pflichtschritt `problemideen` vor dem Skript, automatisch geprüft, keine Wiederholung aus früheren Videos (dauerhaft)
+- O-Ton: "Die Lösungen dürfen nicht immer einfach nur aus zusätzlichen Stützen oder Verstärkungen bestehen."
+- Regel: Standardprobleme und Standardlösungen je höchstens einmal, Lösungen verbessern das Bauwerk (dauerhaft)
+- O-Ton: "Der Humor soll durch die Animation entstehen und nicht durch übertriebene Witze im Voiceover." / "Der Zuschauer soll das Problem auch ohne Ton verstehen können."
+- Regel: Jede Problem-Szene zeigt mindestens zwei sichtbare Ereignisse, lustige Details nur im Bild (dauerhaft)
+
+## 2026-12-26 – Dein Hund will eine Achterbahn durch den Dschungel (gilt für alle Videos)
+- Lob: farbenfrohe Dschungelwelt, Wasser und Pflanzen, 3D-Optik, Achterbahn, kleiner Hund, Bau Schritt für Schritt → beibehalten (dauerhaft)
+- O-Ton: "Der Anfang zeigt zu lange hauptsächlich die Dschungellandschaft."
+- Regel: Idee in den ersten Sekunden als bewegtes Modell und Planlinie zeigen, keine Landschaftstotale im Einstieg (dauerhaft)
+- O-Ton: "Der Bau muss deutlich nachvollziehbarer werden." / "Bereits gebaute Teile müssen in späteren Szenen erhalten bleiben."
+- Regel: Mindestens 7 einzelne Bauphasen, fertige Teile nie austauschen (automatisch geprüft in `pruefe_bau`) (dauerhaft)
+- O-Ton: "Vermeide aber künstliche Probleme, nur um die Geschichte länger zu machen."
+- Regel: Zwei bis drei echte Bauprobleme (ersetzt durch Story-Upgrade: drei bis fünf kreative Probleme)
+- O-Ton: "Mein neues Ziel sind ungefähr 55 bis 65 Sekunden."
+- Regel: Länge 55–65 s (dauerhaft). Ersetzt 70–90 s
+- Regel: Finale erst Gesamtansicht, dann kurze dynamische Fahrt mit Hund, helles Tageslicht, klare Farbtrennung (dauerhaft)
+- Eigene Prüfung des fertigen Videos: Erdfleck schwebte mit dem Fundament, Seile hingen vor den Schienen im Leeren
+- Regel: Seile erst nach dem gehaltenen Teil, Erde als eigenes Teil am Boden (`erdflecken`), fertiges Video vor Abgabe Einstellung für Einstellung ansehen (dauerhaft)
+
+## 2026-12-25 – Qualitätsupdate Farbe und Voiceover (alle Videos)
+- O-Ton: "Mein aktuelles Video wirkt insgesamt zu grau, blass und teilweise farblos." / "Entwickle für jede Geschichte eine passende Farbpalette."
+- Regel: Kräftige, natürliche Farben, klarer blauer Himmel, weiße Wolken, eigene Farbwelt je Geschichte (`bcc/blender/farbwelten.py`), messbar: Buntheit mindestens 20, Farbspitzen mindestens 36 (dauerhaft)
+- O-Ton: "Das Voiceover ist aktuell teilweise zu erzählerisch." / "Weniger erzählen, mehr informieren."
+- Regel: Sachlich-unterhaltsam informieren, keine Füllwörter und Stimmungssätze; „Dein Hund will …“ bleibt (dauerhaft)
+- O-Ton: Story-Struktur, Problem-Lösung, 3D-Stil, Baufortschritt und Finale "gefallen mir" → nicht verändern (dauerhaft)
+- Länge: Hier steht "ungefähr 60 Sekunden", vorher ausdrücklich "immer 1:10 bis 1:30". Umgesetzt als kurzes Ende dieser Spanne, rund 1:10
+
+## 2026-12-25 – Dein Hund will einen Whirlpool auf einem Eisberg (gilt für alle Videos)
+- O-Ton: "benutze am Ende den Satz „Fertig ist sein Whirlpool“ um ein fertiges Ende zu haben"
+- Regel: Letzter Satz jedes Videos: „Fertig ist sein/seine [Wunsch].“ (dauerhaft)
+- O-Ton: "Der soundeffekt vom schiff ist zu viel zu laut"
+- Regel: Geräusche immer deutlich leiser als die Stimme; länger laufende Geräusche (Schiff, Wasser, Motor) nur ganz leise im Hintergrund (dauerhaft)
+- O-Ton: "entferne die hintergrundmusik"
+- Regel: Keine Hintergrundmusik, nur Stimme und Geräusche (dauerhaft)
+- O-Ton: "Mache die Videos immer ungefähr eine 1:10 bis 1:30 lange"
+- Regel: Länge 70–90 s, Ziel rund 80 s (dauerhaft). Ersetzt 55–65 s
+- O-Ton: "benutze einfache Wörter, benutze statt „fräst“ lieber „Du machst ein Loch ins Eis“"
+- Regel: Nur einfache Alltagswörter, die ein Kind versteht. Keine Fachwörter: Loch machen statt fräsen, Arme statt Ausleger,
+  großes Schiff statt Frachter, Maschine statt Wärmepumpe (dauerhaft)
+- O-Ton: "Mache die Stimme schneller und hastiger"
+- Regel: Stimme schneller und gehetzt, mindestens 195 Wörter pro Minute (dauerhaft). Ersetzt 165–180
+
+## 2026-12-25 – Markenkern „Dein Hund will …“ (alle Videos, höchste Priorität)
+- O-Ton: "JEDES einzelne Video MUSS mit folgendem Satzanfang beginnen: „Dein Hund will …“", "keine optionale Formulierung"
+- Regel: Erster Satz „Dein Hund will [absurder Wunsch]. Also baust du ihn/sie/es.“ Kein anderer Einstieg (dauerhaft)
+- Regel: Vor jedem Video mehrere Ideen entwickeln, bewerten, die stärkste nehmen; Themen nicht wiederholen (dauerhaft)
+- Ersetzt: „Was passiert, wenn eine Stadt plötzlich …“
+
+## 2026-12-25 – Neues Format nach Video 001 „über den Wolken“ (alle Videos)
+- O-Ton: "zeigen am Anfang eine fast vollständig fertige Stadt … nur noch erklärt. Das möchte ich NICHT mehr."
+- O-Ton: "Der Zuschauer muss den gesamten Entstehungsprozess miterleben."
+- Regel: Leere Ausgangslage, dann Kette aus Bau, Problem, Lösung; jede Lösung sichtbar gebaut; fertiges Objekt erst am Ende.
+- Regel: Schnelle, direkte Stimme (1,2–1,3-fach, so erzeugt, nicht nachträglich beschleunigt), 55–65 s, viele Szenen,
+  Ereignis im Bild genau beim gesprochenen Wort. Klare, einfache 3D-Optik statt Hochglanz (dauerhaft)
+- Ersetzt: ruhige Doku-Erzählung, fertige Megastädte, langsame Drohnenflüge, 5-Szenen-Schema
+
+## 2026-12-25 – Stimme (alle Videos)
+- O-Ton: "nimm helmut"
+- Regel: Immer ElevenLabs-Stimme Helmut, JiW03c2Gt43XNUQAumRP (dauerhaft)
+
+## 2026-12-25 – Markenauftrag BLUE CITY CHRONICLES (alle Videos)
+- O-Ton: "Verändere niemals den Anfang", "NIEMALS schwarze menschliche Silhouetten verwenden",
+  "Keine kindlichen Cartoon-Grafiken", "Länge: 45–65 Sekunden", "1080 x 1920"
+- Regel: Marke, Einstiegssatz, blaue Menschen, Realismus, Format, 5-Szenen-Aufbau, Stimme (dauerhaft)
+- Ersetzt: Gebäude-Rätsel mit "du" als Architekt, Gag mit Ton-Aussetzer, Low-Poly, schwarze Figuren, 60–80 s.
+- Vollständig nachgereicht: gleiche Betonung des ersten Satzes, Untertitel unten mittig mit höchstens 6–9 Wörtern, ruhige
+  Kamera, Automatik aus einem Thema, Qualitätskontrolle vor Export, erstes Video „über den Wolken“.
+
+## 2026-12-25 – Grundsatz (alle Videos)
+- O-Ton: "Videos auf Deutsch"
+- Regel: Voiceover, Untertitel, Bildtexte und Caption immer auf Deutsch (dauerhaft)
+
+## Offene Entscheidungen des Nutzers
+- keine

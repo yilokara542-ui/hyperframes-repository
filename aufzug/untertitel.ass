@@ -1,0 +1,53 @@
+[Script Info]
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: ls,Montserrat ExtraBold,58,&H004FC0FF,&H0,&H00101010,&H80000000,0,-1,0,0,100,100,0,0,1,5,2,5,90,90,0,1
+Style: frau,Montserrat ExtraBold,58,&H00CFE8B8,&H0,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,5,2,5,90,90,0,1
+Style: du,Montserrat ExtraBold,58,&H00FFFFFF,&H0,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,5,2,5,90,90,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.22,ls,,0,0,0,,{\pos(540,1330)}Bleiben Sie ganz ruhig.
+Dialogue: 0,0:00:02.22,0:00:03.61,ls,,0,0,0,,{\pos(540,1330)}Wer steht neben Ihnen?
+Dialogue: 0,0:00:03.67,0:00:06.11,du,,0,0,0,,{\pos(540,1330)}Äh … meine Nachbarin.
+Dialogue: 0,0:00:06.22,0:00:06.88,ls,,0,0,0,,{\pos(540,1330)}Auf der Kamera
+Dialogue: 0,0:00:06.88,0:00:08.06,ls,,0,0,0,,{\pos(540,1330)}sind Sie allein.
+Dialogue: 0,0:00:10.62,0:00:11.34,frau,,0,0,0,,{\pos(540,1330)}Der Notruf
+Dialogue: 0,0:00:11.34,0:00:13.28,frau,,0,0,0,,{\pos(540,1330)}ist seit Jahren kaputt.
+Dialogue: 0,0:00:15.00,0:00:16.92,du,,0,0,0,,{\pos(540,1330)}Und wer redet dann da?
+Dialogue: 0,0:00:17.44,0:00:18.17,ls,,0,0,0,,{\pos(540,1330)}Fragen Sie sie,
+Dialogue: 0,0:00:18.17,0:00:19.71,ls,,0,0,0,,{\pos(540,1330)}in welchem Stock sie wohnt.
+Dialogue: 0,0:00:20.36,0:00:21.81,du,,0,0,0,,{\pos(540,1330)}Wo wohnen Sie denn?
+Dialogue: 0,0:00:22.43,0:00:23.81,frau,,0,0,0,,{\pos(540,1330)}Im dreizehnten.
+Dialogue: 0,0:00:26.40,0:00:27.12,du,,0,0,0,,{\pos(540,1330)}Hier gibt es
+Dialogue: 0,0:00:27.12,0:00:28.44,du,,0,0,0,,{\pos(540,1330)}keinen dreizehnten.
+Dialogue: 0,0:00:30.03,0:00:31.47,ls,,0,0,0,,{\pos(540,1330)}Treten Sie von ihr weg.
+Dialogue: 0,0:00:31.47,0:00:33.13,ls,,0,0,0,,{\pos(540,1330)}Sie steht links von Ihnen.
+Dialogue: 0,0:00:34.40,0:00:35.88,frau,,0,0,0,,{\pos(540,1330)}Er sieht mich nicht?
+Dialogue: 0,0:00:36.52,0:00:37.48,frau,,0,0,0,,{\pos(540,1330)}Woher weiß er dann,
+Dialogue: 0,0:00:37.48,0:00:38.63,frau,,0,0,0,,{\pos(540,1330)}wo ich stehe?
+Dialogue: 0,0:00:39.90,0:00:41.98,ls,,0,0,0,,{\pos(540,1330)}Sehen Sie in den Spiegel.
+Dialogue: 0,0:00:44.17,0:00:45.31,du,,0,0,0,,{\pos(540,1330)}Der Spiegel …
+Dialogue: 0,0:00:45.31,0:00:46.71,du,,0,0,0,,{\pos(540,1330)}da bin nur ich!
+Dialogue: 0,0:00:49.63,0:00:50.43,frau,,0,0,0,,{\pos(540,1330)}Ich bin hier mal
+Dialogue: 0,0:00:50.43,0:00:51.61,frau,,0,0,0,,{\pos(540,1330)}ausgestiegen.
+Dialogue: 0,0:00:52.79,0:00:53.74,du,,0,0,0,,{\pos(540,1330)}Was war das?!
+Dialogue: 0,0:00:55.41,0:00:56.57,du,,0,0,0,,{\pos(540,1330)}Dreizehn …
+Dialogue: 0,0:00:58.20,0:00:59.40,ls,,0,0,0,,{\pos(540,1330)}Steigen Sie aus!
+Dialogue: 0,0:00:59.40,0:01:01.12,ls,,0,0,0,,{\pos(540,1330)}Das Seil hält nicht mehr lange!
+Dialogue: 0,0:01:03.46,0:01:04.88,du,,0,0,0,,{\pos(540,1330)}Lassen Sie mich los!
+Dialogue: 0,0:01:05.09,0:01:06.05,frau,,0,0,0,,{\pos(540,1330)}Das hat er zu mir
+Dialogue: 0,0:01:06.05,0:01:07.21,frau,,0,0,0,,{\pos(540,1330)}auch gesagt!
+Dialogue: 0,0:01:10.67,0:01:12.39,du,,0,0,0,,{\pos(540,1330)}Wer … wer sind die alle?
+Dialogue: 0,0:01:13.11,0:01:13.91,frau,,0,0,0,,{\pos(540,1330)}Die sind alle
+Dialogue: 0,0:01:13.91,0:01:15.19,frau,,0,0,0,,{\pos(540,1330)}ausgestiegen.
+Dialogue: 0,0:01:15.90,0:01:18.05,ls,,0,0,0,,{\pos(540,1330)}Sie lügt!
+Dialogue: 0,0:01:18.05,0:01:18.64,ls,,0,0,0,,{\pos(540,1330)}Die sind alle
+Dialogue: 0,0:01:18.64,0:01:19.79,ls,,0,0,0,,{\pos(540,1330)}bei ihr geblieben!
+Dialogue: 0,0:01:20.48,0:01:21.27,ls,,0,0,0,,{\pos(540,1330)}Fünf!
+Dialogue: 0,0:01:22.00,0:01:22.71,ls,,0,0,0,,{\pos(540,1330)}Vier!
+Dialogue: 0,0:01:23.42,0:01:24.16,frau,,0,0,0,,{\pos(540,1330)}Bitte …
+Dialogue: 0,0:01:24.16,0:01:25.35,frau,,0,0,0,,{\pos(540,1330)}bleib bei mir.
+Dialogue: 0,0:01:25.70,0:01:26.65,ls,,0,0,0,,{\pos(540,1330)}Drei!
