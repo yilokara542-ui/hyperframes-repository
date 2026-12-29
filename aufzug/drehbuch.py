@@ -26,7 +26,7 @@ def pruefe(d):
     for s in S:
         for q in s.get('antwort', []): offen.discard(q); zu[q] = s['t']
         for q in s.get('frage', []): offen.add(q)
-        if not offen: leer.append(s['t'])
+        if not offen and not (d.get('abschluss') and s['t'] >= E * .88): leer.append(s['t'])
     test(not leer, 'V', f'Immer mindestens eine Frage offen (leer bei {leer})'); h = d['hauptfrage']; test(h not in zu or zu[h] >= E * .8, 'E', f'Hauptfrage bleibt bis zum Schluss offen ({zu.get(h, "offen")})')
     test(any(20 <= s['t'] <= 42 and s['art'] in ('wendung', 'schreck') for s in S), 'M', 'Starker Moment der Mitte zwischen 20 und 42 s')
     test(sum(s['art'] == 'wendung' for s in S) >= 2, 'V', 'Mindestens zwei Wendungen'); test(len({s['art'] for s in S}) >= 4, 'V', 'Mindestens vier Arten von Ereignissen'); test(60 <= E <= 75, 'V', f'Länge {E} s')

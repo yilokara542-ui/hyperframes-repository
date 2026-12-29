@@ -6,6 +6,10 @@ Neueste Einträge oben. Format:
     - O-Ton: "..."
     - Regel: ... (dauerhaft | einmalig)
 
+## 2026-12-29 – Hundert abgelehnt, Zwei Mamas Teil 2 bestellt
+- O-Ton: "Diese Versionen gefallen mir nicht" (Hundert, ohne Begründung), "Die Videos sollen erstmal höchstens 2 Teile haben", "Mache mir den kompletten Teil 2 für dieses Video" (Zwei Mamas V2)
+- Regel: höchstens zwei Teile, Teil 2 schließt ab (dauerhaft). Vorbild für Stil und Tempo bleibt Zwei Mamas V2.
+
 ## 2026-12-29 – Toni, Master-Prompt 3.0
 - O-Ton: "zu viele wiederholte Soundeffekte", "zu chaotisch", "steif und unnatürlich"
 - Nachgemessen an Toni: ein Schreckeffekt 11-mal, 21 Ereignisse in 64 s, 14 von 26 Kamerafahrten unter 0,6 s, starre Oberkörper ohne Knie.

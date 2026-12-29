@@ -21,6 +21,11 @@ Weniger erzählen, mehr zeigen. Animationsstil, Figuren und visuelle Identität 
 - **Geräusche:** nur über `aufzug/klang.py`, echte Aufnahmen aus `aufzug/geraeusche/`. Jedes braucht ein sichtbares Ereignis als Grund. Keine Wisch- oder Schreckeffekte, keine Wiederholung ohne Begründung, höchstens zwei gleichzeitig. Schritte liegen genau auf den Fußaufsätzen.
 - **Ton-Rangfolge:** Stimme, Handlungsgeräusch, Musik, Raumton. Musik leise hörbar, mindestens 8 dB unter der Stimme, tritt vor Enthüllungen zurück. Immer zusätzlich eine Fassung ohne Musik ausgeben, weil der Nutzer sich hier schon umentschieden hat.
 
+## Reihen
+- Eine Geschichte hat **höchstens zwei Teile** (Vorgabe des Nutzers). Teil 2 löst alles auf: keine neue Entscheidungskarte, klares Ende, Schlusskarte mit einer Frage an die Zuschauer. Im `drehbuch.json` `"abschluss": true` setzen.
+- Teil 2 zeigt das Schlussbild von Teil 1, wählt eine der beiden Antworten und ist auch ohne Teil 1 verständlich. Beweise aus Teil 1 wieder aufgreifen. Muster: `aufzug/zwei-mamas-2/`.
+- Musik wie in Teil 1.
+
 ## Messwerte aus dem eigenen Kanal (29.12.2026)
 „Zwei Mamas V2“, 667 Aufrufe nach 3 h, 23,7 s im Schnitt, 16,75 % ganz: 0–3 s 100 → 61 %, 3–6,5 s → 46 %, danach nur 1–2 % Verlust je Sekunde. Ausnahme: **Karte bei 25,2–28,7 s 33 → 24 %, 8,8 % je Sekunde.**
 - Karten nur ganz am Ende. Nie eine Pause, Frage oder Einblendung, die die Handlung anhält.
