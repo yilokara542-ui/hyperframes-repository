@@ -6,6 +6,10 @@ Neueste Einträge oben. Format:
     - O-Ton: "..."
     - Regel: ... (dauerhaft | einmalig)
 
+## 2026-12-29 – Zwei Mamas V2, Musik
+- O-Ton: "füge eine passende tik tok hintergrundmusik hinzu"
+- Regel: Horrorvideos bekommen Hintergrundmusik (dauerhaft, siehe `horror.md`). Mischung: `aufzug/zwei-mamas/musik.py`
+
 ## 2026-12-29 – Zwei Mamas, Testversion nach Master-Prompt (entschieden: V2)
 - O-Ton: "mache das fertige Video nur als Test damit ich vergleichen kann welcher von beiden Version mir mehr gefällt"
 - Im Test: heller Tag, harte Schnitte, Szenen von außen statt nur Ich-Perspektive, hörbare Musik, Problem löst nächstes Problem aus, Humor. 

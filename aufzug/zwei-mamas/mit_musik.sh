@@ -1,0 +1,3 @@
+# Tauscht nur die Tonspur von zwei-mamas.mp4 gegen die Mischung mit Musik, Bild bleibt bitgenau
+cd "$(dirname "$(readlink -f "$0")")"; ffmpeg -v error -y -i zwei-mamas.mp4 -i ton/mix_musik.wav -filter_complex "[1]volume=6.5dB,alimiter=limit=0.78:level=0:attack=3:release=80,aresample=48000[a]" -map 0:v -map "[a]" -c:v copy -t 62.6 -c:a aac -b:a 192k -movflags +faststart zwei-mamas-musik.mp4
+ffprobe -v error -show_entries stream=codec_name,width,height,nb_frames:format=duration,size -of compact zwei-mamas-musik.mp4; for f in zwei-mamas zwei-mamas-musik; do ffmpeg -v error -i $f.mp4 -map 0:v -c copy -f md5 -; ffmpeg -hide_banner -nostats -i $f.mp4 -vn -af ebur128=peak=true:framelog=quiet -f null - 2>&1 | grep -E " I:|LRA:|Peak:" | xargs; done
