@@ -6,6 +6,11 @@ Neueste Einträge oben. Format:
     - O-Ton: "..."
     - Regel: ... (dauerhaft | einmalig)
 
+## 2026-12-29 – Toni, Master-Prompt 3.0
+- O-Ton: "zu viele wiederholte Soundeffekte", "zu chaotisch", "steif und unnatürlich"
+- Nachgemessen an Toni: ein Schreckeffekt 11-mal, 21 Ereignisse in 64 s, 14 von 26 Kamerafahrten unter 0,6 s, starre Oberkörper ohne Knie.
+- Regel: Qualitätsregeln 3.0 in `horror.md` (dauerhaft). Testgeschichte: `aufzug/hundert/`. Musik wieder erwünscht ("Ist die Musik hörbar?"), Fassung ohne Musik liegt bei.
+
 ## 2026-12-29 – Toni (erstes Video nach Story-System 2.0)
 - O-Ton: "Toni produzieren"
 - Vergleichswerte zum Prüfen nach dem Posten: „Zwei Mamas V2“ 61 % nach 3 s, 23,7 s im Schnitt, 16,75 % ganz. Ziel: über 70 % nach 3 s. Auswertung mit `aufzug/kurve.py` und `aufzug/toni/drehbuch.json`.

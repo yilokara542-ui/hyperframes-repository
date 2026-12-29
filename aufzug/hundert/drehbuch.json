@@ -1,0 +1,230 @@
+{
+ "titel": "Hundert",
+ "ende": 73.5,
+ "raetsel_im_hook": 1,
+ "figuren": 4,
+ "klar": {
+  "gefahr": 0,
+  "betroffen": 0,
+  "schuetzen": 4
+ },
+ "hauptfrage": "Was passiert bei hundert?",
+ "szenen": [
+  {
+   "t": 0,
+   "ort": "Kleiderschrank",
+   "bild": "Ein fremder Junge sitzt neben uns im Schrank, Licht fällt in Streifen auf sein Gesicht, Finger am Mund.",
+   "text": "Such dir ein anderes Versteck.",
+   "wer": "junge",
+   "art": "raetsel",
+   "neu": "Da sitzt schon jemand",
+   "weil": null,
+   "figur": "gross",
+   "frage": [
+    "Wer ist der Junge?",
+    "Was passiert bei hundert?"
+   ]
+  },
+  {
+   "t": 3.5,
+   "ort": "Kleiderschrank",
+   "bild": "Blick durch den Türspalt: Mia nimmt die Hände von den Augen und rennt los, in die falsche Richtung.",
+   "text": "Zehn! Ich komme!",
+   "wer": "mia",
+   "art": "lage",
+   "neu": "Wir spielen Verstecken",
+   "weil": 0
+  },
+  {
+   "t": 6.6,
+   "ort": "Kleiderschrank",
+   "bild": "Der Junge flüstert hinter uns, wir lehnen uns vor.",
+   "text": "Er sucht mich auch.",
+   "wer": "junge",
+   "art": "raetsel",
+   "neu": "Noch jemand sucht",
+   "weil": 1,
+   "frage": [
+    "Wer sucht ihn?"
+   ]
+  },
+  {
+   "t": 9.4,
+   "ort": "Kleiderschrank",
+   "bild": "Am Ende des Flurs steht ein Mann mit Hut, Gesicht zur Wand, Hände vor den Augen.",
+   "text": "Siebenundneunzig.",
+   "wer": "mann",
+   "art": "gefahr",
+   "neu": "Er zählt bis hundert",
+   "weil": 2,
+   "antwort": [
+    "Wer sucht ihn?"
+   ]
+  },
+  {
+   "t": 13.6,
+   "ort": "Kleiderschrank",
+   "bild": "Der Junge erklärt die Regel, zeigt nach draußen, hält sich die Knie.",
+   "text": "Bei hundert dreht er sich um. Wen er findet, der muss zählen.",
+   "wer": "junge",
+   "art": "regel",
+   "neu": "Die Regel",
+   "weil": 3,
+   "figur": "gross"
+  },
+  {
+   "t": 19.0,
+   "ort": "Kleiderschrank",
+   "bild": "Mia kommt zurück in den Flur, sucht uns und sieht den Mann nicht.",
+   "text": "Wo bist du denn?",
+   "wer": "mia",
+   "art": "gefahr",
+   "neu": "Mia ist in Gefahr",
+   "weil": 1
+  },
+  {
+   "t": 22.4,
+   "ort": "Kleiderschrank",
+   "bild": "Mia erstarrt, dreht langsam den Kopf, weicht zurück.",
+   "text": "Achtundneunzig.",
+   "wer": "mann",
+   "art": "schreck",
+   "neu": "Sie entdeckt ihn",
+   "weil": 5
+  },
+  {
+   "t": 26.0,
+   "ort": "Kleiderschrank",
+   "bild": "Wir schieben die Schranktür auf und strecken die Hand aus. Mia schleicht zu uns.",
+   "text": "Mia! Hierher!",
+   "wer": "du",
+   "art": "entscheidung",
+   "neu": "Wir holen sie",
+   "weil": 6
+  },
+  {
+   "t": 30.4,
+   "ort": "Flur",
+   "bild": "Wir steigen aus, damit Mia hinein kann.",
+   "text": "Neunundneunzig.",
+   "wer": "mann",
+   "art": "druck",
+   "neu": "Noch eine Zahl",
+   "weil": 7,
+   "weg": "Schritt aus dem Schrank"
+  },
+  {
+   "t": 32.7,
+   "ort": "Flur",
+   "bild": "Der Junge schaut Mia an, dann uns.",
+   "text": "Hier ist nur Platz für einen.",
+   "wer": "junge",
+   "art": "wendung",
+   "neu": "Einer muss draußen bleiben",
+   "weil": 8
+  },
+  {
+   "t": 35.0,
+   "ort": "Flur",
+   "bild": "Wir schieben Mia hinein und machen die Tür zu.",
+   "text": "",
+   "wer": "",
+   "art": "entscheidung",
+   "neu": "Wir opfern uns",
+   "weil": 9
+  },
+  {
+   "t": 38.4,
+   "ort": "Flur",
+   "bild": "Wir drehen uns zum Mann. Er nimmt die Hände herunter und dreht sich langsam um.",
+   "text": "Hundert.",
+   "wer": "mann",
+   "art": "schreck",
+   "neu": "Er hat uns gesehen",
+   "weil": 10
+  },
+  {
+   "t": 43.8,
+   "ort": "Flur",
+   "bild": "Er geht auf uns zu, Schritt für Schritt, und kniet sich hin.",
+   "text": "",
+   "wer": "",
+   "art": "druck",
+   "neu": "Er tut uns nichts",
+   "weil": 11,
+   "frage": [
+    "Was will er?"
+   ]
+  },
+  {
+   "t": 49.7,
+   "ort": "Flur",
+   "bild": "Er legt uns die Hand auf die Schulter, Tränen in den Augen.",
+   "text": "Gefunden.",
+   "wer": "mann",
+   "art": "wendung",
+   "neu": "Er ist erleichtert",
+   "weil": 12,
+   "figur": "gross"
+  },
+  {
+   "t": 53.0,
+   "ort": "Flur",
+   "bild": "Er nimmt seinen Hut ab und setzt ihn uns auf.",
+   "text": "Jetzt zählst du.",
+   "wer": "mann",
+   "art": "konsequenz",
+   "neu": "Wir sind der neue Zähler",
+   "weil": 13,
+   "figur": "gross",
+   "antwort": [
+    "Was will er?"
+   ]
+  },
+  {
+   "t": 57.5,
+   "ort": "Flur",
+   "bild": "Der Junge kommt aus dem Schrank und nimmt seine Hand. Beide gehen durch die Haustür in die Nacht.",
+   "text": "Komm, Papa.",
+   "wer": "junge",
+   "art": "aufloesung",
+   "neu": "Vater und Sohn sind frei",
+   "weil": 14,
+   "antwort": [
+    "Wer ist der Junge?"
+   ]
+  },
+  {
+   "t": 63.6,
+   "ort": "Flur",
+   "bild": "Mia steht allein vor uns.",
+   "text": "Ist das Spiel vorbei?",
+   "wer": "mia",
+   "art": "frage",
+   "neu": "Mia weiß es nicht",
+   "weil": 15,
+   "figur": "mittel"
+  },
+  {
+   "t": 67.0,
+   "ort": "Flur",
+   "bild": "Unsere Hände legen sich von selbst über die Augen.",
+   "text": "Eins. Zwei.",
+   "wer": "du",
+   "art": "schreck",
+   "neu": "Wir müssen zählen",
+   "weil": 16
+  },
+  {
+   "t": 69.2,
+   "ort": "Flur",
+   "bild": "KARTE Was soll Mia tun? 1 Weglaufen, 2 Sich verstecken",
+   "text": "",
+   "wer": "",
+   "art": "karte",
+   "neu": "",
+   "weil": 17,
+   "karte": true
+  }
+ ]
+}

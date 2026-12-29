@@ -13,25 +13,32 @@ Weniger erzählen, mehr zeigen. Animationsstil, Figuren und visuelle Identität 
 - Messwert „Der 13. Stock“ (338 Aufrufe): nach 3 s noch 38 %, danach nur langsamer Verlust, 7,7 % bis zum Ende. Ursache: 3,5 s nur Bedienfeld, kein Mensch, beruhigender Satz, schwacher Kontrast.
 - Deshalb Pflicht: eine Figur groß im ersten Bild, der stärkste Satz ab 0,0 s, der ganze Widerspruch in einem Bild, Helligkeitskontrast (Standardabweichung) über 45, eine Reaktion vor 2 s, Länge 60–70 s.
 
+## Qualitätsregeln 3.0 (neueste Vorgabe des Nutzers, geht bei Widerspruch vor)
+„Spannend, aber nicht chaotisch. Dynamisch, aber nicht hektisch. Natürlich animiert statt steif.“ Rangfolge: Verständlichkeit, Animation, Tempo, Geräusche, Bild, Spannung.
+- **Verständlich:** wenige Figuren (höchstens 5), möglichst ein Ort, jeder Ortswechsel mit sichtbarem Weg. Eine Regel oder Gefahr, die laut ausgesprochen wird. Gegenstände bleiben, wo sie sind, bis sie jemand sichtbar nimmt.
+- **Tempo:** im Schnitt mindestens 3,6 s je Ereignis, nie zwei Ereignisse hintereinander unter 2 s. Enthüllungen stehen 2–4 s. Kameradrehungen dauern mindestens 1,3 s.
+- **Animation:** Figuren nur mit `aufzug/puppe.js` (Knie, aufgesetzte Füße, biegsamer Oberkörper, Blickführung, Atmung, Nachschwingen). Starre Figuren aus älteren Projekten nicht mehr verwenden. Jede Berührung (Hand, Tür, Hut) hat einen echten Kontaktpunkt. `bewegung.js` misst Fußrutschen, Rucke und Kamerahalte.
+- **Geräusche:** nur über `aufzug/klang.py`, echte Aufnahmen aus `aufzug/geraeusche/`. Jedes braucht ein sichtbares Ereignis als Grund. Keine Wisch- oder Schreckeffekte, keine Wiederholung ohne Begründung, höchstens zwei gleichzeitig. Schritte liegen genau auf den Fußaufsätzen.
+- **Ton-Rangfolge:** Stimme, Handlungsgeräusch, Musik, Raumton. Musik leise hörbar, mindestens 8 dB unter der Stimme, tritt vor Enthüllungen zurück. Immer zusätzlich eine Fassung ohne Musik ausgeben, weil der Nutzer sich hier schon umentschieden hat.
+
 ## Messwerte aus dem eigenen Kanal (29.12.2026)
 „Zwei Mamas V2“, 667 Aufrufe nach 3 h, 23,7 s im Schnitt, 16,75 % ganz: 0–3 s 100 → 61 %, 3–6,5 s → 46 %, danach nur 1–2 % Verlust je Sekunde. Ausnahme: **Karte bei 25,2–28,7 s 33 → 24 %, 8,8 % je Sekunde.**
 - Karten nur ganz am Ende. Nie eine Pause, Frage oder Einblendung, die die Handlung anhält.
 - Hook: **ein Satz, eine Gefahr, eine Frage.** Alltag, den jeder kennt, plus etwas, das nicht stimmt. Zuschauer darf nichts entschlüsseln müssen (V2 hatte drei Rätsel zugleich).
 - Bis 6 s klar: Was ist die Gefahr, wen trifft sie, wen beschütze ich?
 - Hauptfrage bis zum Schluss offen halten. Wird eine Frage beantwortet, ist die nächste schon da.
-- Stärkster Moment der Mitte bei 24–32 s.
+- Ein starker Moment zwischen 20 und 42 s.
 - Schnitttempo ist nicht der Hebel: Die drei meistgesehenen Vorbildvideos (5,2, 4,4, 2,4 Mio.) haben 9–17 große Bildwechsel je Minute, V2 hatte 42.
 
 ## Pflicht vor jedem Rendern
-1. Geschichte als `aufzug/<name>/drehbuch.json` schreiben, `python aufzug/drehbuch.py` muss ohne Fehler durchlaufen. Muster: `aufzug/toni/`.
+1. Geschichte als `aufzug/<name>/drehbuch.json` schreiben, `python aufzug/drehbuch.py` muss ohne Fehler durchlaufen. Muster: `aufzug/hundert/`.
 2. Danach selbst lesen: Die Prüfung sieht Aufbau, nicht ob die Geschichte gut ist.
 3. Nach dem Posten Kurve mit `python aufzug/kurve.py` auswerten und die Messwerte hier ergänzen.
 
 ## Stilvorlage: „Zwei Mamas V2“ (Wahl des Nutzers gegen die Testversion)
 - Vorlage ist `aufzug/zwei-mamas/`: Ich-Perspektive, durchgehende Kamera, dunkle und ruhige Gruselstimmung, wenig Dialog, Stille vor dem Schreck.
 - Nicht übernehmen aus `aufzug/zwei-mamas-test/`: heller Tag, Slapstick, viele harte Schnitte.
-- Keine Hintergrundmusik (der Nutzer hat sie bei V2 ausprobiert und wieder entfernen lassen). Nur Stimmen, Geräusche und leise Spannungstöne wie in V2.
-- Teststil und Musik nur auf ausdrücklichen Wunsch.
+- Musik: siehe Qualitätsregeln 3.0. Teststil nur auf ausdrücklichen Wunsch.
 
 ## Szenen
 - Jede Szene hat mindestens eine Funktion: neues Problem, überraschende Information, Konflikt, Wendung, nähere Gefahr, erzwungene Entscheidung, widerlegte Annahme. Sonst streichen.

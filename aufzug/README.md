@@ -18,6 +18,9 @@ Kurzfilm (92 s, 1080×1920) in 3D-Ich-Perspektive, gerendert mit three.js in Hea
 | `drehbuch.py` | prüft `<name>/drehbuch.json` vor dem Rendern (Hook, offene Fragen, Karten, Ursache und Folge) |
 | `kurve.py` | liest die Zuschauerkurve aus einem TikTok-Screenshot, Verlust je Szene |
 | `toni/` | „Toni“ (Babyfon, wer ist der Babysitter?) mit eigener Kulisse (`welt.js`, `regie.js`) |
+| `puppe.js` | Bewegungssystem für Figuren (Gehen, Knien, Greifen, Blick, Atmung), wird einmal simuliert |
+| `klang.py`, `geraeusche/` | zentrale Geräusch-Verwaltung mit Prüfung, echte Aufnahmen |
+| `hundert/` | „Hundert“ (Verstecken), Muster für die Qualitätsregeln 3.0 |
 | `messung.py` | Bewegung, Schnitte, Lautheit fremder Videos messen |
 
 Voraussetzungen: Node mit `playwright` und Chromium, ffmpeg, Python mit `numpy`, `scipy`, `scikit-image`, `pillow`.

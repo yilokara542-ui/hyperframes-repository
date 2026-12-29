@@ -1,0 +1,9 @@
+bilder/
+probe/
+*.mp4
+*.log
+*.png
+ton/*.wav
+__pycache__/
+ton/musik.mp3
+ton/musik.mp3
