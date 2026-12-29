@@ -1,9 +1,10 @@
-# Der 13. Stock, Teil 2: Drinbleiben (68,5 s)
+# Der 13. Stock, Teil 2: Drinbleiben (71,7 s)
 
 Entscheidung des Nutzers: Der Held glaubt der alten Dame und bleibt im Aufzug.
 
 | Zeit | Bild | Text | Funktion |
 |---|---|---|---|
+| Vorspann 3,2 s | Karte mit beiden Entscheidungen aus Teil 1, „Drinbleiben“ wird ausgewählt | „Zwei!“ | macht die Wahl klar, danach beginnt die Zeitzählung |
 | 0–5 | Tür zu, Hände greifen durch das geschlossene Metall | „Eins!“ „Ich bleibe!“ „NEIN!“ | Hook |
 | 5–10 | Sie lässt los, lächelt; Lautsprecher stirbt | „Danke.“ „Sie wissen nicht, was Sie getan haben.“ | Zweifel |
 | 10–16 | Anzeige fällt 13 bis 3 | „Geschafft.“ „Endlich nach Hause.“ | falsche Erleichterung |

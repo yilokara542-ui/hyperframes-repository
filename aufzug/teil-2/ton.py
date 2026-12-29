@@ -3,7 +3,7 @@ import sys, numpy as np
 from pathlib import Path
 O = Path(__file__).resolve().parent; sys.path.insert(0, str(O.parents[1] / 'viral-story-engine/backend')); sys.path.insert(0, str(O))
 from app.media.dsp import SR, noise, sound, fade, t_, band, write_wav, read_wav
-from plan import P, ENDE
+from plan import P, ENDE, VOR
 N = int(ENDE * SR); r = np.random.default_rng(11); st = np.zeros(N); fx = np.zeros(N); u = np.arange(N) / SR
 h = lambda a, b: np.clip((u - a) / (b - a), 0, 1); S = lambda f, d: np.sin(2 * np.pi * f * t_(d)); E = lambda k, d: np.exp(-t_(d) * k)
 def leg(b, t, x, g=1.):
@@ -55,4 +55,12 @@ puls(17.6, 24.6, 1.0, .62, .22); puls(26, 31, .95, .85, .16); puls(39.9, 43.5, .
 fx[int(63.1 * SR):] *= np.clip(1 - (u[int(63.1 * SR):] - 63.1) / 4, .25, 1)
 for a in (63.7, 63.95): leg(fx, a, S(990, .12) * E(40, .12), .10)
 c = np.cumsum(np.r_[np.zeros(1200), np.abs(st), np.zeros(1201)]); e = (c[2400:2400 + N] - c[:N]) / 2400; fx *= 1 - .40 * np.clip(e / .05, 0, 1); m = np.tanh((st + fx) * 1.6) / 1.6
+# Vorspann: Countdown läuft weiter, Auswahl rastet ein
+Nv = int(VOR * SR); vs, vf, uv = np.zeros(Nv), np.zeros(Nv), np.arange(Nv) / SR
+def lv(b, t, x, g=1.): i = int(t * SR); n = min(len(x), Nv - i); b[i:i + n] += x[:n] * g
+x = fade(read_wav(O / 'ton/ls0.wav')[int(4.34 * SR):int(5.14 * SR)].copy(), .02, .05); x *= .125 / pegel(x); x = np.tanh(band(x, 320, 3600) * 5) / 3.6; lv(vs, .35, x); lv(vs, .35, falt(x, klein), .10)
+vf += (np.sin(2 * np.pi * 50 * uv) * .009 + np.sin(2 * np.pi * 100 * uv) * .005) + noise(VOR, 80, 420, r)[:Nv] * .015 + sum(np.sin(2 * np.pi * f * uv + p) for f, p in ((55, 0), (58.27, 1), (82.4, 2))) / 3 * .034
+for t0 in (.05, .80, 1.50, 2.12, 2.68): [lv(vf, t0 + dd, np.sin(2 * np.pi * (48 * t_(.2) + 2 * (1 - np.exp(-t_(.2) * 30)))) * E(15, .2), .22 * kk) for dd, kk in ((0, 1), (.2, .6))]
+lv(vf, .0, fade(noise(.4, 500, 3800, r), .05, .25), .07); lv(vf, 1.75, noise(.05, 900, 5200, r) * E(90, .05), .26); lv(vf, 1.76, S(988, .5) * E(8, .5) + .6 * S(1482, .5) * E(9, .5), .11); lv(vf, 1.76, S(70, .5) * E(9, .5), .30); lv(vf, 2.75, fade(noise(.45, 400, 3200, r), .3, .1), .08)
+v = np.tanh((vs + vf) * 1.6) / 1.6; m = np.concatenate([v, m])
 write_wav(O / 'ton/mix.wav', fade(m * .9 / max(.9, np.abs(m).max()), .002, .08)); print('Spitze', np.abs(m).max().round(2))

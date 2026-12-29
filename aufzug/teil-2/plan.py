@@ -23,6 +23,7 @@ P = [
  (59.3, 'ls', 15.51, 17.30, [('Auf der Kamera', 15.56), ('bist du allein.', 16.38)]),
 ]
 ENDE, KARTE = 68.5, 63.0
+VOR = 3.2                                                                       # Vorspann: beide Entscheidungen, dann Wahl „Drinbleiben“; alle Zeiten oben zählen ab dem Ende des Vorspanns
 if __name__ == '__main__':
     import wave, numpy as np
     A = {}
@@ -33,4 +34,4 @@ if __name__ == '__main__':
         x = np.pad(A[k][int(a * 48000):int(b * 48000)], (0, 3200))
         for i in range(int((b - a) * 30)): mund[k.rstrip('0')][int(t * 30) + i] = np.sqrt(np.mean(x[i * 1600:(i + 1) * 1600] ** 2))
     for k in mund: m = mund[k] / np.percentile(mund[k][mund[k] > .004], 88); mund[k] = np.round(np.clip(np.convolve(m, [.25, .5, .25], 'same'), 0, 1.2), 3).tolist()
-    json.dump(dict(ende=ENDE, mund=mund), open(O / 'zeit.json', 'w'))
+    json.dump(dict(ende=ENDE, vor=VOR, mund=mund), open(O / 'zeit.json', 'w'))

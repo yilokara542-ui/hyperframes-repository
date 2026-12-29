@@ -9,27 +9,28 @@ Style: du,Montserrat ExtraBold,60,&H00FFFFFF,&H0,&H00101010,&H80000000,0,0,0,0,1
 Style: mia,Montserrat ExtraBold,60,&H00C9A6FF,&H0,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,5,2,5,90,90,0,1
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.09,0:00:00.90,ls,,0,0,0,,{\pos(540,1330)}Eins!
-Dialogue: 0,0:00:00.88,0:00:01.96,du,,0,0,0,,{\pos(540,1330)}Ich bleibe!
-Dialogue: 0,0:00:02.02,0:00:03.54,ls,,0,0,0,,{\pos(540,1330)\fs84}NEIN!
-Dialogue: 0,0:00:05.76,0:00:06.68,frau,,0,0,0,,{\pos(540,1330)}Danke.
-Dialogue: 0,0:00:07.51,0:00:08.34,ls,,0,0,0,,{\pos(540,1330)}Sie wissen nicht,
-Dialogue: 0,0:00:08.34,0:00:09.69,ls,,0,0,0,,{\pos(540,1330)}was Sie getan haben.
-Dialogue: 0,0:00:11.31,0:00:12.17,du,,0,0,0,,{\pos(540,1330)}Geschafft.
-Dialogue: 0,0:00:13.71,0:00:15.45,frau,,0,0,0,,{\pos(540,1330)}Endlich nach Hause.
-Dialogue: 0,0:00:18.61,0:00:19.28,du,,0,0,0,,{\pos(540,1330)}Hier gibt es
-Dialogue: 0,0:00:19.28,0:00:20.17,du,,0,0,0,,{\pos(540,1330)}keinen Keller.
-Dialogue: 0,0:00:22.91,0:00:23.51,du,,0,0,0,,{\pos(540,1330)}Was ist mit
-Dialogue: 0,0:00:23.51,0:00:24.43,du,,0,0,0,,{\pos(540,1330)}meiner Hand?!
-Dialogue: 0,0:00:27.61,0:00:29.18,frau,,0,0,0,,{\pos(540,1330)}Einer muss immer
-Dialogue: 0,0:00:29.18,0:00:30.15,frau,,0,0,0,,{\pos(540,1330)}hier bleiben.
-Dialogue: 0,0:00:32.61,0:00:33.90,frau,,0,0,0,,{\pos(540,1330)}Sieben Jahre
-Dialogue: 0,0:00:33.90,0:00:34.97,frau,,0,0,0,,{\pos(540,1330)}war ich hier.
-Dialogue: 0,0:00:41.61,0:00:43.15,frau,,0,0,0,,{\pos(540,1330)}Es tut mir leid.
-Dialogue: 0,0:00:45.11,0:00:46.72,ls,,0,0,0,,{\pos(540,1330)}Ich habe Sie gewarnt.
-Dialogue: 0,0:00:50.61,0:00:51.95,mia,,0,0,0,,{\pos(540,1330)}Da bist du ja!
-Dialogue: 0,0:00:54.31,0:00:55.79,ls,,0,0,0,,{\pos(540,1330)}Bleib ganz ruhig.
-Dialogue: 0,0:00:55.79,0:00:57.08,ls,,0,0,0,,{\pos(540,1330)}Wer steht neben dir?
-Dialogue: 0,0:00:57.51,0:00:58.77,mia,,0,0,0,,{\pos(540,1330)}Mein Bruder.
-Dialogue: 0,0:00:59.31,0:01:00.13,ls,,0,0,0,,{\pos(540,1330)}Auf der Kamera
-Dialogue: 0,0:01:00.13,0:01:01.17,ls,,0,0,0,,{\pos(540,1330)}bist du allein.
+Dialogue: 0,0:00:03.29,0:00:04.10,ls,,0,0,0,,{\pos(540,1330)}Eins!
+Dialogue: 0,0:00:04.08,0:00:05.16,du,,0,0,0,,{\pos(540,1330)}Ich bleibe!
+Dialogue: 0,0:00:05.22,0:00:06.74,ls,,0,0,0,,{\pos(540,1330)\fs84}NEIN!
+Dialogue: 0,0:00:08.96,0:00:09.88,frau,,0,0,0,,{\pos(540,1330)}Danke.
+Dialogue: 0,0:00:10.71,0:00:11.54,ls,,0,0,0,,{\pos(540,1330)}Sie wissen nicht,
+Dialogue: 0,0:00:11.54,0:00:12.89,ls,,0,0,0,,{\pos(540,1330)}was Sie getan haben.
+Dialogue: 0,0:00:14.51,0:00:15.37,du,,0,0,0,,{\pos(540,1330)}Geschafft.
+Dialogue: 0,0:00:16.91,0:00:18.65,frau,,0,0,0,,{\pos(540,1330)}Endlich nach Hause.
+Dialogue: 0,0:00:21.81,0:00:22.48,du,,0,0,0,,{\pos(540,1330)}Hier gibt es
+Dialogue: 0,0:00:22.48,0:00:23.37,du,,0,0,0,,{\pos(540,1330)}keinen Keller.
+Dialogue: 0,0:00:26.11,0:00:26.71,du,,0,0,0,,{\pos(540,1330)}Was ist mit
+Dialogue: 0,0:00:26.71,0:00:27.63,du,,0,0,0,,{\pos(540,1330)}meiner Hand?!
+Dialogue: 0,0:00:30.81,0:00:32.38,frau,,0,0,0,,{\pos(540,1330)}Einer muss immer
+Dialogue: 0,0:00:32.38,0:00:33.35,frau,,0,0,0,,{\pos(540,1330)}hier bleiben.
+Dialogue: 0,0:00:35.81,0:00:37.10,frau,,0,0,0,,{\pos(540,1330)}Sieben Jahre
+Dialogue: 0,0:00:37.10,0:00:38.17,frau,,0,0,0,,{\pos(540,1330)}war ich hier.
+Dialogue: 0,0:00:44.81,0:00:46.35,frau,,0,0,0,,{\pos(540,1330)}Es tut mir leid.
+Dialogue: 0,0:00:48.31,0:00:49.92,ls,,0,0,0,,{\pos(540,1330)}Ich habe Sie gewarnt.
+Dialogue: 0,0:00:53.81,0:00:55.15,mia,,0,0,0,,{\pos(540,1330)}Da bist du ja!
+Dialogue: 0,0:00:57.51,0:00:58.99,ls,,0,0,0,,{\pos(540,1330)}Bleib ganz ruhig.
+Dialogue: 0,0:00:58.99,0:01:00.28,ls,,0,0,0,,{\pos(540,1330)}Wer steht neben dir?
+Dialogue: 0,0:01:00.71,0:01:01.97,mia,,0,0,0,,{\pos(540,1330)}Mein Bruder.
+Dialogue: 0,0:01:02.51,0:01:03.33,ls,,0,0,0,,{\pos(540,1330)}Auf der Kamera
+Dialogue: 0,0:01:03.33,0:01:04.37,ls,,0,0,0,,{\pos(540,1330)}bist du allein.
+Dialogue: 0,0:00:00.35,0:00:01.10,ls,,0,0,0,,{\pos(540,1365)}Zwei!

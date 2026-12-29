@@ -8,6 +8,8 @@ Weniger erzählen, mehr zeigen. Animationsstil, Figuren und visuelle Identität 
 - Kurzer Vorgeschmack auf später, ohne die Auflösung zu verraten.
 - Nie: Begrüßung, Erklärung, Vorstellung von Figuren, gewöhnlicher Alltag ohne Spannung.
 
+- Fortsetzung: zuerst rund 3 s die Entscheidungskarte des vorigen Teils mit sichtbar gewählter Antwort, dann sofort die Handlung.
+
 ## Szenen
 - Jede Szene hat mindestens eine Funktion: neues Problem, überraschende Information, Konflikt, Wendung, nähere Gefahr, erzwungene Entscheidung, widerlegte Annahme. Sonst streichen.
 - Verboten: lange Erklärungen, Wiederholungen, Figuren, die nur stehen und reden, Szenen ohne Veränderung, unnötige Übergänge, Zeitfüller.

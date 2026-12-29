@@ -6,6 +6,10 @@ Neueste Einträge oben. Format:
     - O-Ton: "..."
     - Regel: ... (dauerhaft | einmalig)
 
+## 2026-12-29 – Der 13. Stock, Teil 2 (Horror)
+- O-Ton: "füge am Anfang noch die zwei Entscheidungen ein und wähle dann drin bleiben damit die Zuschauer genau wissen was passiert"
+- Regel: Fortsetzungen beginnen mit der Entscheidungskarte des vorigen Teils, die gewählte Antwort leuchtet auf (rund 3 s), dann sofort die Handlung (dauerhaft)
+
 ## 2026-12-29 – Der 13. Stock / Nicht aussteigen! (Horror)
 - O-Ton: "Weniger unnötig erzählen. Mehr zeigen. Mehr handeln. Mehr Überraschungen. Mehr Eskalation."
 - Regel: eigenes Format mit `horror.md` (dauerhaft). Geschichte neu geschrieben statt gekürzt
