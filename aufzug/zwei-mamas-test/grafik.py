@@ -2,7 +2,7 @@
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 from plan import P
-O = Path(__file__).resolve().parent; z = lambda t: f'0:{int(t // 60):02d}:{t % 60:05.2f}'; F = dict(k='&H00B9CFFF', d='&H00FFD8A8', a='&H004FC0FF', w='&H007A7AFF', c='&H00FFE0A0', mia='&H00D8B8FF', du='&H00FFFFFF')
+O = Path(__file__).resolve().parent; z = lambda t: f'0:{int(t // 60):02d}:{t % 60:05.2f}'; F = dict(k='&H00B9CFFF', d='&H00FFD8A8', a='&H004FC0FF', w='&H0080F0FF', c='&H00FFE0A0', mia='&H00D8B8FF', du='&H00FFFFFF')
 o = "[Script Info]\nPlayResX: 1080\nPlayResY: 1920\n[V4+ Styles]\nFormat: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\n"
 for k, c in F.items(): o += f"Style: {k},Montserrat ExtraBold,72,{c},&H0,&H00101010,&H80000000,0,{-1 if k == 'a' else 0},0,0,100,100,0,0,1,7,2,5,70,70,0,1\n"
 o += "[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n"
