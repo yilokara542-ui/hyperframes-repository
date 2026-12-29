@@ -31,7 +31,7 @@ def wahl(gewaehlt):
         an = gewaehlt and nr == '2'; aus = gewaehlt and nr == '1'; e = 28 if an else 0; al = 70 if aus else 255; q.rounded_rectangle([(80 - e) * S, (y - 108 - e / 2) * S, (1000 + e) * S, (y + 128 + e / 2) * S], 44 * S, fill=(0, 0, 0, 60 if aus else 170))
         d.rounded_rectangle([(80 - e) * S, (y - 115 - e / 2) * S, (1000 + e) * S, (y + 115 + e / 2) * S], 44 * S, fill=(255, 214, 110, 255) if an else (168, 168, 158, al), outline=(255, 255, 255, 255) if an else (22, 24, 25, al), width=(12 if an else 7) * S)
         d.ellipse([115 * S, (y - 80) * S, 275 * S, (y + 80) * S], fill=c + (al,), outline=(22, 24, 25, al), width=8 * S); t(195, y + 2, nr, 96, (255, 255, 255, al)); t(312, y - 26, s, 74 if an else 70, (22, 24, 25, al), 'lm'); t(314, y + 48, u, 42, (62, 66, 66, al), 'lm')
-        if an: d.line([(860 * S, (y + 2) * S), (895 * S, (y + 40) * S), (955 * S, (y - 42) * S)], fill=(38, 120, 62, 255), width=22 * S, joint='curve')
+        if an: d.line([(893 * S, (y + 4) * S), (923 * S, (y + 38) * S), (982 * S, (y - 40) * S)], fill=(38, 120, 62, 255), width=20 * S, joint='curve')
     if not gewaehlt: t(540, 985, 'ODER', 50, (255, 192, 79, 255))
     return Image.alpha_composite(sh.filter(ImageFilter.GaussianBlur(9 * S)), im).resize((1080, 1920), Image.LANCZOS)
 wahl(False).save(O / 'wahl0.png'); wahl(True).save(O / 'wahl1.png')
