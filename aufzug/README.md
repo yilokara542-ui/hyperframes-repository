@@ -14,7 +14,7 @@ Kurzfilm (92 s, 1080×1920) in 3D-Ich-Perspektive, gerendert mit three.js in Hea
 | `nicht-aussteigen/` | zweites Video „Nicht aussteigen!“ mit eigenem Plan, Szene, Ton, Storyboard |
 | `teil-2/` | „Der 13. Stock – Teil 2“ mit eigenem Plan, Szene, Ton, Storyboard |
 | `zwei-mamas/` | „Zwei Mamas“ (Haus, Türkamera, Schrank) mit eigenem Plan, Szene, Ton, Storyboard |
-| `zwei-mamas-test/` | Helle, lustigere Testversion mit Schnitten und Musik (`regie.js`, `bau_szene.py`) |
+| `zwei-mamas-test/` | Verworfene Testversion (Nutzer wählte V2): hell, lustiger, mit Schnitten und Musik (`regie.js`, `bau_szene.py`) |
 | `messung.py` | Bewegung, Schnitte, Lautheit fremder Videos messen |
 
 Voraussetzungen: Node mit `playwright` und Chromium, ffmpeg, Python mit `numpy`, `scipy`, `scikit-image`, `pillow`.

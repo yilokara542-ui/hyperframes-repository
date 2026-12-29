@@ -13,6 +13,10 @@ Weniger erzählen, mehr zeigen. Animationsstil, Figuren und visuelle Identität 
 - Messwert „Der 13. Stock“ (338 Aufrufe): nach 3 s noch 38 %, danach nur langsamer Verlust, 7,7 % bis zum Ende. Ursache: 3,5 s nur Bedienfeld, kein Mensch, beruhigender Satz, schwacher Kontrast.
 - Deshalb Pflicht: eine Figur groß im ersten Bild, der stärkste Satz ab 0,0 s, der ganze Widerspruch in einem Bild, Helligkeitskontrast (Standardabweichung) über 45, eine Reaktion vor 2 s, Länge 60–70 s.
 
+## Stilvorlage: „Zwei Mamas V2“ (Wahl des Nutzers gegen die Testversion)
+- Vorlage ist `aufzug/zwei-mamas/`: Ich-Perspektive, durchgehende Kamera, dunkle und ruhige Gruselstimmung, wenig Dialog, Stille vor dem Schreck.
+- Nicht übernehmen aus `aufzug/zwei-mamas-test/`: heller Tag, Slapstick, viele harte Schnitte, durchlaufende Musik. Nur auf ausdrücklichen Wunsch.
+
 ## Szenen
 - Jede Szene hat mindestens eine Funktion: neues Problem, überraschende Information, Konflikt, Wendung, nähere Gefahr, erzwungene Entscheidung, widerlegte Annahme. Sonst streichen.
 - Verboten: lange Erklärungen, Wiederholungen, Figuren, die nur stehen und reden, Szenen ohne Veränderung, unnötige Übergänge, Zeitfüller.
