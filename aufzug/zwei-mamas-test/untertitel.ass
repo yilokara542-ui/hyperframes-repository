@@ -6,7 +6,7 @@ Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour,
 Style: k,Montserrat ExtraBold,72,&H00B9CFFF,&H0,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,7,2,5,70,70,0,1
 Style: d,Montserrat ExtraBold,72,&H00FFD8A8,&H0,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,7,2,5,70,70,0,1
 Style: a,Montserrat ExtraBold,72,&H004FC0FF,&H0,&H00101010,&H80000000,0,-1,0,0,100,100,0,0,1,7,2,5,70,70,0,1
-Style: w,Montserrat ExtraBold,72,&H007A7AFF,&H0,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,7,2,5,70,70,0,1
+Style: w,Montserrat ExtraBold,72,&H0080F0FF,&H0,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,7,2,5,70,70,0,1
 Style: c,Montserrat ExtraBold,72,&H00FFE0A0,&H0,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,7,2,5,70,70,0,1
 Style: mia,Montserrat ExtraBold,72,&H00D8B8FF,&H0,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,7,2,5,70,70,0,1
 Style: du,Montserrat ExtraBold,72,&H00FFFFFF,&H0,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,7,2,5,70,70,0,1
