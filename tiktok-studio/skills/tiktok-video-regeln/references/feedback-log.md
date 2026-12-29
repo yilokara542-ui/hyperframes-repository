@@ -11,6 +11,10 @@ Neueste Einträge oben. Format:
 - Regel: eigenes Format mit `horror.md` (dauerhaft). Geschichte neu geschrieben statt gekürzt
 - O-Ton: "In Sekunde 47 ist ein soundeffekt der mir nicht gefällt entferne ihm aus dem ganzen Video"
 - Regel: kein ächzendes Seil-Geräusch in dieser Serie (dauerhaft)
+- O-Ton: "gucke ob im Voicover alles passt und nichts doppelt aufgenommen wurde und alles flüssig ist"
+- Regel: Schnitt an echten Pausen, jede Aufnahme einmal (dauerhaft)
+- O-Ton: "redet die alte Frau aber es kommt die Männer Stimme"
+- Regel: hohe Frauenstimme, Held spricht nicht, während sie im Bild ist (dauerhaft)
 
 ## 2026-12-28 – Dein Hund will ein Hotel für Einbrecher (gilt für alle „Dein Hund will …“-Videos)
 - O-Ton: "wichtig das video sollte immer zwischen 70 bis 80 sekunden sein"
