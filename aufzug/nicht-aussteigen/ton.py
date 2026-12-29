@@ -3,7 +3,7 @@ import sys, numpy as np
 from pathlib import Path
 O = Path(__file__).resolve().parent; sys.path.insert(0, str(O.parents[1] / 'viral-story-engine/backend')); sys.path.insert(0, str(O))
 from app.media.dsp import SR, noise, sound, fade, t_, band, write_wav, read_wav
-from plan import P, ENDE, ECHO
+from plan import P, ENDE
 N = int(ENDE * SR); r = np.random.default_rng(11); st = np.zeros(N); fx = np.zeros(N); u = np.arange(N) / SR
 h = lambda a, b: np.clip((u - a) / (b - a), 0, 1); S = lambda f, d: np.sin(2 * np.pi * f * t_(d)); E = lambda k, d: np.exp(-t_(d) * k)
 def leg(b, t, x, g=1.):
@@ -13,14 +13,12 @@ pegel = lambda x: np.sqrt(np.mean(x[np.abs(x) > .25 * np.abs(x).max()] ** 2))
 def falt(x, k): n = len(x) + len(k); return np.fft.irfft(np.fft.rfft(x, n) * np.fft.rfft(k, n), n)
 A = {k: read_wav(O / f'ton/{k}.wav') for k in ('ls', 'frau', 'du')}
 def hall(sek, ab): q = r.normal(size=int(sek * SR)) * np.exp(-t_(sek)[:int(sek * SR)] * ab); q = band(q, 200, 5000); return q / np.sqrt((q ** 2).sum())
-klein, flur = hall(.22, 26), hall(1.1, 5.5)
-LAUT = {.25: 1.7, 2.2: 2.0, 4.5: 1.4, 6.0: 1.55, 10.2: 1.8, 12.4: .85, 14.6: 1.75, 18.4: 1.5, 21.0: 1.35, 24.2: .8, 27.2: 1.45, 29.2: 1.6, 30.3: 1.25, 34.1: 1.85, 37.4: 1.6, 39.3: 1.6, 40.95: .45, 42.4: .75, 43.5: .8, 44.6: 1.0, 47.6: 1.3, 50.1: 1.7, 52.8: 1.6, 54.75: 1.7, 57.6: 1.45}
+klein, flur = hall(.22, 26), hall(.7, 9)
+LAUT = {0.15: 1.7, 2.2: 2.0, 4.43: 1.4, 6.0: 1.55, 10.13: 1.8, 12.27: 0.85, 14.37: 1.75, 18.15: 1.5, 20.8: 1.35, 24.2: 1.1, 27.03: 1.45, 29.05: 1.6, 30.2: 1.25, 33.99: 1.85, 37.23: 1.6, 39.14: 1.6, 42.3: 0.75, 43.4: 0.8, 44.5: 1.0, 47.4: 1.3, 49.95: 1.7, 52.8: 1.6, 54.65: 1.7, 57.56: 1.45}
 for t, k, a, b, _ in P:
-    x = fade(A[k][int(a * SR):int(b * SR)].copy(), .012, .05); x *= dict(ls=.115, frau=.10, du=.10)[k] * LAUT.get(t, 1.1) / pegel(x)
+    x = fade(A[k][int(a * SR):int(b * SR)].copy(), .02, .05); x *= dict(ls=.115, frau=.10, du=.10)[k] * LAUT.get(t, 1.1) / pegel(x)
     if k == 'ls': x = np.tanh(band(x, 320, 3600) * 5) / 3.6; leg(fx, t - .1, noise(.05, 700, 4500, r) * E(90, .05), .10)
-    if t == ECHO: x = band(x, 300, 2600)
-    weit = t == ECHO or t > 46 or t in (.25, 14.6); q = falt(x, flur if weit else klein); leg(st, t, x, .25 if t == ECHO else 1); leg(st, t, q, .22 if t == ECHO else .20 if weit else .12)
-t0, _, a, b, _ = next(p for p in P if p[1] == 'ls'); x = A['ls'][int(a * SR):int(b * SR)]; x = np.tanh(band(x, 320, 3600) * 5) / 3.6; leg(st, 47.75, x * .115 / pegel(x), .55)      # Notruf und Wesen: dieselbe Stimme
+    weit = t > 46 or t in (.15, 14.37); q = falt(x, flur if weit else klein); leg(st, t, x); leg(st, t, q, .14 if weit else .10)
 fx += (np.sin(2 * np.pi * 50 * u) * .009 + np.sin(2 * np.pi * 100 * u) * .005) * (1 - h(45.6, 46)) + noise(ENDE, 80, 420, r)[:N] * .015
 dr = sum(np.sin(2 * np.pi * f * u + p + .6 * np.sin(u * .23 + p)) for f, p in ((55, 0), (58.27, 1), (82.4, 2), (110.4, 3))) / 4
 stille = np.ones(N)

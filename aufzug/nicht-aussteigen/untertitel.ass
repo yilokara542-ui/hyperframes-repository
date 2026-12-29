@@ -8,31 +8,30 @@ Style: frau,Montserrat ExtraBold,60,&H00CFE8B8,&H0,&H00101010,&H80000000,0,0,0,0
 Style: du,Montserrat ExtraBold,60,&H00FFFFFF,&H0,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,5,2,5,90,90,0,1
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.26,0:00:01.65,du,,0,0,0,,{\pos(540,1330)\fs84}NICHT AUSSTEIGEN!
+Dialogue: 0,0:00:00.15,0:00:01.69,du,,0,0,0,,{\pos(540,1330)\fs84}NICHT AUSSTEIGEN!
 Dialogue: 0,0:00:02.20,0:00:03.98,du,,0,0,0,,{\pos(540,1330)}Das … das war ich!
-Dialogue: 0,0:00:04.50,0:00:05.18,frau,,0,0,0,,{\pos(540,1330)}Wer?
-Dialogue: 0,0:00:06.00,0:00:07.36,du,,0,0,0,,{\pos(540,1330)}Überladen?
-Dialogue: 0,0:00:07.36,0:00:08.62,du,,0,0,0,,{\pos(540,1330)}Wir sind zu zweit!
-Dialogue: 0,0:00:10.20,0:00:11.58,du,,0,0,0,,{\pos(540,1330)}Was zur Hölle?
-Dialogue: 0,0:00:12.38,0:00:13.77,ls,,0,0,0,,{\pos(540,1330)}Einer muss raus.
-Dialogue: 0,0:00:14.59,0:00:16.05,frau,,0,0,0,,{\pos(540,1330)}Das bin nicht ich!
-Dialogue: 0,0:00:16.05,0:00:17.51,frau,,0,0,0,,{\pos(540,1330)}Reiß ihr den Schal ab!
-Dialogue: 0,0:00:18.38,0:00:20.01,frau,,0,0,0,,{\pos(540,1330)}Nicht hinhören.
-Dialogue: 0,0:00:20.99,0:00:21.66,du,,0,0,0,,{\pos(540,1330)}Das ist nicht
-Dialogue: 0,0:00:21.66,0:00:22.83,du,,0,0,0,,{\pos(540,1330)}meine Nachbarin.
-Dialogue: 0,0:00:27.18,0:00:28.72,frau,,0,0,0,,{\pos(540,1330)}Stimmt etwas nicht?
-Dialogue: 0,0:00:29.20,0:00:30.33,du,,0,0,0,,{\pos(540,1330)}Runter damit!
-Dialogue: 0,0:00:30.28,0:00:31.15,frau,,0,0,0,,{\pos(540,1330)\fs84}NEIN!
-Dialogue: 0,0:00:34.08,0:00:35.44,frau,,0,0,0,,{\pos(540,1330)}Danke …
-Dialogue: 0,0:00:35.44,0:00:36.90,frau,,0,0,0,,{\pos(540,1330)}Sie haben mich gerettet.
-Dialogue: 0,0:00:37.38,0:00:38.85,du,,0,0,0,,{\pos(540,1330)}Raus hier!
-Dialogue: 0,0:00:39.29,0:00:40.73,frau,,0,0,0,,{\pos(540,1330)}Schnell! Raus!
-Dialogue: 0,0:00:40.96,0:00:42.35,du,,0,0,0,,{\pos(540,1330)\i1\alpha&H40&}„Nicht aussteigen!“
-Dialogue: 0,0:00:42.38,0:00:43.14,ls,,0,0,0,,{\pos(540,1330)}Drei.
-Dialogue: 0,0:00:43.48,0:00:44.37,ls,,0,0,0,,{\pos(540,1330)}Zwei.
-Dialogue: 0,0:00:44.58,0:00:45.42,ls,,0,0,0,,{\pos(540,1330)}Eins.
-Dialogue: 0,0:00:47.58,0:00:49.80,frau,,0,0,0,,{\pos(540,1330)}Einer muss raus.
-Dialogue: 0,0:00:50.11,0:00:51.93,du,,0,0,0,,{\pos(540,1330)}Nein! Nein!
-Dialogue: 0,0:00:52.80,0:00:53.92,du,,0,0,0,,{\pos(540,1330)}Der Schal …
-Dialogue: 0,0:00:54.76,0:00:56.15,du,,0,0,0,,{\pos(540,1330)\fs84}NICHT AUSSTEIGEN!
-Dialogue: 0,0:00:57.62,0:00:59.26,du,,0,0,0,,{\pos(540,1330)}Er hört nie auf uns.
+Dialogue: 0,0:00:04.43,0:00:05.18,frau,,0,0,0,,{\pos(540,1330)}Wer?
+Dialogue: 0,0:00:06.00,0:00:07.17,du,,0,0,0,,{\pos(540,1330)}Überladen?
+Dialogue: 0,0:00:07.17,0:00:08.58,du,,0,0,0,,{\pos(540,1330)}Wir sind zu zweit!
+Dialogue: 0,0:00:10.14,0:00:11.48,du,,0,0,0,,{\pos(540,1330)}Was zur Hölle?
+Dialogue: 0,0:00:12.27,0:00:13.91,ls,,0,0,0,,{\pos(540,1330)}Einer muss raus.
+Dialogue: 0,0:00:14.38,0:00:15.99,frau,,0,0,0,,{\pos(540,1330)}Das bin nicht ich!
+Dialogue: 0,0:00:15.99,0:00:17.55,frau,,0,0,0,,{\pos(540,1330)}Reiß ihr den Schal ab!
+Dialogue: 0,0:00:18.16,0:00:19.93,frau,,0,0,0,,{\pos(540,1330)}Nicht hinhören.
+Dialogue: 0,0:00:20.81,0:00:21.62,du,,0,0,0,,{\pos(540,1330)}Das ist nicht
+Dialogue: 0,0:00:21.62,0:00:22.66,du,,0,0,0,,{\pos(540,1330)}meine Nachbarin.
+Dialogue: 0,0:00:27.04,0:00:28.72,frau,,0,0,0,,{\pos(540,1330)}Stimmt etwas nicht?
+Dialogue: 0,0:00:29.06,0:00:30.18,du,,0,0,0,,{\pos(540,1330)}Runter damit!
+Dialogue: 0,0:00:30.21,0:00:31.22,frau,,0,0,0,,{\pos(540,1330)\fs84}NEIN!
+Dialogue: 0,0:00:34.00,0:00:35.35,frau,,0,0,0,,{\pos(540,1330)}Danke …
+Dialogue: 0,0:00:35.35,0:00:36.95,frau,,0,0,0,,{\pos(540,1330)}Sie haben mich gerettet.
+Dialogue: 0,0:00:37.24,0:00:38.16,du,,0,0,0,,{\pos(540,1330)}Raus hier!
+Dialogue: 0,0:00:39.15,0:00:40.69,frau,,0,0,0,,{\pos(540,1330)}Schnell! Raus!
+Dialogue: 0,0:00:42.31,0:00:43.12,ls,,0,0,0,,{\pos(540,1330)}Drei.
+Dialogue: 0,0:00:43.41,0:00:44.28,ls,,0,0,0,,{\pos(540,1330)}Zwei.
+Dialogue: 0,0:00:44.51,0:00:45.26,ls,,0,0,0,,{\pos(540,1330)}Eins.
+Dialogue: 0,0:00:47.41,0:00:49.64,frau,,0,0,0,,{\pos(540,1330)}Einer muss raus.
+Dialogue: 0,0:00:49.96,0:00:51.95,du,,0,0,0,,{\pos(540,1330)}Nein! Nein!
+Dialogue: 0,0:00:52.81,0:00:53.81,du,,0,0,0,,{\pos(540,1330)}Der Schal …
+Dialogue: 0,0:00:54.65,0:00:56.19,du,,0,0,0,,{\pos(540,1330)\fs84}NICHT AUSSTEIGEN!
+Dialogue: 0,0:00:57.57,0:00:59.11,du,,0,0,0,,{\pos(540,1330)}Er hört nie auf uns.
