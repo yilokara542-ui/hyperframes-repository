@@ -20,6 +20,7 @@ Kurzfilm (92 s, 1080×1920) in 3D-Ich-Perspektive, gerendert mit three.js in Hea
 | `toni/` | „Toni“ (Babyfon, wer ist der Babysitter?) mit eigener Kulisse (`welt.js`, `regie.js`) |
 | `puppe.js` | Bewegungssystem für Figuren (Gehen, Knien, Greifen, Blick, Atmung), wird einmal simuliert |
 | `klang.py`, `geraeusche/` | zentrale Geräusch-Verwaltung mit Prüfung, echte Aufnahmen |
+| `zwei-mamas-2c/` | „Zwei Mamas“, Teil 2 mit offenem Ende (sechs Orte, zwei Wendungen), aktuelles Muster |
 | `zwei-mamas-2b/` | „Zwei Mamas“, Teil 2 mit Antwort 2 (Rausrennen), Anfang mit Auswahlkarten, Muster für Fortsetzungen |
 | `zwei-mamas-2/` | „Zwei Mamas“, Teil 2 (Abschluss), nutzt Wohnung und Köpfe aus Teil 1 mit dem neuen Bewegungssystem |
 | `hundert/` | „Hundert“ (Verstecken), Muster für die Qualitätsregeln 3.0 |

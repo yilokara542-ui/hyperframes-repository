@@ -15,15 +15,24 @@ Weniger erzählen, mehr zeigen. Animationsstil, Figuren und visuelle Identität 
 
 ## Qualitätsregeln 3.0 (neueste Vorgabe des Nutzers, geht bei Widerspruch vor)
 „Spannend, aber nicht chaotisch. Dynamisch, aber nicht hektisch. Natürlich animiert statt steif.“ Rangfolge: Verständlichkeit, Animation, Tempo, Geräusche, Bild, Spannung.
-- **Verständlich:** wenige Figuren (höchstens 5), möglichst ein Ort, jeder Ortswechsel mit sichtbarem Weg. Eine Regel oder Gefahr, die laut ausgesprochen wird. Gegenstände bleiben, wo sie sind, bis sie jemand sichtbar nimmt.
+- **Verständlich:** wenige Figuren (höchstens 5), jeder Ortswechsel mit sichtbarem Weg. Eine Regel oder Gefahr, die laut ausgesprochen wird. Gegenstände bleiben, wo sie sind, bis sie jemand sichtbar nimmt.
 - **Tempo:** im Schnitt mindestens 3,6 s je Ereignis, nie zwei Ereignisse hintereinander unter 2 s. Enthüllungen stehen 2–4 s. Kameradrehungen dauern mindestens 1,3 s.
 - **Animation:** Figuren nur mit `aufzug/puppe.js` (Knie, aufgesetzte Füße, biegsamer Oberkörper, Blickführung, Atmung, Nachschwingen). Starre Figuren aus älteren Projekten nicht mehr verwenden. Jede Berührung (Hand, Tür, Hut) hat einen echten Kontaktpunkt. `bewegung.js` misst Fußrutschen, Rucke und Kamerahalte.
 - **Geräusche:** nur über `aufzug/klang.py`, echte Aufnahmen aus `aufzug/geraeusche/`. Jedes braucht ein sichtbares Ereignis als Grund. Keine Wisch- oder Schreckeffekte, keine Wiederholung ohne Begründung, höchstens zwei gleichzeitig. Schritte liegen genau auf den Fußaufsätzen.
 - **Ton-Rangfolge:** Stimme, Handlungsgeräusch, Musik, Raumton. Musik leise hörbar, mindestens 8 dB unter der Stimme, tritt vor Enthüllungen zurück. Immer zusätzlich eine Fassung ohne Musik ausgeben, weil der Nutzer sich hier schon umentschieden hat.
 
+## Grusel und Ende (neueste Vorgabe des Nutzers, geht bei Widerspruch vor)
+- **Nie ein Happy End.** Schluss ist immer offen und spannend oder eine überraschende Wendung, die neue Fragen aufwirft. Zuschauer sollen sich fragen, was passiert ist. Schlusskarte lädt zu Theorien ein.
+- **Jede Wendung überrascht und macht die Geschichte größer** (aus zwei werden viele, das Kind neben uns ist falsch, wir selbst sind falsch). Vorher mindestens ein Hinweis, der im Rückblick passt.
+- **Mehrere Orte:** mindestens vier verschiedene Räume, durch sichtbare Wege verbunden.
+- **Gefühle sieht und hört man:** Wer Schreckliches sieht, erschrickt, schreit, weicht zurück. Wer getroffen wird oder fällt, schreit. Keine neutralen Gesichter in Schreckmomenten.
+- **Regeln der Wesen gelten von Anfang an.** Keine neue Fähigkeit mitten in der Geschichte, die vorher nicht zu sehen war (Beispiel: plötzliches Nachmachen).
+- **Hook:** im ersten Bild passiert schon etwas Gewaltsames oder Unmögliches (Hand bricht durch die Tür und packt das Kind), kein ruhiges Standbild.
+- Mittel, die funktionieren: Blitz zeigt etwas, beim zweiten Blitz ist es näher; Gestalten hinter Milchglas; Geräusch ohne sichtbare Quelle, dann langsames Umdrehen; plötzliche Stille vor der Wendung.
+
 ## Reihen
-- Eine Geschichte hat **höchstens zwei Teile** (Vorgabe des Nutzers). Teil 2 löst alles auf: keine neue Entscheidungskarte, klares Ende, Schlusskarte mit einer Frage an die Zuschauer. Im `drehbuch.json` `"abschluss": true` setzen.
-- Teil 2 zeigt das Schlussbild von Teil 1 mit der Auswahl. Welche Antwort gewinnt, entscheidet der Nutzer; sonst nachfragen. Auch ohne Teil 1 verständlich. Beweise aus Teil 1 wieder aufgreifen. Muster: `aufzug/zwei-mamas-2b/`.
+- Eine Geschichte hat **höchstens zwei Teile** (Vorgabe des Nutzers). Teil 2 beendet die Reihe ohne neue Entscheidungskarte, das Ende bleibt aber offen (siehe oben), Schlusskarte mit einer Frage an die Zuschauer. Im `drehbuch.json` `"abschluss": true` setzen.
+- Teil 2 zeigt das Schlussbild von Teil 1 mit der Auswahl. Welche Antwort gewinnt, entscheidet der Nutzer; sonst nachfragen. Auch ohne Teil 1 verständlich. Beweise aus Teil 1 wieder aufgreifen. Muster: `aufzug/zwei-mamas-2c/`.
 - Musik wie in Teil 1.
 
 ## Messwerte aus dem eigenen Kanal (29.12.2026)
@@ -36,7 +45,7 @@ Weniger erzählen, mehr zeigen. Animationsstil, Figuren und visuelle Identität 
 - Schnitttempo ist nicht der Hebel: Die drei meistgesehenen Vorbildvideos (5,2, 4,4, 2,4 Mio.) haben 9–17 große Bildwechsel je Minute, V2 hatte 42.
 
 ## Pflicht vor jedem Rendern
-1. Geschichte als `aufzug/<name>/drehbuch.json` schreiben, `python aufzug/drehbuch.py` muss ohne Fehler durchlaufen. Muster: `aufzug/hundert/`.
+1. Geschichte als `aufzug/<name>/drehbuch.json` schreiben, `python aufzug/drehbuch.py` muss ohne Fehler durchlaufen. Muster: `aufzug/zwei-mamas-2c/`.
 2. Danach selbst lesen: Die Prüfung sieht Aufbau, nicht ob die Geschichte gut ist.
 3. Nach dem Posten Kurve mit `python aufzug/kurve.py` auswerten und die Messwerte hier ergänzen.
 

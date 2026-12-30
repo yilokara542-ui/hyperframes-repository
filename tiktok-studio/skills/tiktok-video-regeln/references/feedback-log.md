@@ -6,6 +6,10 @@ Neueste Einträge oben. Format:
     - O-Ton: "..."
     - Regel: ... (dauerhaft | einmalig)
 
+## 2026-12-30 – Zwei Mamas Teil 2, zweite Fassung (Rausrennen, Happy End)
+- O-Ton: "viel zu langweilig", "keine Emotionen", "Die hook ist zu langweilig", Nachmachen "macht keinen Sinn und ist zu oberflächlich", "zeigt zu wenige Orte", "dass Ende soll nie ein Happy End sein", Plottwist "sehr unerwartet"
+- Regel: Abschnitt „Grusel und Ende“ in `horror.md` (dauerhaft). Neue Fassung: `aufzug/zwei-mamas-2c/`.
+
 ## 2026-12-29 – Zwei Mamas Teil 2, erste Fassung (Tür zuhalten)
 - O-Ton: "Zeige am Anfang wieder die Auswahl und wähle dann das zweite und baue darauf das Video auf", "Benutze passende soundeffekte und achte auf die Animation das alles stimmt", "Mache die ersten Sekunden am besten sodass Leute dran bleiben"
 - Regel: Fortsetzungen beginnen wieder mit der Auswahl (dauerhaft, ersetzt die Regel „höchstens kleine Einblendung“). Lösung für die schwachen Zahlen: Karten nur 2,5 s und über laufender Handlung.

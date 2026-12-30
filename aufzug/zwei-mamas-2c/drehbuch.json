@@ -1,0 +1,241 @@
+{
+ "titel": "Zwei Mamas, Teil 2 (offenes Ende)",
+ "ende": 67.6,
+ "raetsel_im_hook": 1,
+ "figuren": 5,
+ "klar": {
+  "gefahr": 0,
+  "betroffen": 0,
+  "schuetzen": 0
+ },
+ "hauptfrage": "Wer sind wir?",
+ "szenen": [
+  {
+   "t": 0,
+   "ort": "Schrank",
+   "bild": "Zwei Hände brechen durch die Schranktür, eine packt Mia. Darüber die Auswahl, Karte 2 leuchtet auf.",
+   "text": "Hilfe! Sie hat mich!",
+   "wer": "mia",
+   "art": "gefahr",
+   "neu": "Sie kommen durch die Tür",
+   "weil": null,
+   "figur": "gross",
+   "frage": [
+    "Kommen wir raus?"
+   ]
+  },
+  {
+   "t": 2.5,
+   "ort": "Flur",
+   "bild": "Wir treten die Tür auf, beide schreien und knallen gegen die Wand. Wir rennen zur Haustür.",
+   "text": "",
+   "wer": "",
+   "art": "entscheidung",
+   "neu": "Der Weg ist frei",
+   "weil": 0,
+   "weg": "Sprung aus dem Schrank"
+  },
+  {
+   "t": 5.0,
+   "ort": "Flur",
+   "bild": "Blitz. Im Garten stehen vier weitere Mamas im Regen und lächeln.",
+   "text": "Da draußen sind noch mehr!",
+   "wer": "mia",
+   "art": "wendung",
+   "neu": "Es sind viele",
+   "weil": 1,
+   "antwort": [
+    "Kommen wir raus?"
+   ],
+   "frage": [
+    "Wo sind wir sicher?"
+   ]
+  },
+  {
+   "t": 7.0,
+   "ort": "Flur",
+   "bild": "Zweiter Blitz: Sie stehen direkt vor uns. Wir schlagen die Tür zu.",
+   "text": "Ich kenne ein Versteck!",
+   "wer": "du",
+   "art": "schreck",
+   "neu": "Kein Weg nach draußen",
+   "weil": 2
+  },
+  {
+   "t": 9.5,
+   "ort": "Flur",
+   "bild": "Die zwei im Flur sitzen an der Wand, lächeln und stehen langsam auf.",
+   "text": "Lauft doch nicht weg.",
+   "wer": "w",
+   "art": "druck",
+   "neu": "Sie sind nicht verletzt",
+   "weil": 3
+  },
+  {
+   "t": 13.0,
+   "ort": "Küche",
+   "bild": "Mia steht am Nusskuchen, mit dem Rücken zu uns.",
+   "text": "Mia, komm!",
+   "wer": "du",
+   "art": "raetsel",
+   "neu": "Was macht sie da?",
+   "weil": 4,
+   "weg": "Flur zur Küche"
+  },
+  {
+   "t": 17.0,
+   "ort": "Wohnzimmer",
+   "bild": "Auf dem Fernseher läuft die Haustürkamera. Der Garten ist leer.",
+   "text": "Sie sind im Haus.",
+   "wer": "du",
+   "art": "wendung",
+   "neu": "Alle sind drin",
+   "weil": 5,
+   "weg": "Tür in der Küche"
+  },
+  {
+   "t": 22.0,
+   "ort": "Kinderzimmer",
+   "bild": "Wir schieben die Glastür zu und verstecken uns.",
+   "text": "",
+   "wer": "",
+   "art": "entscheidung",
+   "neu": "Versteck",
+   "weil": 6,
+   "weg": "Schiebetür"
+  },
+  {
+   "t": 25.0,
+   "ort": "Kinderzimmer",
+   "bild": "Hinter dem Milchglas laufen viele Gestalten vorbei, bleiben gleichzeitig stehen und drehen die Köpfe.",
+   "text": "",
+   "wer": "",
+   "art": "druck",
+   "neu": "Sie wissen, wo wir sind",
+   "weil": 7
+  },
+  {
+   "t": 30.0,
+   "ort": "Kinderzimmer",
+   "bild": "Es kaut jemand. Mia sitzt neben uns, Schokolade am Mund, Nusskuchen in der Hand.",
+   "text": "Mia? Du darfst doch keine Nüsse.",
+   "wer": "du",
+   "art": "raetsel",
+   "neu": "Mia ist allergisch",
+   "weil": 8,
+   "frage": [
+    "Wer ist dieses Mädchen?"
+   ]
+  },
+  {
+   "t": 35.4,
+   "ort": "Kinderzimmer",
+   "bild": "Blitz. Mia lächelt breit.",
+   "text": "Ich weiß.",
+   "wer": "mia",
+   "art": "wendung",
+   "neu": "Das ist nicht Mia",
+   "weil": 9,
+   "figur": "gross"
+  },
+  {
+   "t": 37.6,
+   "ort": "Kinderzimmer",
+   "bild": "Die Glastür fliegt auf. Wir verschwinden allein hinter dem Bücherregal.",
+   "text": "Kommt, Kinder.",
+   "wer": "w",
+   "art": "schreck",
+   "neu": "Flucht ohne Mia",
+   "weil": 10
+  },
+  {
+   "t": 41.0,
+   "ort": "Geheimtreppe",
+   "bild": "Eine geheime Treppe nach unten. Jemand schluchzt.",
+   "text": "",
+   "wer": "",
+   "art": "raetsel",
+   "neu": "Jemand ist im Keller",
+   "weil": 11,
+   "weg": "hinter dem Bücherregal"
+  },
+  {
+   "t": 45.6,
+   "ort": "Keller",
+   "bild": "Die echte Mama hält die echte Mia im Arm.",
+   "text": "Mama! Ich bin's!",
+   "wer": "du",
+   "art": "aufloesung",
+   "neu": "Die echte Familie lebt",
+   "weil": 12,
+   "weg": "Treppe",
+   "antwort": [
+    "Wer ist dieses Mädchen?"
+   ],
+   "frage": [
+    "Warum hat Mama Angst?"
+   ]
+  },
+  {
+   "t": 48.8,
+   "ort": "Keller",
+   "bild": "Mama starrt uns entsetzt an und hebt die Hand vor Mia.",
+   "text": "Nein! Bleib weg von uns!",
+   "wer": "echt",
+   "art": "schreck",
+   "neu": "Sie hat Angst vor uns",
+   "weil": 13,
+   "figur": "gross",
+   "frage": [
+    "Wer sind wir?"
+   ]
+  },
+  {
+   "t": 52.0,
+   "ort": "Keller",
+   "bild": "Aus dem Dunkeln tritt ein Junge mit unserer Jacke, unserem Gesicht und unserer Stimme.",
+   "text": "Mama? Wer ist das?",
+   "wer": "junge",
+   "art": "wendung",
+   "neu": "Ihr Sohn ist schon da",
+   "weil": 14,
+   "antwort": [
+    "Warum hat Mama Angst?"
+   ]
+  },
+  {
+   "t": 56.5,
+   "ort": "Keller",
+   "bild": "Wir schauen auf unsere eigenen Hände.",
+   "text": "",
+   "wer": "",
+   "art": "konsequenz",
+   "neu": "Wir sind eine Kopie",
+   "weil": 15,
+   "frage": [
+    "Was passiert mit der Familie?"
+   ]
+  },
+  {
+   "t": 59.7,
+   "ort": "Keller",
+   "bild": "Eine Hand auf unserer Schulter. Die falsche Mama lächelt stolz. Hinter ihr kommen die anderen, Mama schreit.",
+   "text": "Gut gemacht, mein Schatz. Nein!",
+   "wer": "w",
+   "art": "wendung",
+   "neu": "Wir haben sie hergeführt",
+   "weil": 16
+  },
+  {
+   "t": 64.2,
+   "ort": "Keller",
+   "bild": "KARTE Schwarz. Wer bist du?",
+   "text": "",
+   "wer": "",
+   "art": "karte",
+   "neu": "",
+   "weil": 17,
+   "karte": true
+  }
+ ]
+}
