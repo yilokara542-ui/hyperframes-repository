@@ -6,6 +6,11 @@ Neueste Einträge oben. Format:
     - O-Ton: "..."
     - Regel: ... (dauerhaft | einmalig)
 
+## 2026-12-30 – Zwei Mamas Teil 2, dritte Fassung (offenes Ende)
+- O-Ton: "Die Idee ist gut", "Der plottwist an sich ist gut", "Beim Rennen ist die Animation nicht gut genug", "die Mütter sind zu nah, sodass sie direkt die Kinder packen könnten", "das Video sieht zu zerquetscht aus", "paar Stellen sind kompellt ohne Ton das wirkt langweilig", "Nachdem runter in den Keller gegangen wird soll die Animation flüssiger sein", "alles Sinn ergeben und … sehr verständlich"
+- Nachgemessen: sieben Stellen unter −38 dB, Objektiv senkrecht 104°, Laufen war nur schnelles Gehen.
+- Regel: Abschnitt „Verständlich und fehlerfrei“ in `horror.md` (dauerhaft). Neue Fassung: `aufzug/zwei-mamas-2d/`.
+
 ## 2026-12-30 – Zwei Mamas Teil 2, zweite Fassung (Rausrennen, Happy End)
 - O-Ton: "viel zu langweilig", "keine Emotionen", "Die hook ist zu langweilig", Nachmachen "macht keinen Sinn und ist zu oberflächlich", "zeigt zu wenige Orte", "dass Ende soll nie ein Happy End sein", Plottwist "sehr unerwartet"
 - Regel: Abschnitt „Grusel und Ende“ in `horror.md` (dauerhaft). Neue Fassung: `aufzug/zwei-mamas-2c/`.

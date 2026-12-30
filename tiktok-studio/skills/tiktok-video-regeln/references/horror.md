@@ -21,7 +21,19 @@ Weniger erzählen, mehr zeigen. Animationsstil, Figuren und visuelle Identität 
 - **Geräusche:** nur über `aufzug/klang.py`, echte Aufnahmen aus `aufzug/geraeusche/`. Jedes braucht ein sichtbares Ereignis als Grund. Keine Wisch- oder Schreckeffekte, keine Wiederholung ohne Begründung, höchstens zwei gleichzeitig. Schritte liegen genau auf den Fußaufsätzen.
 - **Ton-Rangfolge:** Stimme, Handlungsgeräusch, Musik, Raumton. Musik leise hörbar, mindestens 8 dB unter der Stimme, tritt vor Enthüllungen zurück. Immer zusätzlich eine Fassung ohne Musik ausgeben, weil der Nutzer sich hier schon umentschieden hat.
 
-## Grusel und Ende (neueste Vorgabe des Nutzers, geht bei Widerspruch vor)
+## Verständlich und fehlerfrei (neueste Vorgabe des Nutzers, geht bei Widerspruch vor)
+„Das wichtige ist, dass die Zuschauer alles verstehen und keine komischen Sachen aus dem Video erkennen.“ Muster: `aufzug/zwei-mamas-2d/`.
+- **Sinn-Check jeder Szene vor dem Rendern:** Warum tut die Figur das? Warum greift der Verfolger nicht zu? Woher weiß der Zuschauer das? Fehlt eine Antwort im Bild, wird die Szene geändert.
+- **Verfolger halten glaubwürdigen Abstand:** mindestens 2,5 m oder ein sichtbares Hindernis (Tür mit Riegel, Glas, Regal). Wer uns packen könnte, braucht einen sichtbaren Grund, es nicht zu tun (bewusstlos, ausgesperrt, will uns gar nicht fangen).
+- **Rennen sieht nach Rennen aus:** Wege mit `lauf: 1` in `puppe.js` (große Schritte, hohe Knie, Vorlage, pumpende angewinkelte Arme). Kinder etwa 2–3 m/s. Nie schnelles Gehen als Rennen verkaufen.
+- **Bild nicht zerquetscht:** Objektiv senkrecht rund 85° (`TY = 1.01, TX = .570`, Shader `r*.7400`), Flure mindestens 3 m breit, Figuren nicht am Rand verzerrt oder ineinander.
+- **Keine tonlose Stelle:** durchgehend Raumton, Spannungsteppich und Atem. `ton.py` bricht die Freigabe ab, sobald ein Fenster von 0,5 s unter −38 dB liegt. Ersetzt „plötzliche Stille vor der Wendung“: leiser werden ja, stumm nie.
+- **Fahrten fließen:** Wege durch Türen und Treppen als eine durchgehende Kurve mit gleichmäßigem Tempo (`lin` in `K(...)`), kein Anhalten auf jeder Etappe. Leere Wand höchstens 0,8 s im Bild.
+- **Spannung steigt bis zur Wendung:** Jede Szene endet schlimmer, als sie begann. Der Plottwist ist der Höhepunkt und kommt im letzten Fünftel.
+- **Was die Wendung braucht, sieht man vorher deutlich** (Beispiel: eigenes Spiegelbild, damit man den Doppelgänger sofort erkennt).
+- Vor Abgabe das ganze Video in Einzelbildern ansehen: schwebende Teile, Hände vor Gesichtern, Körper in Wänden, plötzliches Auftauchen.
+
+## Grusel und Ende (Vorgabe des Nutzers)
 - **Nie ein Happy End.** Schluss ist immer offen und spannend oder eine überraschende Wendung, die neue Fragen aufwirft. Zuschauer sollen sich fragen, was passiert ist. Schlusskarte lädt zu Theorien ein.
 - **Jede Wendung überrascht und macht die Geschichte größer** (aus zwei werden viele, das Kind neben uns ist falsch, wir selbst sind falsch). Vorher mindestens ein Hinweis, der im Rückblick passt.
 - **Mehrere Orte:** mindestens vier verschiedene Räume, durch sichtbare Wege verbunden.
@@ -29,11 +41,11 @@ Weniger erzählen, mehr zeigen. Animationsstil, Figuren und visuelle Identität 
 - **Regeln der Wesen gelten von Anfang an.** Keine neue Fähigkeit mitten in der Geschichte, die vorher nicht zu sehen war (Beispiel: plötzliches Nachmachen).
 - **Hook:** im ersten Bild passiert schon etwas Gewaltsames oder Unmögliches (Hand bricht durch die Tür und packt das Kind), kein ruhiges Standbild.
 - **Flackerlicht und Blitze: höchstens drei Hell-Dunkel-Wechsel je Sekunde** (sonst gefährlich für Menschen mit Epilepsie). Gesichter in Schreckmomenten liegen in der hellen Phase.
-- Mittel, die funktionieren: Blitz zeigt etwas, beim zweiten Blitz ist es näher; Gestalten hinter Milchglas; Geräusch ohne sichtbare Quelle, dann langsames Umdrehen; plötzliche Stille vor der Wendung.
+- Mittel, die funktionieren: Blitz zeigt etwas, beim zweiten Blitz ist es näher; Gestalten hinter Milchglas; Geräusch ohne sichtbare Quelle, dann langsames Umdrehen; Spannungston, der kurz vor der Wendung abreißt (Raumton bleibt).
 
 ## Reihen
 - Eine Geschichte hat **höchstens zwei Teile** (Vorgabe des Nutzers). Teil 2 beendet die Reihe ohne neue Entscheidungskarte, das Ende bleibt aber offen (siehe oben), Schlusskarte mit einer Frage an die Zuschauer. Im `drehbuch.json` `"abschluss": true` setzen.
-- Teil 2 zeigt das Schlussbild von Teil 1 mit der Auswahl. Welche Antwort gewinnt, entscheidet der Nutzer; sonst nachfragen. Auch ohne Teil 1 verständlich. Beweise aus Teil 1 wieder aufgreifen. Muster: `aufzug/zwei-mamas-2c/`.
+- Teil 2 zeigt das Schlussbild von Teil 1 mit der Auswahl. Welche Antwort gewinnt, entscheidet der Nutzer; sonst nachfragen. Auch ohne Teil 1 verständlich. Beweise aus Teil 1 wieder aufgreifen. Muster: `aufzug/zwei-mamas-2d/`.
 - Musik wie in Teil 1.
 
 ## Messwerte aus dem eigenen Kanal (29.12.2026)
@@ -46,7 +58,7 @@ Weniger erzählen, mehr zeigen. Animationsstil, Figuren und visuelle Identität 
 - Schnitttempo ist nicht der Hebel: Die drei meistgesehenen Vorbildvideos (5,2, 4,4, 2,4 Mio.) haben 9–17 große Bildwechsel je Minute, V2 hatte 42.
 
 ## Pflicht vor jedem Rendern
-1. Geschichte als `aufzug/<name>/drehbuch.json` schreiben, `python aufzug/drehbuch.py` muss ohne Fehler durchlaufen. Muster: `aufzug/zwei-mamas-2c/`.
+1. Geschichte als `aufzug/<name>/drehbuch.json` schreiben, `python aufzug/drehbuch.py` muss ohne Fehler durchlaufen. Muster: `aufzug/zwei-mamas-2d/`.
 2. Danach selbst lesen: Die Prüfung sieht Aufbau, nicht ob die Geschichte gut ist.
 3. Nach dem Posten Kurve mit `python aufzug/kurve.py` auswerten und die Messwerte hier ergänzen.
 
