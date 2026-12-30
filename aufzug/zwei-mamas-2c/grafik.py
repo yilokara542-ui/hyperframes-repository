@@ -8,7 +8,7 @@ for k, c in F.items(): o += f"Style: {k},Montserrat ExtraBold,70,{c},&H0,&H00101
 o += "[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n"
 for t, k, _, a, b, T in P:
     for i, (s, w) in enumerate(T):
-        y = 1190 if t < 2.4 else 1400 if 48 < t < 52 else 1350
+        y = 1190 if t < 2.4 else 860 if 32 < t < 37 else 1400 if 48 < t < 52 else 1350
         if not s: continue
         e = T[i + 1][1] if i + 1 < len(T) else b + .15; g = ''; o += f"Dialogue: 0,{z(max(0, t + w - a - .05))},{z(t + e - a - .05)},{k},,0,0,0,,{{\\pos(540,{y}){g}}}{s}\n"
 (O / 'untertitel.ass').write_text(o)
