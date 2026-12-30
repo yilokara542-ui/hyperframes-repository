@@ -1,0 +1,244 @@
+{
+ "titel": "Mach nicht auf",
+ "ende": 82.5,
+ "raetsel_im_hook": 1,
+ "figuren": 3,
+ "klar": {
+  "gefahr": 0,
+  "betroffen": 0,
+  "schuetzen": 0
+ },
+ "hauptfrage": "Kommt die Polizei rechtzeitig?",
+ "szenen": [
+  {
+   "t": 0,
+   "ort": "Wohnzimmer",
+   "bild": "Es klopft. Der Moderator zeigt aus dem Fernseher auf uns, davor steht ein Koffer voller Geld mit dem Schild KANDIDAT 8. Der Countdown läuft.",
+   "text": "Nicht aufmachen! Bis Mitternacht! Dann gehört Ihnen die Million!",
+   "wer": "host",
+   "art": "druck",
+   "neu": "Wer nicht öffnet, gewinnt eine Million",
+   "weil": null,
+   "figur": "gross",
+   "frage": [
+    "Wer klopft da?"
+   ]
+  },
+  {
+   "t": 3.8,
+   "ort": "Wohnzimmer",
+   "bild": "Es klopft lauter, der Moderator schaut kurz zur Seite. Wir gehen durch den Flur zur Haustür, der Schlüssel steckt.",
+   "text": "",
+   "wer": "",
+   "art": "gefahr",
+   "neu": "Jemand will unbedingt herein",
+   "weil": 0
+  },
+  {
+   "t": 9.9,
+   "ort": "Flur",
+   "bild": "Blick durch den Spion: Eine Paketbotin steht im Schnee, dann fasst sie sich ans Ohr und schaut zur Seite.",
+   "text": "Paket für Sie! Bitte machen Sie auf!",
+   "wer": "pol",
+   "art": "hinweis",
+   "neu": "Sie spricht heimlich mit jemandem",
+   "weil": 1,
+   "figur": "gross",
+   "weg": "Durch den Flur gegangen"
+  },
+  {
+   "t": 15,
+   "ort": "Küche",
+   "bild": "Es schlägt gegen das Küchenfenster. Unsere Schwester Nele steht weinend im Schnee.",
+   "text": "Mach die Tür auf! Bitte!",
+   "wer": "nele",
+   "art": "druck",
+   "neu": "Jetzt bittet die eigene Schwester",
+   "weil": 2,
+   "figur": "gross",
+   "weg": "Durch das Wohnzimmer in die Küche gegangen",
+   "frage": [
+    "Lügt Nele?"
+   ]
+  },
+  {
+   "t": 20.7,
+   "ort": "Küche",
+   "bild": "Unsere Hand greift nach dem Fenster.",
+   "text": "Nele? Gehörst du auch zur Show?",
+   "wer": "ich",
+   "art": "entscheidung",
+   "neu": "Er will fast öffnen",
+   "weil": 3
+  },
+  {
+   "t": 23.3,
+   "ort": "Küche",
+   "bild": "Sie schreit, da fährt der Rollladen von allein herunter.",
+   "text": "Du bist nicht allein im Haus! Wer war das?",
+   "wer": "nele",
+   "art": "schreck",
+   "neu": "Jemand im Haus steuert den Rollladen",
+   "weil": 4,
+   "frage": [
+    "Wer ist noch im Haus?"
+   ]
+  },
+  {
+   "t": 28.9,
+   "ort": "Wohnzimmer",
+   "bild": "Der Moderator strahlt, der Countdown steht auf 40 Sekunden.",
+   "text": "Sehr gut! Nur noch vierzig Sekunden!",
+   "wer": "host",
+   "art": "druck",
+   "neu": "Die Zeit wird knapp",
+   "weil": 5,
+   "figur": "gross",
+   "weg": "Zurück ins Wohnzimmer gegangen"
+  },
+  {
+   "t": 34,
+   "ort": "Wohnzimmer",
+   "bild": "Wir nehmen die Show-Kamera von der Wand. Sie ist nur eine leere Hülle.",
+   "text": "Die Kamera ist leer!",
+   "wer": "ich",
+   "art": "hinweis",
+   "neu": "Die Show filmt uns gar nicht",
+   "weil": 6
+  },
+  {
+   "t": 36.5,
+   "ort": "Flur",
+   "bild": "Schläge gegen die Haustür. Im Schloss steckt kein Schlüssel mehr.",
+   "text": "Polizei! Machen Sie sofort auf!",
+   "wer": "pol",
+   "art": "gefahr",
+   "neu": "Die Polizei steht vor der Tür",
+   "weil": 7,
+   "weg": "Durch den Flur gerannt"
+  },
+  {
+   "t": 41,
+   "ort": "Flur",
+   "bild": "Durch den Spion: Die Paketbotin trägt jetzt Uniform, neben ihr steht Nele.",
+   "text": "Das ist doch die Paketbotin! Es gibt keine Show!",
+   "wer": "pol",
+   "art": "wendung",
+   "neu": "Beide wollten uns warnen",
+   "weil": 8,
+   "figur": "gross",
+   "antwort": [
+    "Wer klopft da?",
+    "Lügt Nele?"
+   ]
+  },
+  {
+   "t": 44.9,
+   "ort": "Flur",
+   "bild": "Vom Ende des Flurs antwortet der Fernseher auf das, was an der Tür gesagt wurde.",
+   "text": "Die ist doch nur Schauspielerin! Woher weiß er das?",
+   "wer": "host",
+   "art": "hinweis",
+   "neu": "Er hört uns zu",
+   "weil": 9
+  },
+  {
+   "t": 52,
+   "ort": "Wohnzimmer",
+   "bild": "Das gelbe Fernsehkabel läuft über den Boden bis unter die Tür vom Nebenzimmer, dort brennt Licht.",
+   "text": "Das Kabel geht ins Nebenzimmer.",
+   "wer": "ich",
+   "art": "wendung",
+   "neu": "Die Sendung kommt aus unserem Haus",
+   "weil": 10,
+   "weg": "Durch den Flur zurückgegangen"
+  },
+  {
+   "t": 57.9,
+   "ort": "Wohnzimmer",
+   "bild": "Wir starren auf die Tür.",
+   "text": "Er ist in meinem Haus!",
+   "wer": "ich",
+   "art": "schreck",
+   "neu": "Der Moderator ist im Nebenzimmer",
+   "weil": 11,
+   "antwort": [
+    "Wer ist noch im Haus?"
+   ],
+   "frage": [
+    "Kommen wir raus?"
+   ]
+  },
+  {
+   "t": 60.4,
+   "ort": "Wohnzimmer",
+   "bild": "Der Moderator lächelt aus dem Fernseher, steht auf und geht aus dem Bild. Hinter ihm hängen sieben durchgestrichene Fotos.",
+   "text": "Danke, dass Sie alles abgeschlossen haben.",
+   "wer": "host",
+   "art": "gefahr",
+   "neu": "Es gab schon sieben Kandidaten",
+   "weil": 12,
+   "figur": "gross"
+  },
+  {
+   "t": 66.2,
+   "ort": "Wohnzimmer",
+   "bild": "Die Klinke geht herunter. Er steht in der Tür.",
+   "text": "",
+   "wer": "",
+   "art": "schreck",
+   "neu": "Er kommt zu uns",
+   "weil": 13
+  },
+  {
+   "t": 70.3,
+   "ort": "Flur",
+   "bild": "Wir rütteln an der Haustür. Der Schlüssel fehlt, der Countdown ist abgelaufen, das Licht geht aus.",
+   "text": "",
+   "wer": "",
+   "art": "druck",
+   "neu": "Wir sind eingesperrt",
+   "weil": 14,
+   "weg": "Durch den Flur gerannt"
+  },
+  {
+   "t": 72.6,
+   "ort": "Flur",
+   "bild": "Er steht hinter uns und klimpert mit dem Schlüssel.",
+   "text": "Suchen Sie den Schlüssel?",
+   "wer": "host",
+   "art": "gefahr",
+   "neu": "Er hatte ihn die ganze Zeit",
+   "weil": 15,
+   "figur": "gross",
+   "antwort": [
+    "Kommen wir raus?"
+   ],
+   "frage": [
+    "Kommt die Polizei rechtzeitig?"
+   ]
+  },
+  {
+   "t": 75,
+   "ort": "Flur",
+   "bild": "Er kommt langsam näher. Schwarz.",
+   "text": "Sie sind Kandidat Nummer acht.",
+   "wer": "host",
+   "art": "wendung",
+   "neu": "Die Acht am Koffer war kein Gewinnplatz",
+   "weil": 16,
+   "figur": "gross"
+  },
+  {
+   "t": 79.6,
+   "ort": "Flur",
+   "bild": "Schwarz. Hättest du geöffnet?",
+   "text": "",
+   "wer": "",
+   "art": "karte",
+   "neu": "Offene Frage",
+   "weil": 17,
+   "karte": true
+  }
+ ]
+}

@@ -214,5 +214,10 @@ Neueste Einträge oben. Format:
 - Untertitel nie über Datum oder Schild legen, das der Zuschauer lesen soll. Licht schräg von vorn, sonst wirkt der Haarschatten wie ein Bart
 - Rückmeldung des Nutzers: „Mir gefällt das Thema nicht nenne mir weitere Themen“. Grund nicht genannt. Folge: Thema nicht weiterführen, bei neuen Vorschlägen Abstand zu Beerdigung, Sarg und Grab halten, kein Video ohne Auswahl durch den Nutzer
 
+## 2026-12-30 – „Mach nicht auf“ (aufzug/mach-nicht-auf)
+- O-Ton: „Mache mir ein komplettes Video mit der nr1“ (Idee 1 aus der zweiten Themenrunde, Betrug, 82,5 s)
+- Beim Bauen gelernt: Ein sichtbarer Countdown hält die Spannung und muss mit dem gesprochenen Text übereinstimmen. Eine Requisite führt den Blick zur Wendung (gelbes Kabel bis unter die Tür). Dieselbe Figur in zwei Rollen (Paketbotin, Polizistin) an Gesicht und Zopf erkennbar lassen
+- Rückmeldung des Nutzers zum fertigen Video: steht noch aus
+
 ## Offene Entscheidungen des Nutzers
 - keine

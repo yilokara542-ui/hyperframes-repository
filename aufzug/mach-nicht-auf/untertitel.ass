@@ -1,0 +1,41 @@
+[Script Info]
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: host,Montserrat ExtraBold,70,&H0066D6FF,&H0,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,7,2,5,70,70,0,1
+Style: ich,Montserrat ExtraBold,70,&H00FFFFFF,&H0,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,7,2,5,70,70,0,1
+Style: pol,Montserrat ExtraBold,70,&H00FFD9A0,&H0,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,7,2,5,70,70,0,1
+Style: nele,Montserrat ExtraBold,70,&H00C9A6FF,&H0,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,7,2,5,70,70,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.22,0:00:01.53,host,,0,0,0,,{\pos(540,1690)}NICHT AUFMACHEN!
+Dialogue: 0,0:00:01.53,0:00:02.92,host,,0,0,0,,{\pos(540,1690)}Bis Mitternacht!
+Dialogue: 0,0:00:02.92,0:00:04.97,host,,0,0,0,,{\pos(540,1690)}Dann gehört Ihnen die Million!
+Dialogue: 0,0:00:09.87,0:00:11.10,pol,,0,0,0,,{\pos(540,1290)}Paket für Sie!
+Dialogue: 0,0:00:11.10,0:00:12.36,pol,,0,0,0,,{\pos(540,1290)}Bitte machen Sie auf!
+Dialogue: 0,0:00:12.47,0:00:14.07,ich,,0,0,0,,{\pos(540,1290)}Eine Paketbotin?
+Dialogue: 0,0:00:14.07,0:00:15.12,ich,,0,0,0,,{\pos(540,1290)}Um Mitternacht?
+Dialogue: 0,0:00:17.68,0:00:19.25,nele,,0,0,0,,{\pos(540,1400)}MACH DIE TÜR AUF!
+Dialogue: 0,0:00:19.25,0:00:20.47,nele,,0,0,0,,{\pos(540,1400)}BITTE!
+Dialogue: 0,0:00:20.68,0:00:21.68,ich,,0,0,0,,{\pos(540,1400)}Nele?
+Dialogue: 0,0:00:21.68,0:00:23.08,ich,,0,0,0,,{\pos(540,1400)}Gehörst du auch zur Show?
+Dialogue: 0,0:00:23.29,0:00:25.30,nele,,0,0,0,,{\pos(540,1400)}DU BIST NICHT ALLEIN IM HAUS!
+Dialogue: 0,0:00:26.39,0:00:27.40,ich,,0,0,0,,{\pos(540,1400)}Wer war das?
+Dialogue: 0,0:00:28.88,0:00:29.82,host,,0,0,0,,{\pos(540,1690)}Sehr gut!
+Dialogue: 0,0:00:29.82,0:00:31.73,host,,0,0,0,,{\pos(540,1690)}Nur noch vierzig Sekunden!
+Dialogue: 0,0:00:34.49,0:00:35.78,ich,,0,0,0,,{\pos(540,1400)}Die Kamera ist leer!
+Dialogue: 0,0:00:37.07,0:00:38.01,pol,,0,0,0,,{\pos(540,1400)}POLIZEI!
+Dialogue: 0,0:00:38.01,0:00:39.70,pol,,0,0,0,,{\pos(540,1400)}MACHEN SIE SOFORT AUF!
+Dialogue: 0,0:00:40.99,0:00:42.66,ich,,0,0,0,,{\pos(540,1500)}Das ist doch die Paketbotin!
+Dialogue: 0,0:00:42.88,0:00:44.32,pol,,0,0,0,,{\pos(540,1500)}ES GIBT KEINE SHOW!
+Dialogue: 0,0:00:44.90,0:00:47.20,host,,0,0,0,,{\pos(540,1400)}Die ist doch nur Schauspielerin!
+Dialogue: 0,0:00:47.59,0:00:48.93,ich,,0,0,0,,{\pos(540,1400)}Woher weiß er das?
+Dialogue: 0,0:00:53.78,0:00:55.36,ich,,0,0,0,,{\pos(540,1400)}Das Kabel geht …
+Dialogue: 0,0:00:55.36,0:00:56.64,ich,,0,0,0,,{\pos(540,1400)}ins Nebenzimmer.
+Dialogue: 0,0:00:57.89,0:00:59.42,ich,,0,0,0,,{\pos(540,1400)}ER IST IN MEINEM HAUS!
+Dialogue: 0,0:01:00.39,0:01:01.73,host,,0,0,0,,{\pos(540,1690)}Danke, dass Sie alles
+Dialogue: 0,0:01:01.73,0:01:03.02,host,,0,0,0,,{\pos(540,1690)}abgeschlossen haben.
+Dialogue: 0,0:01:12.63,0:01:14.00,host,,0,0,0,,{\pos(540,1400)}Suchen Sie den Schlüssel?
+Dialogue: 0,0:01:14.99,0:01:16.89,host,,0,0,0,,{\pos(540,1400)}Sie sind Kandidat
+Dialogue: 0,0:01:16.89,0:01:17.99,host,,0,0,0,,{\pos(540,1400)}Nummer acht.

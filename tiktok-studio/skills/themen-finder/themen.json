@@ -1,8 +1,8 @@
 {
  "stand": "2026-12-30",
  "zuletzt_genres": [
-  "horror",
-  "krimi"
+  "krimi",
+  "betrug"
  ],
  "ideen": [
   {
@@ -1757,7 +1757,8 @@
    },
    "orte": 3,
    "figuren": 3,
-   "aehnlich": ""
+   "aehnlich": "",
+   "feedback": "Vom Nutzer ausgewählt, Video gebaut am 30.12.2026, Rückmeldung steht aus"
   },
   {
    "titel": "Zwei Töchter",
