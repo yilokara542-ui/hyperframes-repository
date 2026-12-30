@@ -24,6 +24,7 @@ Kurzfilm (92 s, 1080×1920) in 3D-Ich-Perspektive, gerendert mit three.js in Hea
 | `zwei-mamas-2c/` | „Zwei Mamas“, Teil 2 mit offenem Ende (sechs Orte, zwei Wendungen) |
 | `zwei-mamas-2b/` | „Zwei Mamas“, Teil 2 mit Antwort 2 (Rausrennen), Anfang mit Auswahlkarten, Muster für Fortsetzungen |
 | `zwei-mamas-2/` | „Zwei Mamas“, Teil 2 (Abschluss), nutzt Wohnung und Köpfe aus Teil 1 mit dem neuen Bewegungssystem |
+| `beerdigung/` | „Meine Beerdigung“ (Krimi), Muster für eine ganz neue Welt mit drei Orten, Hemd und Krawatte über Eckpunktfarben (`anzug`) |
 | `hundert/` | „Hundert“ (Verstecken), Muster für die Qualitätsregeln 3.0 |
 | `messung.py` | Bewegung, Schnitte, Lautheit fremder Videos messen |
 

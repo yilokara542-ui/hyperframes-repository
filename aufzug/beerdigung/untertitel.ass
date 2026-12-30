@@ -1,0 +1,38 @@
+[Script Info]
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: lina,Montserrat ExtraBold,70,&H00C9A6FF,&H0,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,7,2,5,70,70,0,1
+Style: ich,Montserrat ExtraBold,70,&H00FFFFFF,&H0,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,7,2,5,70,70,0,1
+Style: frau,Montserrat ExtraBold,70,&H009AAAFF,&H0,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,7,2,5,70,70,0,1
+Style: best,Montserrat ExtraBold,70,&H008CE6FF,&H0,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,7,2,5,70,70,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.06,0:00:01.19,lina,,0,0,0,,{\pos(540,1400)}PAPA?!
+Dialogue: 0,0:00:01.19,0:00:02.78,lina,,0,0,0,,{\pos(540,1400)}DU BIST DOCH TOT!
+Dialogue: 0,0:00:02.97,0:00:04.71,ich,,0,0,0,,{\pos(540,1400)}Wer liegt dann in dem Sarg?
+Dialogue: 0,0:00:06.36,0:00:07.90,frau,,0,0,0,,{\pos(540,1550)}Du bist zu früh.
+Dialogue: 0,0:00:11.97,0:00:13.29,best,,0,0,0,,{\pos(540,1400)}In Ihrem Auto
+Dialogue: 0,0:00:13.29,0:00:14.86,best,,0,0,0,,{\pos(540,1400)}lag ein Toter.
+Dialogue: 0,0:00:14.86,0:00:16.50,best,,0,0,0,,{\pos(540,1400)}Mit Ihrem Ausweis.
+Dialogue: 0,0:00:16.88,0:00:18.71,ich,,0,0,0,,{\pos(540,1400)}Mein Auto steht doch draußen!
+Dialogue: 0,0:00:20.09,0:00:21.21,lina,,0,0,0,,{\pos(540,1400)}Papa …
+Dialogue: 0,0:00:21.21,0:00:22.42,lina,,0,0,0,,{\pos(540,1400)}Onkel Ben hat den Sarg
+Dialogue: 0,0:00:22.42,0:00:23.74,lina,,0,0,0,,{\pos(540,1400)}ganz allein getragen.
+Dialogue: 0,0:00:27.60,0:00:29.45,ich,,0,0,0,,{\pos(305,1400)}13. Januar …
+Dialogue: 0,0:00:29.45,0:00:30.53,ich,,0,0,0,,{\pos(305,1400)}Das ist heute.
+Dialogue: 0,0:00:32.00,0:00:33.70,frau,,0,0,0,,{\pos(540,1400)}Nicht aufmachen, Schatz.
+Dialogue: 0,0:00:36.68,0:00:37.92,ich,,0,0,0,,{\pos(540,1550)}ER IST LEER!
+Dialogue: 0,0:00:39.49,0:00:40.48,frau,,0,0,0,,{\pos(540,1400)}Noch.
+Dialogue: 0,0:00:41.59,0:00:43.83,frau,,0,0,0,,{\pos(540,1400)}Einen Toten sucht doch niemand.
+Dialogue: 0,0:00:44.98,0:00:46.56,lina,,0,0,0,,{\pos(540,1400)}PAPA, LAUF!
+Dialogue: 0,0:00:51.69,0:00:52.87,lina,,0,0,0,,{\pos(540,1400)}DURCHS FENSTER!
+Dialogue: 0,0:00:52.87,0:00:53.59,lina,,0,0,0,,{\pos(540,1400)}SCHNELL!
+Dialogue: 0,0:00:57.79,0:00:59.17,lina,,0,0,0,,{\pos(540,1400)}Hier lang, Papa!
+Dialogue: 0,0:01:04.39,0:01:05.79,ich,,0,0,0,,{\pos(540,1400)}Lina …
+Dialogue: 0,0:01:05.79,0:01:07.34,ich,,0,0,0,,{\pos(540,1400)}Woher kennst du den Weg?
+Dialogue: 0,0:01:08.39,0:01:10.27,lina,,0,0,0,,{\pos(540,1400)}Da schläft mein erster Papa.
+Dialogue: 0,0:01:17.20,0:01:18.42,frau,,0,0,0,,{\pos(540,1400)}Danke, Lina.
+Dialogue: 0,0:01:18.42,0:01:19.43,frau,,0,0,0,,{\pos(540,1400)}Geh schlafen.
+Dialogue: 0,0:01:20.30,0:01:21.54,lina,,0,0,0,,{\pos(540,1400)}Gute Nacht, Papa.

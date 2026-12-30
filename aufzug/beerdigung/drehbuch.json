@@ -1,0 +1,291 @@
+{
+ "titel": "Meine Beerdigung",
+ "ende": 86,
+ "raetsel_im_hook": 1,
+ "figuren": 5,
+ "klar": {
+  "gefahr": 0,
+  "betroffen": 0,
+  "schuetzen": 0
+ },
+ "hauptfrage": "Wusste Lina es?",
+ "szenen": [
+  {
+   "t": 0,
+   "ort": "Trauerzimmer",
+   "bild": "Wir stoßen die Doppeltür auf. Lina steht groß vor uns, dahinter ein Sarg mit unserem Namen und unserem Foto. Alle drehen sich um, ein Glas zerspringt.",
+   "text": "Papa?! Du bist doch tot!",
+   "wer": "lina",
+   "art": "schreck",
+   "neu": "Meine Familie hält meine Beerdigung ab",
+   "weil": null,
+   "figur": "gross",
+   "frage": [
+    "Wer liegt im Sarg?"
+   ]
+  },
+  {
+   "t": 3,
+   "ort": "Trauerzimmer",
+   "bild": "Wir gehen auf den Sarg zu.",
+   "text": "Wer liegt dann in dem Sarg?",
+   "wer": "ich",
+   "art": "druck",
+   "neu": "Da muss jemand drin sein",
+   "weil": 0
+  },
+  {
+   "t": 6.4,
+   "ort": "Trauerzimmer",
+   "bild": "Die Ehefrau freut sich nicht, sie steht starr am Sarg.",
+   "text": "Du bist zu früh.",
+   "wer": "frau",
+   "art": "hinweis",
+   "neu": "Sie hat mich erwartet, nur später",
+   "weil": 1,
+   "figur": "gross",
+   "frage": [
+    "Was planen sie?"
+   ]
+  },
+  {
+   "t": 8.8,
+   "ort": "Trauerzimmer",
+   "bild": "Ben geht an uns vorbei, schließt die Doppeltür und dreht den Schlüssel um.",
+   "text": "",
+   "wer": "",
+   "art": "gefahr",
+   "neu": "Wir sind eingesperrt",
+   "weil": 2
+  },
+  {
+   "t": 12,
+   "ort": "Trauerzimmer",
+   "bild": "Der Bestatter beugt sich vor.",
+   "text": "In Ihrem Auto lag ein Toter. Mit Ihrem Ausweis.",
+   "wer": "best",
+   "art": "hinweis",
+   "neu": "Angeblich starb ich im Auto",
+   "weil": 0,
+   "figur": "gross"
+  },
+  {
+   "t": 16.9,
+   "ort": "Trauerzimmer",
+   "bild": "Blick auf den Sarg.",
+   "text": "Mein Auto steht doch draußen!",
+   "wer": "ich",
+   "art": "wendung",
+   "neu": "Der Bestatter lügt",
+   "weil": 4
+  },
+  {
+   "t": 20.1,
+   "ort": "Trauerzimmer",
+   "bild": "Lina kommt nah heran und flüstert. Dann steht Ben grinsend an der Tür.",
+   "text": "Papa... Onkel Ben hat den Sarg ganz allein getragen.",
+   "wer": "lina",
+   "art": "hinweis",
+   "neu": "Der Sarg ist viel zu leicht",
+   "weil": 0,
+   "figur": "gross"
+  },
+  {
+   "t": 27.6,
+   "ort": "Trauerzimmer",
+   "bild": "Das Handy neben dem Schild: beide zeigen den 13. Januar.",
+   "text": "Dreizehnter Januar... das ist heute.",
+   "wer": "ich",
+   "art": "druck",
+   "neu": "Mein Todestag ist heute",
+   "weil": 0
+  },
+  {
+   "t": 32,
+   "ort": "Trauerzimmer",
+   "bild": "Die Frau hebt warnend die Hand.",
+   "text": "Nicht aufmachen, Schatz.",
+   "wer": "frau",
+   "art": "gefahr",
+   "neu": "Sie will es verhindern",
+   "weil": 7,
+   "figur": "gross"
+  },
+  {
+   "t": 36.2,
+   "ort": "Trauerzimmer",
+   "bild": "Wir heben den Deckel an: weiße Polster, ein Kissen, niemand.",
+   "text": "Er ist leer!",
+   "wer": "ich",
+   "art": "wendung",
+   "neu": "Im Sarg liegt niemand",
+   "weil": 8,
+   "antwort": [
+    "Wer liegt im Sarg?"
+   ],
+   "frage": [
+    "Für wen ist der Sarg?"
+   ]
+  },
+  {
+   "t": 39.5,
+   "ort": "Trauerzimmer",
+   "bild": "Die Frau lächelt.",
+   "text": "Noch.",
+   "wer": "frau",
+   "art": "schreck",
+   "neu": "Der Sarg ist für mich, heute Nacht",
+   "weil": 9,
+   "figur": "gross",
+   "antwort": [
+    "Für wen ist der Sarg?"
+   ],
+   "frage": [
+    "Kommen wir raus?"
+   ]
+  },
+  {
+   "t": 41.6,
+   "ort": "Trauerzimmer",
+   "bild": "Alle drei kommen näher.",
+   "text": "Einen Toten sucht doch niemand.",
+   "wer": "frau",
+   "art": "druck",
+   "neu": "Deshalb haben sie mich für tot erklärt",
+   "weil": 10,
+   "antwort": [
+    "Was planen sie?"
+   ]
+  },
+  {
+   "t": 45,
+   "ort": "Trauerzimmer",
+   "bild": "Lina steht an ihrer Zimmertür und winkt.",
+   "text": "Papa, lauf!",
+   "wer": "lina",
+   "art": "entscheidung",
+   "neu": "Lina zeigt einen Ausweg",
+   "weil": 11,
+   "figur": "gross"
+  },
+  {
+   "t": 48.2,
+   "ort": "Linas Zimmer",
+   "bild": "Tür zu, Riegel vor. Fäuste hämmern dagegen.",
+   "text": "",
+   "wer": "",
+   "art": "gefahr",
+   "neu": "Sie sind direkt hinter uns",
+   "weil": 12,
+   "weg": "Durch die Kinderzimmertür gerannt"
+  },
+  {
+   "t": 51.7,
+   "ort": "Linas Zimmer",
+   "bild": "Lina zeigt auf das Fenster, stößt es auf und klettert hinaus.",
+   "text": "Durchs Fenster! Schnell!",
+   "wer": "lina",
+   "art": "entscheidung",
+   "neu": "Der Weg führt in den Garten",
+   "weil": 13,
+   "figur": "gross"
+  },
+  {
+   "t": 57.8,
+   "ort": "Garten",
+   "bild": "Lina läuft im Regen voraus über Trittsteine.",
+   "text": "Hier lang, Papa!",
+   "wer": "lina",
+   "art": "druck",
+   "neu": "Sie kennt den Weg genau",
+   "weil": 14,
+   "weg": "Durch das Fenster geklettert",
+   "frage": [
+    "Woher kennt Lina den Weg?"
+   ]
+  },
+  {
+   "t": 61.9,
+   "ort": "Garten",
+   "bild": "Blitz. Ein offenes Grab, auf dem Kreuz stehen mein Name und das heutige Datum.",
+   "text": "",
+   "wer": "",
+   "art": "schreck",
+   "neu": "Das Grab ist schon fertig",
+   "weil": 15
+  },
+  {
+   "t": 65,
+   "ort": "Garten",
+   "bild": "Lina steht ruhig im Regen.",
+   "text": "Lina... woher kennst du den Weg?",
+   "wer": "ich",
+   "art": "hinweis",
+   "neu": "Sie hat keine Angst mehr",
+   "weil": 16
+  },
+  {
+   "t": 68.4,
+   "ort": "Garten",
+   "bild": "Sie zeigt auf ein altes Kreuz: MARTIN, ebenfalls 13. Januar.",
+   "text": "Da schläft mein erster Papa.",
+   "wer": "lina",
+   "art": "wendung",
+   "neu": "Ich bin nicht der erste Papa",
+   "weil": 17,
+   "figur": "gross",
+   "antwort": [
+    "Woher kennt Lina den Weg?"
+   ],
+   "frage": [
+    "Wusste Lina es?"
+   ]
+  },
+  {
+   "t": 72.4,
+   "ort": "Garten",
+   "bild": "Mit Laterne und Schaufel kommen die drei um die Hecke, Lina geht zu ihnen.",
+   "text": "",
+   "wer": "",
+   "art": "gefahr",
+   "neu": "Es gibt keinen Ausweg mehr",
+   "weil": 18,
+   "antwort": [
+    "Kommen wir raus?"
+   ]
+  },
+  {
+   "t": 77.2,
+   "ort": "Garten",
+   "bild": "Die Frau streicht Lina über den Kopf.",
+   "text": "Danke, Lina. Geh schlafen.",
+   "wer": "frau",
+   "art": "wendung",
+   "neu": "Lina hat mich hergeführt",
+   "weil": 19,
+   "figur": "gross"
+  },
+  {
+   "t": 80.3,
+   "ort": "Garten",
+   "bild": "Lina winkt und lächelt. Schwarz, die Schaufel sticht in die Erde.",
+   "text": "Gute Nacht, Papa.",
+   "wer": "lina",
+   "art": "schreck",
+   "neu": "Es ist zu spät",
+   "weil": 20,
+   "figur": "gross"
+  },
+  {
+   "t": 83,
+   "ort": "Garten",
+   "bild": "Schwarz. Wusste Lina es?",
+   "text": "",
+   "wer": "",
+   "art": "karte",
+   "neu": "Offene Frage",
+   "weil": 21,
+   "karte": true
+  }
+ ]
+}
