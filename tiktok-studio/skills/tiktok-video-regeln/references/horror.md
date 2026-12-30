@@ -31,6 +31,9 @@ Weniger erzählen, mehr zeigen. Animationsstil, Figuren und visuelle Identität 
 - **Fahrten fließen:** Wege durch Türen und Treppen als eine durchgehende Kurve mit gleichmäßigem Tempo (`lin` in `K(...)`), kein Anhalten auf jeder Etappe. Leere Wand höchstens 0,8 s im Bild.
 - **Spannung steigt bis zur Wendung:** Jede Szene endet schlimmer, als sie begann. Der Plottwist ist der Höhepunkt und kommt im letzten Fünftel.
 - **Was die Wendung braucht, sieht man vorher deutlich** (Beispiel: eigenes Spiegelbild, damit man den Doppelgänger sofort erkennt).
+- **Beine dürfen sich nie verdrehen oder kreuzen:** Drehungen laufen über kleine Schritte (höchstens 60° je Schritt, äußerer Fuß zuerst), der Körper folgt den Füßen. `bewegung.js` meldet unter `BEINE` die schlechten Bilder, erlaubt sind **0** bei jeder Figur.
+- **Niemand taucht aus dem Nichts auf:** Kommt eine Figur dazu, sieht man ihren Weg (Tür geht auf, Treppe herunter, erst Beine, dann Gesicht). Ihr Kommen selbst ist eine Spannungsszene: Geräusch, Reaktion der anderen, wir drehen uns um, sie kommt Schritt für Schritt näher. Kein Versetzen, solange der Zuschauer nicht wusste, dass sie in der Nähe ist.
+- **Sätze am Höhepunkt sagen direkt, was los ist** („Du bist nicht mein Sohn!“ statt „Mein Sohn ist hier!“). Muss man über einen Satz nachdenken, wird er ersetzt.
 - Vor Abgabe das ganze Video in Einzelbildern ansehen: schwebende Teile, Hände vor Gesichtern, Körper in Wänden, plötzliches Auftauchen.
 
 ## Grusel und Ende (Vorgabe des Nutzers)

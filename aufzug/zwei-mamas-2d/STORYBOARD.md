@@ -1,6 +1,6 @@
-# Zwei Mamas, Teil 2: korrigierte Fassung (76,4 s)
+# Zwei Mamas, Teil 2 (83,6 s)
 
-Antwort 2 (Rausrennen). Nach Kritik des Nutzers: glaubwürdiger Abstand bei der Verfolgung, echter Laufzyklus, natürlicheres Objektiv, kein Moment ohne Ton, durchgehende Fahrt in den Keller, Spiegel als Hinweis auf die Wendung.
+Antwort 2 (Rausrennen). Sechs Orte, zwei Wendungen: Das Mädchen neben uns ist nicht Mia, und wir selbst sind auch nicht echt.
 
 | Zeit | Ort | Bild | Text |
 |---|---|---|---|
@@ -20,10 +20,13 @@ Antwort 2 (Rausrennen). Nach Kritik des Nutzers: glaubwürdiger Abstand bei der 
 | 43.3 | Kinderzimmer | Mia geht zur Glastür, ruft die Mamas und lässt sie herein. | Mama! Hier sind wir! Kommt, Kinder. |
 | 47.5 | Geheimtreppe | Hinter dem Bücherregal ist unser Versteck. Sie rennen los, das Regal schließt sich vor ihnen. Unten schluchzt jemand. |  |
 | 53 | Keller | Die echte Mama hält die echte Mia im Arm. | Mama! Ich bin's! |
-| 56.2 | Keller | Mama springt auf, stellt sich vor Mia und schreit uns an. | Nein! Bleib weg von uns! Mein Sohn ist hier! |
-| 60.5 | Keller | Aus dem Dunkeln tritt der Junge, den wir aus dem Spiegel kennen. | Mama? Wer ist das? |
-| 64.2 | Keller | Wir schauen auf unsere eigenen Hände. Hinter uns kommen Schritte die Treppe herunter. |  |
-| 67.7 | Keller | Eine Hand auf unserer Schulter. Die falsche Mama ist stolz auf uns. Alle gehen auf die Familie zu, das Licht platzt. | Gut gemacht, mein Schatz. Nein! |
-| 73.6 | Keller | Schwarz. Wer bist du? |  |
+| 56.2 | Keller | Mama springt auf, stellt sich vor Mia und schreit uns an. | Nein! Bleib weg von uns! Du bist nicht mein Sohn! |
+| 61.4 | Keller | Aus dem Dunkeln tritt der Junge, den wir aus dem Spiegel kennen. | Mama? Wer ist das? |
+| 65.2 | Keller | Wir schauen auf unsere eigenen Hände. |  |
+| 67.5 | Keller | Oben schiebt jemand das Bücherregal auf. Das Licht flackert, die Familie starrt an uns vorbei zur Treppe. |  |
+| 70 | Keller | Wir drehen uns um. Die falsche Mama kommt Stufe für Stufe herunter, hinter ihr die falsche Mia und die anderen Mamas. |  |
+| 74.7 | Keller | Sie bleibt vor uns stehen, legt uns die Hand auf die Schulter und lächelt stolz. | Gut gemacht, mein Schatz. |
+| 78.5 | Keller | Sie gehen an uns vorbei auf die Familie zu. Die Glühbirne platzt. | Nein! |
+| 80.9 | Keller | Schwarz. Wer bist du? |  |
 
-Bauen: erst `python schnitt.py mia mia2 mama du echt echt2 falsch` (legt die wav-Dateien an), dann `bash alles.sh`.
+Bauen: erst `python schnitt.py mia mia2 mama du echt echt3 falsch` (legt die wav-Dateien an), dann `bash alles.sh`.

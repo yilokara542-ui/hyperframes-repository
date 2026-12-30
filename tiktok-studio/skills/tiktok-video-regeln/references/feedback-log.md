@@ -6,6 +6,11 @@ Neueste Einträge oben. Format:
     - O-Ton: "..."
     - Regel: ... (dauerhaft | einmalig)
 
+## 2026-12-30 – Zwei Mamas Teil 2, vierte Fassung
+- O-Ton: "bei der Animation verdrehen sich manchmal die Beine", "mein Sohn ist hier" "verwirrt und macht die Story schlechte", "Das aus dem nichts die Mutter da ist ist verwirrend, zeige wie die anderen Mütter unten in den Keller kommen und baue da nochmal Spannung auf"
+- Nachgemessen: Füße bis 179° gegen den Körper verdreht, Mia in 109 Prüfbildern mit gekreuzten Beinen. Ursache: Füße und Körper drehten in verschiedene Richtungen.
+- Regel: drei Punkte in „Verständlich und fehlerfrei“ in `horror.md` (dauerhaft). `puppe.js` kann jetzt Treppen steigen (`boden`, `rast`, `hoehe`).
+
 ## 2026-12-30 – Zwei Mamas Teil 2, dritte Fassung (offenes Ende)
 - O-Ton: "Die Idee ist gut", "Der plottwist an sich ist gut", "Beim Rennen ist die Animation nicht gut genug", "die Mütter sind zu nah, sodass sie direkt die Kinder packen könnten", "das Video sieht zu zerquetscht aus", "paar Stellen sind kompellt ohne Ton das wirkt langweilig", "Nachdem runter in den Keller gegangen wird soll die Animation flüssiger sein", "alles Sinn ergeben und … sehr verständlich"
 - Nachgemessen: sieben Stellen unter −38 dB, Objektiv senkrecht 104°, Laufen war nur schnelles Gehen.

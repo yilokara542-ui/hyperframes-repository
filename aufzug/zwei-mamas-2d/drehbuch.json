@@ -1,6 +1,6 @@
 {
- "titel": "Zwei Mamas, Teil 2 (korrigiert)",
- "ende": 76.4,
+ "titel": "Zwei Mamas, Teil 2 (Treppen-Ende)",
+ "ende": 83.6,
  "raetsel_im_hook": 1,
  "figuren": 5,
  "klar": {
@@ -208,17 +208,17 @@
    "t": 56.2,
    "ort": "Keller",
    "bild": "Mama springt auf, stellt sich vor Mia und schreit uns an.",
-   "text": "Nein! Bleib weg von uns! Mein Sohn ist hier!",
+   "text": "Nein! Bleib weg von uns! Du bist nicht mein Sohn!",
    "wer": "echt",
    "art": "wendung",
-   "neu": "Sie hat Angst vor uns",
+   "neu": "Sie sagt, wir sind nicht ihr Sohn",
    "weil": 15,
    "frage": [
     "Wer sind wir?"
    ]
   },
   {
-   "t": 60.5,
+   "t": 61.4,
    "ort": "Keller",
    "bild": "Aus dem Dunkeln tritt der Junge, den wir aus dem Spiegel kennen.",
    "text": "Mama? Wer ist das?",
@@ -228,9 +228,9 @@
    "weil": 16
   },
   {
-   "t": 64.2,
+   "t": 65.2,
    "ort": "Keller",
-   "bild": "Wir schauen auf unsere eigenen Hände. Hinter uns kommen Schritte die Treppe herunter.",
+   "bild": "Wir schauen auf unsere eigenen Hände.",
    "text": "",
    "wer": "",
    "art": "druck",
@@ -238,28 +238,58 @@
    "weil": 17
   },
   {
-   "t": 67.7,
+   "t": 67.5,
    "ort": "Keller",
-   "bild": "Eine Hand auf unserer Schulter. Die falsche Mama ist stolz auf uns. Alle gehen auf die Familie zu, das Licht platzt.",
-   "text": "Gut gemacht, mein Schatz. Nein!",
-   "wer": "w",
-   "art": "wendung",
-   "neu": "Wir haben sie hergeführt",
+   "bild": "Oben schiebt jemand das Bücherregal auf. Das Licht flackert, die Familie starrt an uns vorbei zur Treppe.",
+   "text": "",
+   "wer": "",
+   "art": "gefahr",
+   "neu": "Sie haben das Versteck gefunden",
    "weil": 18,
-   "figur": "gross",
    "antwort": [
     "Finden sie uns hier unten?"
    ]
   },
   {
-   "t": 73.6,
+   "t": 70,
+   "ort": "Keller",
+   "bild": "Wir drehen uns um. Die falsche Mama kommt Stufe für Stufe herunter, hinter ihr die falsche Mia und die anderen Mamas.",
+   "text": "",
+   "wer": "",
+   "art": "druck",
+   "neu": "Es gibt keinen Ausweg",
+   "weil": 19
+  },
+  {
+   "t": 74.7,
+   "ort": "Keller",
+   "bild": "Sie bleibt vor uns stehen, legt uns die Hand auf die Schulter und lächelt stolz.",
+   "text": "Gut gemacht, mein Schatz.",
+   "wer": "w",
+   "art": "wendung",
+   "neu": "Wir haben sie hergeführt",
+   "weil": 20,
+   "figur": "gross"
+  },
+  {
+   "t": 78.5,
+   "ort": "Keller",
+   "bild": "Sie gehen an uns vorbei auf die Familie zu. Die Glühbirne platzt.",
+   "text": "Nein!",
+   "wer": "echt",
+   "art": "schreck",
+   "neu": "Die Familie ist verloren",
+   "weil": 21
+  },
+  {
+   "t": 80.9,
    "ort": "Keller",
    "bild": "Schwarz. Wer bist du?",
    "text": "",
    "wer": "",
    "art": "karte",
    "neu": "Offene Frage",
-   "weil": 19,
+   "weil": 22,
    "karte": true
   }
  ]

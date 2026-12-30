@@ -17,12 +17,12 @@ P = [
  (50.2, 'echt', 'echt', .05, 3.55, [('', .05)]),
  (54.0, 'du', 'du', 9.92, 11.68, [("Mama! Ich bin's!", 9.97)]),
  (56.2, 'echt', 'echt', 4.62, 7.68, [('NEIN!', 5.38), ('BLEIB WEG VON UNS!', 6.36)]),
- (59.7, 'echt', 'echt2', 1.94, 3.36, [('MEIN SOHN IST HIER!', 1.98)]),
- (61.8, 'junge', 'du', 12.62, 14.72, [('Mama?', 12.68), ('Wer ist das?', 13.76)]),
- (68.4, 'w', 'falsch', 7.45, 9.55, [('Gut gemacht,', 7.50), ('mein Schatz.', 8.60)]),
- (71.2, 'echt', 'echt', 8.86, 10.12, [('NEIN!', 8.92)]),
+ (59.7, 'echt', 'echt3', .0, 2.06, [('DU BIST NICHT', .10), ('MEIN SOHN!', 1.06)]),
+ (63.0, 'junge', 'du', 12.62, 14.72, [('Mama?', 12.68), ('Wer ist das?', 13.76)]),
+ (74.9, 'w', 'falsch', 7.45, 9.55, [('Gut gemacht,', 7.50), ('mein Schatz.', 8.60)]),
+ (78.5, 'echt', 'echt', 8.86, 10.12, [('NEIN!', 8.92)]),
 ]
-ENDE, KARTE = 76.4, 73.6
+ENDE, KARTE = 83.6, 80.9
 if __name__ == '__main__':
     import wave, numpy as np
     A = {}
