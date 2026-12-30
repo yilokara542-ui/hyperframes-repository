@@ -212,7 +212,7 @@ Neueste Einträge oben. Format:
 - O-Ton: „mache mir ein komplettes video mit der nr 7“ (Idee 7 aus dem Themen-Finder, Krimi, 86 s)
 - Beim Bauen gelernt: Kamera im Hook erst nach dem ersten Satz auf die Figur zubewegen, sonst rutscht sie unten aus dem Bild. Wer spricht, dreht sich vorher zur Kamera und zeigt auf das, wovon er redet. Hinweise doppelt zeigen (Schild am Sarg und Handy mit demselben Datum)
 - Untertitel nie über Datum oder Schild legen, das der Zuschauer lesen soll. Licht schräg von vorn, sonst wirkt der Haarschatten wie ein Bart
-- Rückmeldung des Nutzers zum fertigen Video: steht noch aus
+- Rückmeldung des Nutzers: „Mir gefällt das Thema nicht nenne mir weitere Themen“. Grund nicht genannt. Folge: Thema nicht weiterführen, bei neuen Vorschlägen Abstand zu Beerdigung, Sarg und Grab halten, kein Video ohne Auswahl durch den Nutzer
 
 ## Offene Entscheidungen des Nutzers
 - keine

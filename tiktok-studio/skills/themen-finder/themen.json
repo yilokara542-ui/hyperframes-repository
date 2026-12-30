@@ -1594,7 +1594,818 @@
    },
    "orte": 3,
    "figuren": 5,
-   "aehnlich": "„Lebend auf der eigenen Beerdigung“ gibt es öfter (z. B. „The Second Body“, Reedsy), der leere Sarg für heute Nacht wurde nicht gefunden"
+   "aehnlich": "„Lebend auf der eigenen Beerdigung“ gibt es öfter (z. B. „The Second Body“, Reedsy), der leere Sarg für heute Nacht wurde nicht gefunden",
+   "feedback": "Video gebaut am 30.12.2026, Thema gefällt dem Nutzer nicht (Grund nicht genannt)"
+  },
+  {
+   "titel": "Schon abgeholt",
+   "genre": "familie",
+   "motor": "Falsche Person",
+   "satz": "Du holst deine Tochter ab, aber ihre Mutter hat sie schon abgeholt.",
+   "hook": {
+    "ton": "Ihre Mutter war doch gerade hier.",
+    "bild": "Die Erzieherin steht groß in der Tür, hinter ihr ein leerer Garderobenhaken",
+    "figur": true,
+    "raetsel": 1,
+    "stumm": true
+   },
+   "punkte": {
+    "satz": [
+     2,
+     "Du bist doch die Mutter"
+    ],
+    "gegner": [
+     2,
+     "Eine Fremde hat dein Kind"
+    ],
+    "falle": [
+     1,
+     "Du kannst suchen, aber nicht aufgeben"
+    ],
+    "naehe": [
+     2,
+     "Es ist dein eigenes Kind"
+    ],
+    "beweis": [
+     2,
+     "Das Kameravideo aus dem Kindergarten"
+    ],
+    "klar": [
+     2,
+     "Jeder kennt das Abholen vom Kindergarten"
+    ],
+    "mitdenken": [
+     2,
+     "Zuschauer merken, dass die Fotos fehlen"
+    ]
+   },
+   "treppe": [
+    [
+     "Haken leer, Kind weg",
+     4
+    ],
+    [
+     "Auf dem Video läuft deine Tochter der Fremden in die Arme",
+     6
+    ],
+    [
+     "Die Polizei fragt nach Babyfotos, du hast keine",
+     7
+    ],
+    [
+     "Du findest das Haus der Fremden",
+     8
+    ],
+    [
+     "An der Wand hängen hundert Suchplakate",
+     9
+    ],
+    [
+     "Die Polizei nimmt dich fest, nicht sie",
+     10
+    ]
+   ],
+   "twist": {
+    "satz": "Sie hat dein Kind nicht entführt. Sie hat es zurückgeholt.",
+    "hinweise": [
+     "Es gibt kein Babyfoto von ihr",
+     "Deine Tochter nennt die Fremde Mama"
+    ],
+    "anfang_neu": "Die Mutter war wirklich da, nur du bist es nicht",
+    "erraten": 2
+   },
+   "orte": 4,
+   "figuren": 4,
+   "aehnlich": ""
+  },
+  {
+   "titel": "Mach nicht auf",
+   "genre": "betrug",
+   "motor": "Eigene Entscheidung war der Fehler",
+   "satz": "Du gewinnst eine Million, wenn du eine Nacht lang niemandem die Tür öffnest.",
+   "hook": {
+    "ton": "Eine Million, wenn Sie nicht öffnen.",
+    "bild": "Ein Moderator groß auf dem Bildschirm, dahinter klopft es an der Tür",
+    "figur": true,
+    "raetsel": 1,
+    "stumm": true
+   },
+   "punkte": {
+    "satz": [
+     2,
+     "Nichts tun bringt eine Million"
+    ],
+    "gegner": [
+     2,
+     "Jemand steht hinter der Show"
+    ],
+    "falle": [
+     2,
+     "Du schließt dich selbst ein"
+    ],
+    "naehe": [
+     2,
+     "Draußen ruft deine Schwester"
+    ],
+    "beweis": [
+     2,
+     "Kameras ohne Kabel an der Wand"
+    ],
+    "klar": [
+     2,
+     "Eine einzige einfache Regel"
+    ],
+    "mitdenken": [
+     2,
+     "Zuschauer raten, wer draußen echt ist"
+    ]
+   },
+   "treppe": [
+    [
+     "Es klopft: ein Paketbote",
+     3
+    ],
+    [
+     "Deine Schwester weint vor der Tür",
+     5
+    ],
+    [
+     "Jemand schlägt mit aller Kraft dagegen",
+     7
+    ],
+    [
+     "Die Kamera an der Wand hat kein Kabel",
+     8
+    ],
+    [
+     "Im Fernsehen läuft gar keine Show",
+     9
+    ],
+    [
+     "Der Moderator sagt: Danke fürs Abschließen",
+     10
+    ]
+   ],
+   "twist": {
+    "satz": "Die Show gibt es nicht. Draußen stand die Polizei, und er sitzt im Nebenzimmer.",
+    "hinweise": [
+     "Die Kameras haben kein Kabel",
+     "Im Hintergrund des Moderators hängt dein eigener Vorhang"
+    ],
+    "anfang_neu": "Das Spiel war nur dazu da, dass du dich selbst einschließt",
+    "erraten": 1
+   },
+   "orte": 3,
+   "figuren": 3,
+   "aehnlich": ""
+  },
+  {
+   "titel": "Zwei Töchter",
+   "genre": "wer-luegt",
+   "motor": "Wer lügt",
+   "satz": "Nach acht Jahren kommt deine Tochter zurück, und am nächsten Tag noch einmal.",
+   "hook": {
+    "ton": "Mama, das bin nicht ich!",
+    "bild": "Zwei gleich alte Mädchen stehen sich gegenüber, beide mit derselben Kette",
+    "figur": true,
+    "raetsel": 1,
+    "stumm": true
+   },
+   "punkte": {
+    "satz": [
+     2,
+     "Dieselbe Tochter kommt zweimal"
+    ],
+    "gegner": [
+     2,
+     "Eine von beiden spielt falsch"
+    ],
+    "falle": [
+     1,
+     "Beide wohnen jetzt im Haus"
+    ],
+    "naehe": [
+     2,
+     "Es ist deine Tochter"
+    ],
+    "beweis": [
+     2,
+     "Zwei gleiche Halsketten"
+    ],
+    "klar": [
+     2,
+     "Zwei Mädchen, eine lügt"
+    ],
+    "mitdenken": [
+     2,
+     "Zuschauer entscheiden, wer lügt"
+    ]
+   },
+   "treppe": [
+    [
+     "Das zweite Mädchen klingelt",
+     4
+    ],
+    [
+     "Beide kennen das geheime Schlaflied",
+     6
+    ],
+    [
+     "Eine schleicht nachts durchs Haus",
+     7
+    ],
+    [
+     "Du hörst sie heimlich miteinander reden",
+     8
+    ],
+    [
+     "Beide weinen, als dein Mann heimkommt",
+     9
+    ],
+    [
+     "Sie zeigen gleichzeitig auf ihn",
+     10
+    ]
+   ],
+   "twist": {
+    "satz": "Beide lügen. Sie suchen den Entführer, und er ist dein Mann.",
+    "hinweise": [
+     "Beide essen nichts, was dein Mann kocht",
+     "Sie reden nachts heimlich miteinander"
+    ],
+    "anfang_neu": "Sie kamen nicht nach Hause, sie kamen, um ihn zu finden",
+    "erraten": 1
+   },
+   "orte": 3,
+   "figuren": 4,
+   "aehnlich": "Eine falsche Heimkehrerin gibt es öfter (Roman „The Wrong Daughter“), zwei gleichzeitig mit gemeinsamem Plan nicht gefunden"
+  },
+  {
+   "titel": "Der Lügenmelder",
+   "genre": "raetsel",
+   "motor": "Geheime Botschaft",
+   "satz": "Dein Handy vibriert bei jeder Lüge, und jetzt sagst du deinen eigenen Namen.",
+   "hook": {
+    "ton": "Es vibriert, wenn jemand lügt.",
+    "bild": "Ein Junge hält sein leuchtendes Handy groß in die Kamera, dahinter grinst sein Bruder ertappt",
+    "figur": true,
+    "raetsel": 1,
+    "stumm": true
+   },
+   "punkte": {
+    "satz": [
+     2,
+     "Der eigene Name ist eine Lüge"
+    ],
+    "gegner": [
+     1,
+     "Die Eltern verbergen etwas"
+    ],
+    "falle": [
+     1,
+     "Du wohnst bei ihnen"
+    ],
+    "naehe": [
+     2,
+     "Es sind deine Eltern"
+    ],
+    "beweis": [
+     2,
+     "Das Handy vibriert sichtbar"
+    ],
+    "klar": [
+     2,
+     "Vibriert heißt gelogen"
+    ],
+    "mitdenken": [
+     2,
+     "Zuschauer prüfen jeden Satz mit"
+    ]
+   },
+   "treppe": [
+    [
+     "Dein Bruder lügt über die Kekse, alle lachen",
+     2
+    ],
+    [
+     "Papa sagt: Ich war arbeiten. Es vibriert",
+     4
+    ],
+    [
+     "Mama sagt: Wir haben keine Geheimnisse",
+     6
+    ],
+    [
+     "Du sagst deinen Namen, und es vibriert",
+     8
+    ],
+    [
+     "Papa will dir das Handy wegnehmen",
+     9
+    ],
+    [
+     "Du fragst: Seid ihr meine Eltern?",
+     10
+    ]
+   ],
+   "twist": {
+    "satz": "Dein Name ist gelogen. Du bist das Kind auf dem Vermisstenplakat.",
+    "hinweise": [
+     "An der Haltestelle hängt ein altes Kinderplakat",
+     "Papa reißt das Plakat im Vorbeigehen ab"
+    ],
+    "anfang_neu": "Das lustige Spiel deckt auf, wer du wirklich bist",
+    "erraten": 2
+   },
+   "orte": 3,
+   "figuren": 4,
+   "aehnlich": ""
+  },
+  {
+   "titel": "Der Zettel im Taxi",
+   "genre": "wer-luegt",
+   "motor": "Wer lügt",
+   "satz": "Dein Taxifahrer zeigt dir heimlich einen Zettel: Der Mann neben dir hat mich entführt.",
+   "hook": {
+    "ton": "Lächeln Sie. Er darf nichts merken.",
+    "bild": "Die Augen des Fahrers groß im Rückspiegel, darunter hält er einen Zettel",
+    "figur": true,
+    "raetsel": 1,
+    "stumm": true
+   },
+   "punkte": {
+    "satz": [
+     2,
+     "Der Fahrer braucht deine Hilfe"
+    ],
+    "gegner": [
+     2,
+     "Einer von beiden ist gefährlich"
+    ],
+    "falle": [
+     2,
+     "Türen zu bei voller Fahrt"
+    ],
+    "naehe": [
+     2,
+     "Du sitzt genau dazwischen"
+    ],
+    "beweis": [
+     2,
+     "Der Zettel und das Foto am Armaturenbrett"
+    ],
+    "klar": [
+     2,
+     "Zwei Männer, einer lügt"
+    ],
+    "mitdenken": [
+     2,
+     "Zuschauer entscheiden, wem sie glauben"
+    ]
+   },
+   "treppe": [
+    [
+     "Der Zettel im Rückspiegel",
+     4
+    ],
+    [
+     "Der Mann neben dir hat Blut am Ärmel",
+     6
+    ],
+    [
+     "Auch er schiebt dir einen Zettel zu",
+     7
+    ],
+    [
+     "Das Foto auf dem Taxischein zeigt einen anderen Mann",
+     8
+    ],
+    [
+     "Du hilfst dem Fahrer, der andere fliegt raus",
+     9
+    ],
+    [
+     "Der Fahrer verriegelt die Türen und lächelt",
+     10
+    ]
+   ],
+   "twist": {
+    "satz": "Der Zettel hat gelogen. Der Mann neben dir wollte dich retten.",
+    "hinweise": [
+     "Das Foto auf dem Taxischein passt nicht",
+     "Der Zettel ist schon abgegriffen und oft gefaltet"
+    ],
+    "anfang_neu": "Den Zettel zeigt er jedem, damit niemand dem anderen glaubt",
+    "erraten": 2
+   },
+   "orte": 3,
+   "figuren": 3,
+   "aehnlich": ""
+  },
+  {
+   "titel": "Der falsche Koffer",
+   "genre": "krimi",
+   "motor": "Falsche Person",
+   "satz": "Du nimmst den falschen Koffer mit, und darin liegt ein Pass mit deinem Gesicht.",
+   "hook": {
+    "ton": "Das ist nicht mein Koffer.",
+    "bild": "Du öffnest den Koffer, obenauf ein Pass mit deinem Foto und fremdem Namen",
+    "figur": true,
+    "raetsel": 1,
+    "stumm": true
+   },
+   "punkte": {
+    "satz": [
+     2,
+     "Fremder Koffer, eigenes Gesicht"
+    ],
+    "gegner": [
+     2,
+     "Jemand will deinen Platz"
+    ],
+    "falle": [
+     1,
+     "Der Flug ist schon gelandet"
+    ],
+    "naehe": [
+     2,
+     "Deine Familie wartet zu Hause"
+    ],
+    "beweis": [
+     2,
+     "Pass, Kleider und dein Foto"
+    ],
+    "klar": [
+     2,
+     "Koffer verwechselt kennt jeder"
+    ],
+    "mitdenken": [
+     2,
+     "Zuschauer verstehen den Plan vor dir"
+    ]
+   },
+   "treppe": [
+    [
+     "Der Pass mit deinem Gesicht",
+     4
+    ],
+    [
+     "Dieselben Kleider wie deine",
+     5
+    ],
+    [
+     "Ein Heft mit deiner Unterschrift, hundertmal geübt",
+     7
+    ],
+    [
+     "Zu Hause öffnet niemand, drinnen lacht jemand",
+     8
+    ],
+    [
+     "Dein Kind umarmt eine Frau, die aussieht wie du",
+     9
+    ],
+    [
+     "Sie ruft die Polizei: Da steht eine Fremde",
+     10
+    ]
+   ],
+   "twist": {
+    "satz": "Sie ist längst bei dir zu Hause. Jetzt bist du die Fremde.",
+    "hinweise": [
+     "Im Heft übt jemand deine Unterschrift",
+     "Dein Mann schreibt: Schön, dass du schon da bist"
+    ],
+    "anfang_neu": "Der Koffer wurde nicht verwechselt, er war ihr letzter Schritt",
+    "erraten": 2
+   },
+   "orte": 4,
+   "figuren": 4,
+   "aehnlich": ""
+  },
+  {
+   "titel": "Iss den Kuchen nicht",
+   "genre": "familie",
+   "motor": "Der Helfer ist der Täter",
+   "satz": "An deinem 18. Geburtstag kommt ein Brief: Iss den Kuchen nicht.",
+   "hook": {
+    "ton": "Iss auf keinen Fall den Kuchen!",
+    "bild": "Eine Torte mit 18 Kerzen, dahinter lächeln die Eltern zu breit, vorn der Brief",
+    "figur": true,
+    "raetsel": 1,
+    "stumm": true
+   },
+   "punkte": {
+    "satz": [
+     2,
+     "Warnung vor dem eigenen Geburtstagskuchen"
+    ],
+    "gegner": [
+     2,
+     "Jemand hat den Brief geschickt"
+    ],
+    "falle": [
+     2,
+     "Die Eltern haben abgeschlossen"
+    ],
+    "naehe": [
+     2,
+     "Es sind deine Eltern"
+    ],
+    "beweis": [
+     2,
+     "Brief und Tabletten in der Küche"
+    ],
+    "klar": [
+     2,
+     "Geburtstag und Kuchen kennt jeder"
+    ],
+    "mitdenken": [
+     2,
+     "Zuschauer raten, wer es gut meint"
+    ]
+   },
+   "treppe": [
+    [
+     "Der Brief unter der Tür",
+     4
+    ],
+    [
+     "Mama besteht auf dem ersten Stück",
+     5
+    ],
+    [
+     "In der Küche liegen Schlaftabletten",
+     7
+    ],
+    [
+     "Alle Türen sind abgeschlossen, Koffer stehen bereit",
+     8
+    ],
+    [
+     "Du fliehst zu der Adresse im Brief",
+     9
+    ],
+    [
+     "Dort hängt dein ganzes Leben an der Wand",
+     10
+    ]
+   ],
+   "twist": {
+    "satz": "Der Brief kam von dem Mann, vor dem sie dich 18 Jahre versteckt haben.",
+    "hinweise": [
+     "Die Eltern schauen ständig ängstlich aus dem Fenster",
+     "Die gepackten Koffer sind für die ganze Familie"
+    ],
+    "anfang_neu": "Die Eltern wollten dich nicht vergiften, sondern in Sicherheit bringen",
+    "erraten": 1
+   },
+   "orte": 4,
+   "figuren": 4,
+   "aehnlich": ""
+  },
+  {
+   "titel": "Raum 5",
+   "genre": "raetsel",
+   "motor": "Wer lügt",
+   "satz": "Euer Escape Room ist gelöst, aber die letzte Tür öffnet nur ein Geständnis.",
+   "hook": {
+    "ton": "Der Raum kennt meinen Namen.",
+    "bild": "Drei Freunde vor einem Bildschirm, darauf steht der Name der Hauptfigur",
+    "figur": true,
+    "raetsel": 1,
+    "stumm": true
+   },
+   "punkte": {
+    "satz": [
+     2,
+     "Ein Spiel verlangt ein Geständnis"
+    ],
+    "gegner": [
+     2,
+     "Jemand hat das Spiel umgebaut"
+    ],
+    "falle": [
+     2,
+     "Die Tür bleibt verschlossen"
+    ],
+    "naehe": [
+     1,
+     "Es trifft dich und deine Freunde"
+    ],
+    "beweis": [
+     2,
+     "Countdown und Fotos im Tresor"
+    ],
+    "klar": [
+     2,
+     "Escape Room kennt jeder"
+    ],
+    "mitdenken": [
+     2,
+     "Zuschauer lösen die Rätsel mit"
+    ]
+   },
+   "treppe": [
+    [
+     "Nach dem Sieg geht ein neuer Countdown an",
+     4
+    ],
+    [
+     "Das Rätsel fragt nach eurer Klassenfahrt",
+     5
+    ],
+    [
+     "Im Tresor liegt ein Foto von euch dreien",
+     7
+    ],
+    [
+     "Einer kennt die Antwort zu schnell",
+     8
+    ],
+    [
+     "Das Licht geht aus, nur zwei Stimmen antworten",
+     9
+    ],
+    [
+     "Der Dritte steht draußen hinter der Scheibe",
+     10
+    ]
+   ],
+   "twist": {
+    "satz": "Dein Freund hat den Raum gebaut. Er will hören, was ihr damals getan habt.",
+    "hinweise": [
+     "Er löst Rätsel, bevor er sie liest",
+     "Er hat das Spiel bezahlt und gebucht"
+    ],
+    "anfang_neu": "Es war nie ein Spielabend, sondern ein Verhör",
+    "erraten": 2
+   },
+   "orte": 3,
+   "figuren": 4,
+   "aehnlich": "Tödliche Escape Rooms gibt es oft (z. B. Film „Escape Room“), das Verhör durch den eigenen Freund ist unser Dreh"
+  },
+  {
+   "titel": "Der Hund bringt Schuhe",
+   "genre": "krimi",
+   "motor": "Er ist schon drin",
+   "satz": "Dein Hund bringt dir jede Nacht einen Schuh, und heute steckt ein Hilferuf darin.",
+   "hook": {
+    "ton": "Wem gehören diese Schuhe?",
+    "bild": "Der Hund sitzt groß vor dir, ein roter Kinderschuh im Maul, dahinter eine Reihe Schuhe",
+    "figur": true,
+    "raetsel": 1,
+    "stumm": true
+   },
+   "punkte": {
+    "satz": [
+     2,
+     "Lustige Angewohnheit wird zum Hilferuf"
+    ],
+    "gegner": [
+     2,
+     "Jemand hält einen Menschen fest"
+    ],
+    "falle": [
+     1,
+     "Es passiert in deinem Zuhause"
+    ],
+    "naehe": [
+     2,
+     "Dein Hund und dein Vater"
+    ],
+    "beweis": [
+     2,
+     "Schuhe und der Zettel"
+    ],
+    "klar": [
+     2,
+     "Hunde schleppen Schuhe an"
+    ],
+    "mitdenken": [
+     2,
+     "Zuschauer sehen: Die Pfoten sind trocken"
+    ]
+   },
+   "treppe": [
+    [
+     "Der fünfte Schuh in fünf Nächten",
+     2
+    ],
+    [
+     "Im Schuh steckt ein Zettel: Hilfe",
+     5
+    ],
+    [
+     "Du verdächtigst den Nachbarn und schleichst hinüber",
+     6
+    ],
+    [
+     "Sein Keller ist leer, er hilft dir suchen",
+     7
+    ],
+    [
+     "Draußen regnet es, aber die Pfoten sind trocken",
+     9
+    ],
+    [
+     "Der Hund kratzt an der Wand in deinem Keller",
+     10
+    ]
+   ],
+   "twist": {
+    "satz": "Die Schuhe kommen nicht vom Nachbarn. Sie kommen aus deinem eigenen Keller.",
+    "hinweise": [
+     "Der Hund hat trotz Regen trockene Pfoten",
+     "Papa trägt abends zwei Teller hinunter"
+    ],
+    "anfang_neu": "Der Hund war nachts nie draußen",
+    "erraten": 2
+   },
+   "orte": 4,
+   "figuren": 4,
+   "aehnlich": ""
+  },
+  {
+   "titel": "Er schläft jetzt",
+   "genre": "horror",
+   "motor": "Er ist schon drin",
+   "satz": "Nachts sagt dein Lautsprecher: Er schläft jetzt, du kannst rauskommen.",
+   "hook": {
+    "ton": "Er schläft jetzt. Du kannst rauskommen.",
+    "bild": "Ein kleiner Lautsprecher leuchtet blau, daneben liegt der Junge mit weit offenen Augen",
+    "figur": true,
+    "raetsel": 1,
+    "stumm": true
+   },
+   "punkte": {
+    "satz": [
+     2,
+     "Das Gerät redet mit jemand anderem"
+    ],
+    "gegner": [
+     2,
+     "Jemand versteckt sich im Haus"
+    ],
+    "falle": [
+     2,
+     "Du liegst allein im Dunkeln"
+    ],
+    "naehe": [
+     2,
+     "Es ist dein Kinderzimmer"
+    ],
+    "beweis": [
+     2,
+     "Lautsprecher mit blauem Licht"
+    ],
+    "klar": [
+     2,
+     "Jeder kennt sprechende Lautsprecher"
+    ],
+    "mitdenken": [
+     2,
+     "Zuschauer suchen das Versteck im Bild"
+    ]
+   },
+   "treppe": [
+    [
+     "Der Lautsprecher spricht von allein",
+     5
+    ],
+    [
+     "Im Flur geht leise eine Klappe auf",
+     6
+    ],
+    [
+     "Die Einkaufsliste nennt Essen für fünf statt vier",
+     7
+    ],
+    [
+     "Auf dem Dachboden liegt eine warme Decke",
+     8
+    ],
+    [
+     "Du fragst: Wer hat das eingestellt?",
+     9
+    ],
+    [
+     "Er antwortet mit dem Namen deiner Schwester",
+     10
+    ]
+   ],
+   "twist": {
+    "satz": "Deine kleine Schwester versorgt ihn seit Wochen. Sie hält ihn für einen Hausgeist.",
+    "hinweise": [
+     "Die Schwester nimmt jeden Abend zwei Teller mit",
+     "Sie malt ein Haus mit einem Mann im Dach"
+    ],
+    "anfang_neu": "Der Satz war eine Nachricht von einem Familienmitglied",
+    "erraten": 2
+   },
+   "orte": 4,
+   "figuren": 4,
+   "aehnlich": "Fremde auf dem Dachboden gibt es oft, der sprechende Lautsprecher als Bote wurde nicht gefunden"
   }
  ]
 }
