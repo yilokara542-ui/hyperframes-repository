@@ -3,6 +3,8 @@
 Vorgabe des Nutzers vom 2026-12-29. Gilt für alle Horrorvideos in Ich-Perspektive (`aufzug/`). Storytelling ist wichtiger als Länge.
 Weniger erzählen, mehr zeigen. Animationsstil, Figuren und visuelle Identität bleiben, nur die Geschichte wird besser.
 
+**Neues Thema gesucht?** Zuerst den Skill `themen-finder` benutzen (Analyse, Test, Genre abwechseln). Die Regeln hier gelten für die Umsetzung aller Genres.
+
 ## Hook (0–3 s)
 - Beginnt mit einem außergewöhnlichen Ereignis, das Bild und Stimme zugleich tragen. Reaktion: „Was zur Hölle passiert hier?“
 - Kurzer Vorgeschmack auf später, ohne die Auflösung zu verraten.

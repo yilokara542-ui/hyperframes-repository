@@ -1,0 +1,601 @@
+{
+ "hinweis": "Neue Geschichten (keine Fortsetzungen) aus drei Accounts, Aufrufe in Tausend, Stand 30.12.2026. Punkte nachträglich und mit Kenntnis der Aufrufe vergeben: Plausibilitätsprüfung, kein Beweis. Nach jedem eigenen Post unter „eigene“ ergänzen.",
+ "kriterien": [
+  "satz",
+  "gegner",
+  "falle",
+  "naehe",
+  "beweis",
+  "klar",
+  "mitdenken"
+ ],
+ "fremde": [
+  {
+   "thema": "Nettes Paar nimmt uns mit, unser Vermisstenplakat liegt im Auto",
+   "datum": "17.12.",
+   "aufrufe_tsd": 5300,
+   "punkte": {
+    "satz": 2,
+    "gegner": 2,
+    "falle": 2,
+    "naehe": 2,
+    "beweis": 2,
+    "klar": 2,
+    "mitdenken": 2
+   },
+   "account": "survialinstinctsi"
+  },
+  {
+   "thema": "Die Roboter schießen nicht auf Kinder",
+   "datum": "17.12.",
+   "aufrufe_tsd": 4500,
+   "punkte": {
+    "satz": 2,
+    "gegner": 2,
+    "falle": 1,
+    "naehe": 2,
+    "beweis": 1,
+    "klar": 2,
+    "mitdenken": 1
+   },
+   "account": "survialinstinctsi"
+  },
+  {
+   "thema": "Seilbahn über der Schlucht, der Mann am Ende hat eine Axt",
+   "datum": "26.12.",
+   "aufrufe_tsd": 3000,
+   "punkte": {
+    "satz": 2,
+    "gegner": 2,
+    "falle": 2,
+    "naehe": 1,
+    "beweis": 2,
+    "klar": 2,
+    "mitdenken": 1
+   },
+   "account": "survialinstinctsi"
+  },
+  {
+   "thema": "Wir sind INS Gefängnis eingebrochen",
+   "datum": "11.12.",
+   "aufrufe_tsd": 1400,
+   "punkte": {
+    "satz": 2,
+    "gegner": 1,
+    "falle": 2,
+    "naehe": 2,
+    "beweis": 1,
+    "klar": 2,
+    "mitdenken": 1
+   },
+   "account": "survialinstinctsi"
+  },
+  {
+   "thema": "Der Zug fährt, der Fahrer steht noch am Bahnsteig",
+   "datum": "25.12.",
+   "aufrufe_tsd": 628,
+   "punkte": {
+    "satz": 2,
+    "gegner": 0,
+    "falle": 2,
+    "naehe": 1,
+    "beweis": 2,
+    "klar": 2,
+    "mitdenken": 1
+   },
+   "account": "survialinstinctsi"
+  },
+  {
+   "thema": "Der Lockdown in der Schule",
+   "datum": "05.12.",
+   "aufrufe_tsd": 471,
+   "punkte": {
+    "satz": 0,
+    "gegner": 2,
+    "falle": 2,
+    "naehe": 1,
+    "beweis": 0,
+    "klar": 1,
+    "mitdenken": 0
+   },
+   "account": "survialinstinctsi"
+  },
+  {
+   "thema": "Alle im Flugzeug schlafen ein",
+   "datum": "23.11.",
+   "aufrufe_tsd": 172,
+   "punkte": {
+    "satz": 2,
+    "gegner": 0,
+    "falle": 2,
+    "naehe": 1,
+    "beweis": 1,
+    "klar": 2,
+    "mitdenken": 1
+   },
+   "account": "survialinstinctsi"
+  },
+  {
+   "thema": "Im Labor aufgewacht, Nummer am Arm, Countdown",
+   "datum": "10.12.",
+   "aufrufe_tsd": 167,
+   "punkte": {
+    "satz": 0,
+    "gegner": 0,
+    "falle": 2,
+    "naehe": 1,
+    "beweis": 1,
+    "klar": 0,
+    "mitdenken": 1
+   },
+   "account": "survialinstinctsi"
+  },
+  {
+   "thema": "Die Schulübung war keine Übung mehr",
+   "datum": "13.12.",
+   "aufrufe_tsd": 160,
+   "punkte": {
+    "satz": 2,
+    "gegner": 1,
+    "falle": 2,
+    "naehe": 1,
+    "beweis": 0,
+    "klar": 2,
+    "mitdenken": 0
+   },
+   "account": "survialinstinctsi"
+  },
+  {
+   "thema": "Papa bietet eine Million für den, der mich fängt",
+   "datum": "22.12.",
+   "aufrufe_tsd": 157,
+   "punkte": {
+    "satz": 2,
+    "gegner": 1,
+    "falle": 0,
+    "naehe": 2,
+    "beweis": 0,
+    "klar": 2,
+    "mitdenken": 0
+   },
+   "account": "survialinstinctsi"
+  },
+  {
+   "thema": "Mein Gesicht auf allen Bildschirmen am Times Square",
+   "datum": "20.12.",
+   "aufrufe_tsd": 131,
+   "punkte": {
+    "satz": 1,
+    "gegner": 0,
+    "falle": 0,
+    "naehe": 1,
+    "beweis": 2,
+    "klar": 1,
+    "mitdenken": 0
+   },
+   "account": "survialinstinctsi"
+  },
+  {
+   "thema": "Ein Flugzeug landet auf unserer Straße",
+   "datum": "05.12.",
+   "aufrufe_tsd": 68,
+   "punkte": {
+    "satz": 1,
+    "gegner": 0,
+    "falle": 0,
+    "naehe": 1,
+    "beweis": 2,
+    "klar": 1,
+    "mitdenken": 0
+   },
+   "account": "survialinstinctsi"
+  },
+  {
+   "thema": "Pizza vor den Ruinen, der Vulkan bricht aus",
+   "datum": "14.11.",
+   "aufrufe_tsd": 33,
+   "punkte": {
+    "satz": 1,
+    "gegner": 0,
+    "falle": 1,
+    "naehe": 1,
+    "beweis": 1,
+    "klar": 1,
+    "mitdenken": 0
+   },
+   "account": "survialinstinctsi"
+  },
+  {
+   "thema": "Versteckt in Mamas Krankenwagen",
+   "datum": "04.12.",
+   "aufrufe_tsd": 31,
+   "punkte": {
+    "satz": 0,
+    "gegner": 0,
+    "falle": 0,
+    "naehe": 1,
+    "beweis": 0,
+    "klar": 0,
+    "mitdenken": 1
+   },
+   "account": "survialinstinctsi"
+  },
+  {
+   "thema": "SMS von der eigenen Nummer",
+   "datum": "10.11.",
+   "aufrufe_tsd": 28,
+   "punkte": {
+    "satz": 2,
+    "gegner": 0,
+    "falle": 0,
+    "naehe": 1,
+    "beweis": 1,
+    "klar": 2,
+    "mitdenken": 1
+   },
+   "account": "survialinstinctsi"
+  },
+  {
+   "thema": "Brücke gesprengt, alle jubeln",
+   "datum": "12.11.",
+   "aufrufe_tsd": 19,
+   "punkte": {
+    "satz": 1,
+    "gegner": 0,
+    "falle": 0,
+    "naehe": 0,
+    "beweis": 1,
+    "klar": 0,
+    "mitdenken": 0
+   },
+   "account": "survialinstinctsi"
+  },
+  {
+   "thema": "Brücke in Narva, ein Platz pro Pass",
+   "datum": "22.11.",
+   "aufrufe_tsd": 15,
+   "punkte": {
+    "satz": 0,
+    "gegner": 0,
+    "falle": 0,
+    "naehe": 1,
+    "beweis": 1,
+    "klar": 0,
+    "mitdenken": 0
+   },
+   "account": "survialinstinctsi"
+  },
+  {
+   "thema": "Hundenapf, Feld bricht auf, Radio, Stützpunkt",
+   "datum": "13.11.",
+   "aufrufe_tsd": 10,
+   "punkte": {
+    "satz": 0,
+    "gegner": 0,
+    "falle": 0,
+    "naehe": 1,
+    "beweis": 1,
+    "klar": 0,
+    "mitdenken": 0
+   },
+   "account": "survialinstinctsi"
+  },
+  {
+   "thema": "Sein Handy ist zu Hause, er nicht: Unter dem Bett vibriert es",
+   "datum": "26.11.",
+   "aufrufe_tsd": 1700,
+   "punkte": {
+    "satz": 2,
+    "gegner": 2,
+    "falle": 2,
+    "naehe": 2,
+    "beweis": 2,
+    "klar": 2,
+    "mitdenken": 2
+   },
+   "account": "exodus.story"
+  },
+  {
+   "thema": "Mein Mann schreibt, er komme später. Er liegt neben mir",
+   "datum": "21.11.",
+   "aufrufe_tsd": 1300,
+   "punkte": {
+    "satz": 2,
+    "gegner": 2,
+    "falle": 2,
+    "naehe": 2,
+    "beweis": 2,
+    "klar": 2,
+    "mitdenken": 2
+   },
+   "account": "exodus.story"
+  },
+  {
+   "thema": "Anrufer: Willst du nicht nach den Kindern sehen?",
+   "datum": "06.12.",
+   "aufrufe_tsd": 473,
+   "punkte": {
+    "satz": 2,
+    "gegner": 2,
+    "falle": 2,
+    "naehe": 2,
+    "beweis": 1,
+    "klar": 2,
+    "mitdenken": 1
+   },
+   "account": "exodus.story"
+  },
+  {
+   "thema": "Papa, hör auf zu klopfen. Papa sitzt im Auto",
+   "datum": "23.12.",
+   "aufrufe_tsd": 295,
+   "punkte": {
+    "satz": 2,
+    "gegner": 2,
+    "falle": 2,
+    "naehe": 2,
+    "beweis": 1,
+    "klar": 2,
+    "mitdenken": 2
+   },
+   "account": "exodus.story"
+  },
+  {
+   "thema": "Der Nachbar blinkt jede Nacht dreimal",
+   "datum": "02.12.",
+   "aufrufe_tsd": 220,
+   "punkte": {
+    "satz": 2,
+    "gegner": 1,
+    "falle": 1,
+    "naehe": 1,
+    "beweis": 2,
+    "klar": 2,
+    "mitdenken": 2
+   },
+   "account": "exodus.story"
+  },
+  {
+   "thema": "Codewort: Vier klingeln, jeder kennt es",
+   "datum": "21.11.",
+   "aufrufe_tsd": 69,
+   "punkte": {
+    "satz": 1,
+    "gegner": 2,
+    "falle": 2,
+    "naehe": 1,
+    "beweis": 1,
+    "klar": 0,
+    "mitdenken": 1
+   },
+   "account": "exodus.story"
+  },
+  {
+   "thema": "Mama schreibt: Nicht aufmachen. Dann steht sie vor der Tür",
+   "datum": "25.11.",
+   "aufrufe_tsd": 43,
+   "punkte": {
+    "satz": 2,
+    "gegner": 2,
+    "falle": 1,
+    "naehe": 2,
+    "beweis": 2,
+    "klar": 2,
+    "mitdenken": 1
+   },
+   "account": "exodus.story"
+  },
+  {
+   "thema": "Ein Fremder rammt mein Taxi und zerrt mich raus",
+   "datum": "04.12.",
+   "aufrufe_tsd": 39,
+   "punkte": {
+    "satz": 1,
+    "gegner": 2,
+    "falle": 2,
+    "naehe": 1,
+    "beweis": 1,
+    "klar": 2,
+    "mitdenken": 0
+   },
+   "account": "exodus.story"
+  },
+  {
+   "thema": "Der falsche Opa, Salz auf der Schwelle",
+   "datum": "22.11.",
+   "aufrufe_tsd": 38,
+   "punkte": {
+    "satz": 2,
+    "gegner": 2,
+    "falle": 2,
+    "naehe": 1,
+    "beweis": 1,
+    "klar": 1,
+    "mitdenken": 1
+   },
+   "account": "exodus.story"
+  },
+  {
+   "thema": "Der Straßenbahnfahrer zerrt mich aus dem Wagen",
+   "datum": "27.12.",
+   "aufrufe_tsd": 15,
+   "punkte": {
+    "satz": 1,
+    "gegner": 1,
+    "falle": 2,
+    "naehe": 1,
+    "beweis": 1,
+    "klar": 1,
+    "mitdenken": 0
+   },
+   "account": "exodus.story"
+  },
+  {
+   "thema": "Sie bestellt Pizza beim Notruf, er steht daneben",
+   "datum": "23.12.",
+   "aufrufe_tsd": 1500,
+   "punkte": {
+    "satz": 2,
+    "gegner": 2,
+    "falle": 2,
+    "naehe": 2,
+    "beweis": 2,
+    "klar": 2,
+    "mitdenken": 2
+   },
+   "account": "taraminds"
+  },
+  {
+   "thema": "Sie nennt die Polizei am Telefon Schatz",
+   "datum": "26.12.",
+   "aufrufe_tsd": 1300,
+   "punkte": {
+    "satz": 2,
+    "gegner": 2,
+    "falle": 1,
+    "naehe": 1,
+    "beweis": 2,
+    "klar": 2,
+    "mitdenken": 2
+   },
+   "account": "taraminds"
+  },
+  {
+   "thema": "Notruf aus dem Taxi, der Fahrer hört mit",
+   "datum": "29.12.",
+   "aufrufe_tsd": 1200,
+   "punkte": {
+    "satz": 2,
+    "gegner": 2,
+    "falle": 2,
+    "naehe": 1,
+    "beweis": 1,
+    "klar": 2,
+    "mitdenken": 2
+   },
+   "account": "taraminds"
+  },
+  {
+   "thema": "Sie tut, als wäre sie noch blind",
+   "datum": "24.12.",
+   "aufrufe_tsd": 82,
+   "punkte": {
+    "satz": 2,
+    "gegner": 2,
+    "falle": 2,
+    "naehe": 2,
+    "beweis": 1,
+    "klar": 2,
+    "mitdenken": 2
+   },
+   "account": "taraminds"
+  },
+  {
+   "thema": "Der Zahnarzt verspätet sich. Wer behandelt mich gerade?",
+   "datum": "25.12.",
+   "aufrufe_tsd": 13,
+   "punkte": {
+    "satz": 2,
+    "gegner": 2,
+    "falle": 2,
+    "naehe": 1,
+    "beweis": 0,
+    "klar": 1,
+    "mitdenken": 0
+   },
+   "account": "taraminds"
+  },
+  {
+   "thema": "16 Kinder draußen, dieselben 16 im Bus",
+   "datum": "24.12.",
+   "aufrufe_tsd": 8,
+   "punkte": {
+    "satz": 2,
+    "gegner": 1,
+    "falle": 2,
+    "naehe": 1,
+    "beweis": 2,
+    "klar": 1,
+    "mitdenken": 1
+   },
+   "account": "taraminds"
+  },
+  {
+   "thema": "HILF MIR auf dem Geldschein, wer von beiden lügt?",
+   "datum": "28.12.",
+   "aufrufe_tsd": 3,
+   "punkte": {
+    "satz": 2,
+    "gegner": 2,
+    "falle": 1,
+    "naehe": 0,
+    "beweis": 2,
+    "klar": 1,
+    "mitdenken": 1
+   },
+   "account": "taraminds"
+  },
+  {
+   "thema": "Wer sperrte Marie unter das Eis? Fall 2, Teil 2",
+   "datum": "29.12.",
+   "aufrufe_tsd": 3,
+   "punkte": {
+    "satz": 0,
+    "gegner": 1,
+    "falle": 0,
+    "naehe": 0,
+    "beweis": 1,
+    "klar": 0,
+    "mitdenken": 1
+   },
+   "account": "taraminds"
+  },
+  {
+   "thema": "Sie liebt das Maskottchen und kennt sein Gesicht nicht",
+   "datum": "28.12.",
+   "aufrufe_tsd": 6,
+   "punkte": {
+    "satz": 1,
+    "gegner": 0,
+    "falle": 0,
+    "naehe": 0,
+    "beweis": 1,
+    "klar": 1,
+    "mitdenken": 0
+   },
+   "account": "taraminds"
+  }
+ ],
+ "eigene": [
+  {
+   "thema": "Der 13. Stock",
+   "halten_3s": 38,
+   "schnitt_s": null,
+   "aufrufe": 338,
+   "punkte": {
+    "satz": 2,
+    "gegner": 1,
+    "falle": 2,
+    "naehe": 1,
+    "beweis": 1,
+    "klar": 1,
+    "mitdenken": 2
+   }
+  },
+  {
+   "thema": "Zwei Mamas V2",
+   "halten_3s": 61,
+   "schnitt_s": 23.7,
+   "aufrufe": 667,
+   "punkte": {
+    "satz": 2,
+    "gegner": 2,
+    "falle": 2,
+    "naehe": 2,
+    "beweis": 2,
+    "klar": 0,
+    "mitdenken": 1
+   }
+  }
+ ]
+}

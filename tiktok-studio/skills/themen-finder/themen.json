@@ -1,0 +1,796 @@
+{
+ "stand": "2026-12-30",
+ "zuletzt_genres": [
+  "horror",
+  "horror"
+ ],
+ "ideen": [
+  {
+   "titel": "Einer ist kein Arzt",
+   "genre": "wer-luegt",
+   "motor": "Wer lügt",
+   "satz": "Drei Ärzte wollen dich sofort operieren, aber einer von ihnen ist keiner.",
+   "hook": {
+    "ton": "Einer von uns ist kein Arzt.",
+    "bild": "Du liegst festgeschnallt, drei maskierte Gesichter beugen sich über dich",
+    "figur": true,
+    "raetsel": 1,
+    "stumm": true
+   },
+   "punkte": {
+    "satz": [
+     2,
+     "Ärzte sollen helfen, einer davon ist falsch"
+    ],
+    "gegner": [
+     2,
+     "Unbekannter Täter steht direkt am Tisch"
+    ],
+    "falle": [
+     2,
+     "Festgeschnallt, die Narkose läuft schon"
+    ],
+    "naehe": [
+     2,
+     "Du selbst sollst aufgeschnitten werden"
+    ],
+    "beweis": [
+     2,
+     "Zettel in deiner Hand, Namensband am Arm"
+    ],
+    "klar": [
+     2,
+     "Krankenhaus und Operation kennt jeder"
+    ],
+    "mitdenken": [
+     2,
+     "Zuschauer prüft jede Aussage der drei mit"
+    ]
+   },
+   "treppe": [
+    [
+     "Zettel in deiner Hand: Einer ist kein Arzt",
+     2
+    ],
+    [
+     "Die Narkose läuft, noch 60 Sekunden wach",
+     4
+    ],
+    [
+     "Jeder beschuldigt einen anderen, einer nennt die falsche Niere",
+     5
+    ],
+    [
+     "Du verrätst den Falschen, er wird rausgeworfen: Er war der Einzige, der dich retten wollte",
+     7
+    ],
+    [
+     "Auf deinem Armband steht ein fremder Name",
+     8
+    ],
+    [
+     "Das Nebenbett ist leer, die Tür fällt ins Schloss",
+     10
+    ]
+   ],
+   "twist": {
+    "satz": "Alle drei sind echt. Der Betrüger ist der nette Patient im Nebenbett, er hat eure Armbänder getauscht.",
+    "hinweise": [
+     "Er hängt an keiner Infusion",
+     "Er kennt deinen Nachnamen, bevor du ihn sagst",
+     "Sein Armband trägt deinen Geburtstag"
+    ],
+    "anfang_neu": "Der rettende Zettel kam vom Täter",
+    "erraten": 1
+   },
+   "orte": 3,
+   "figuren": 5
+  },
+  {
+   "titel": "Der Klick",
+   "genre": "raetsel",
+   "motor": "Der Helfer ist der Täter",
+   "satz": "Der Entführer lässt deine Schwester frei, wenn du errätst, wer er ist.",
+   "hook": {
+    "ton": "Du kennst mich. Rate, wer ich bin.",
+    "bild": "Handy auf dem Küchentisch, daneben ein Polizist, der mitschreibt",
+    "figur": true,
+    "raetsel": 1,
+    "stumm": true
+   },
+   "punkte": {
+    "satz": [
+     2,
+     "Täter will erkannt werden statt sich zu verstecken"
+    ],
+    "gegner": [
+     2,
+     "Entführer spricht live am Telefon"
+    ],
+    "falle": [
+     1,
+     "Man kann das Gespräch nicht abbrechen"
+    ],
+    "naehe": [
+     2,
+     "Die kleine Schwester ist in Gefahr"
+    ],
+    "beweis": [
+     2,
+     "Foto der Schwester vor einer Tapete, die du kennst"
+    ],
+    "klar": [
+     2,
+     "Anruf und Entführung sofort klar"
+    ],
+    "mitdenken": [
+     2,
+     "Klickgeräusch im Telefon ist hörbar und lösbar"
+    ]
+   },
+   "treppe": [
+    [
+     "Anruf: Drei Versuche, dann ist sie weg",
+     3
+    ],
+    [
+     "Er weiß, was du gerade erst dem Polizisten gesagt hast",
+     5
+    ],
+    [
+     "Erster Versuch falsch, das Licht bei der Schwester geht aus",
+     6
+    ],
+    [
+     "Im Telefon klickt etwas, immer wieder",
+     7
+    ],
+    [
+     "Zweiter Versuch falsch, die Tapete ist aus deinem eigenen Keller",
+     8
+    ],
+    [
+     "Neben dir klickt der Kugelschreiber",
+     10
+    ]
+   ],
+   "twist": {
+    "satz": "Der Entführer ist der Polizist, der neben dir sitzt und mitschreibt.",
+    "hinweise": [
+     "Sein Kugelschreiber klickt, das Klicken ist auch im Telefon",
+     "Er war da, bevor du die Polizei gerufen hast",
+     "Der Entführer schweigt immer, wenn der Polizist spricht"
+    ],
+    "anfang_neu": "Der Helfer aus dem ersten Bild war die Gefahr",
+    "erraten": 2
+   },
+   "orte": 3,
+   "figuren": 4
+  },
+  {
+   "titel": "Papa überfällt die Bank",
+   "genre": "krimi",
+   "motor": "Geheime Botschaft",
+   "satz": "Der Bankräuber nimmt die Maske ab und es ist dein Papa.",
+   "hook": {
+    "ton": "Alle auf den Boden! Du auch, Mia!",
+    "bild": "Maskierter Mann mit zitternden Händen, er kennt deinen Namen",
+    "figur": true,
+    "raetsel": 1,
+    "stumm": true
+   },
+   "punkte": {
+    "satz": [
+     2,
+     "Der Räuber ist der eigene Vater"
+    ],
+    "gegner": [
+     2,
+     "Bewaffneter Räuber und ein unbekannter Hintermann"
+    ],
+    "falle": [
+     2,
+     "Bank verriegelt, alle liegen am Boden"
+    ],
+    "naehe": [
+     2,
+     "Dein Papa und du"
+    ],
+    "beweis": [
+     1,
+     "Knopf in seinem Ohr"
+    ],
+    "klar": [
+     2,
+     "Banküberfall versteht jeder sofort"
+    ],
+    "mitdenken": [
+     2,
+     "Papa blinzelt, der Zuschauer entschlüsselt es"
+    ]
+   },
+   "treppe": [
+    [
+     "Der Räuber sagt deinen Namen",
+     3
+    ],
+    [
+     "Unter der Maske ist Papa, er tut, als kenne er dich nicht",
+     5
+    ],
+    [
+     "Er spricht jeden Satz mit Verzögerung nach",
+     6
+    ],
+    [
+     "Er blinzelt euren Geheimcode: HILFE",
+     7
+    ],
+    [
+     "Du flüsterst es dem netten Wachmann zu",
+     8
+    ],
+    [
+     "Der Wachmann bewegt die Lippen, und Papa spricht",
+     10
+    ]
+   ],
+   "twist": {
+    "satz": "Papa ist selbst eine Geisel. Der Wachmann steuert ihn über einen Knopf im Ohr.",
+    "hinweise": [
+     "Papas Sätze kommen immer verzögert",
+     "Der Wachmann ist als Einziger nicht gefesselt",
+     "Er hält die Hand vor den Mund, wenn Papa redet"
+    ],
+    "anfang_neu": "Papa wollte dich mit der Drohung schützen",
+    "erraten": 2
+   },
+   "orte": 2,
+   "figuren": 4
+  },
+  {
+   "titel": "2:14 Uhr",
+   "genre": "betrug",
+   "motor": "Eigene Entscheidung war der Fehler",
+   "satz": "Du brichst in ein fremdes Haus ein und am Kühlschrank hängt dein Kinderfoto.",
+   "hook": {
+    "ton": "Warum hängt hier ein Foto von mir?",
+    "bild": "Taschenlampe auf dem Foto, dein maskierter Partner dreht sich langsam um",
+    "figur": true,
+    "raetsel": 1,
+    "stumm": true
+   },
+   "punkte": {
+    "satz": [
+     2,
+     "Fremdes Haus mit eigenem Kinderfoto"
+    ],
+    "gegner": [
+     1,
+     "Partner drängt, sein Ziel ist unklar"
+    ],
+    "falle": [
+     1,
+     "Alarm scharf, nur der Partner kennt den Code"
+    ],
+    "naehe": [
+     2,
+     "Es geht um dein eigenes Leben"
+    ],
+    "beweis": [
+     2,
+     "Foto, Hund und Fingerabdruck"
+    ],
+    "klar": [
+     2,
+     "Einbruch sofort verständlich"
+    ],
+    "mitdenken": [
+     2,
+     "Zuschauer merkt vor dir, dass du dich auskennst"
+    ]
+   },
+   "treppe": [
+    [
+     "Dein Kinderfoto am Kühlschrank",
+     2
+    ],
+    [
+     "Der Wachhund bellt nicht, er freut sich",
+     4
+    ],
+    [
+     "Du findest im Dunkeln jeden Lichtschalter",
+     5
+    ],
+    [
+     "Der Tresor öffnet sich mit deinem Finger",
+     7
+    ],
+    [
+     "Im Schlafzimmer liegt eine Frau, neben ihr dein Vermisstenplakat",
+     8
+    ],
+    [
+     "Partner: Danke. Jetzt brauche ich dich nicht mehr",
+     10
+    ]
+   ],
+   "twist": {
+    "satz": "Es ist dein eigenes Haus. Dein Partner hat dir nach dem Unfall eingeredet, du wärst ein Dieb.",
+    "hinweise": [
+     "Der Hund wedelt",
+     "Du kennst jeden Lichtschalter",
+     "Die Narbe am Kopf, über die er nie reden will"
+    ],
+    "anfang_neu": "Der Einbruch war für deinen Finger geplant",
+    "erraten": 2
+   },
+   "orte": 4,
+   "figuren": 4
+  },
+  {
+   "titel": "Ich hatte nie einen Bruder",
+   "genre": "familie",
+   "motor": "Falsche Person",
+   "satz": "Deine Eltern bringen deinen Bruder nach Hause, aber du hattest nie einen Bruder.",
+   "hook": {
+    "ton": "Mama, wer ist das?",
+    "bild": "Fremder Junge in der Haustür, die Eltern lächeln zu breit",
+    "figur": true,
+    "raetsel": 1,
+    "stumm": true
+   },
+   "punkte": {
+    "satz": [
+     2,
+     "Alle kennen ihn, nur du nicht"
+    ],
+    "gegner": [
+     2,
+     "Fremder Junge, später die Eltern"
+    ],
+    "falle": [
+     2,
+     "Du wohnst mit ihm in einem Zimmer, Türen verriegelt"
+    ],
+    "naehe": [
+     2,
+     "Es geht um deine eigene Familie"
+    ],
+    "beweis": [
+     2,
+     "Er ist auf jedem Familienfoto"
+    ],
+    "klar": [
+     2,
+     "Zuhause und Geschwister kennt jeder"
+    ],
+    "mitdenken": [
+     1,
+     "Zuschauer verdächtigt den Jungen, die Fotos verraten anderes"
+    ]
+   },
+   "treppe": [
+    [
+     "Er ist auf allen Familienfotos",
+     3
+    ],
+    [
+     "Nachts steht er an deinem Bett und zählt die Fenster",
+     5
+    ],
+    [
+     "Die Fotos sind frisch geklebt, von dir gibt es keins als Baby",
+     6
+    ],
+    [
+     "Er zeigt dir dasselbe Muttermal wie deins",
+     7
+    ],
+    [
+     "Er flüstert: Das sind nicht deine Eltern",
+     8
+    ],
+    [
+     "Mama steht in der Tür: Ihr wollt doch nicht gehen?",
+     10
+    ]
+   ],
+   "twist": {
+    "satz": "Er ist dein echter Bruder. Deine Eltern haben dich als Baby entführt, und jetzt auch ihn.",
+    "hinweise": [
+     "Kein Babyfoto von dir",
+     "Eltern erschrecken bei jeder Sirene",
+     "Gleiches Muttermal"
+    ],
+    "anfang_neu": "Nicht er ist der Fremde, sondern die Eltern",
+    "erraten": 2
+   },
+   "orte": 4,
+   "figuren": 4
+  },
+  {
+   "titel": "Der Tote ruft an",
+   "genre": "krimi",
+   "motor": "Er ist schon drin",
+   "satz": "Der Tote liegt vor dir und ruft gerade bei der Polizei an.",
+   "hook": {
+    "ton": "Hallo? Ich möchte meinen Mord melden.",
+    "bild": "Zugedeckter Körper im Museum, dein Kollege reicht dir blass das Telefon",
+    "figur": true,
+    "raetsel": 1,
+    "stumm": true
+   },
+   "punkte": {
+    "satz": [
+     2,
+     "Ein Toter ruft an"
+    ],
+    "gegner": [
+     2,
+     "Der Anrufer sieht dich und ist nah"
+    ],
+    "falle": [
+     2,
+     "Museum abgeriegelt, niemand darf raus"
+    ],
+    "naehe": [
+     1,
+     "Du bist der Ermittler im selben Raum"
+    ],
+    "beweis": [
+     2,
+     "Beschlagenes Uhrglas auf dem Toten"
+    ],
+    "klar": [
+     2,
+     "Leiche und Anruf sofort klar"
+    ],
+    "mitdenken": [
+     2,
+     "Hinweise auf den Atem sind im Bild"
+    ]
+   },
+   "treppe": [
+    [
+     "Der Tote meldet seinen Mord",
+     3
+    ],
+    [
+     "Er beschreibt, was du gerade anhast",
+     5
+    ],
+    [
+     "Drei Verdächtige, alle haben ein Alibi",
+     6
+    ],
+    [
+     "Nur der Arzt hat den Puls gefühlt",
+     7
+    ],
+    [
+     "Das Uhrglas am Arm des Toten ist beschlagen",
+     8
+    ],
+    [
+     "Du drehst dich um: Die Trage ist leer",
+     10
+    ]
+   ],
+   "twist": {
+    "satz": "Der Tote lebt. Er wollte als Leiche mit der Beute an allen Wachen vorbeigetragen werden.",
+    "hinweise": [
+     "Beschlagenes Uhrglas",
+     "Nur der Arzt durfte ihn berühren",
+     "Der Diamant fehlt, aber niemand hat ihn"
+    ],
+    "anfang_neu": "Der Anruf war ein Ablenkungsmanöver",
+    "erraten": 2
+   },
+   "orte": 3,
+   "figuren": 5
+  },
+  {
+   "titel": "Einer mehr auf dem Bild",
+   "genre": "horror",
+   "motor": "Er ist schon drin",
+   "satz": "Dein Sohn malt jeden Abend eure Familie und heute ist einer mehr drauf.",
+   "hook": {
+    "ton": "Mama, du hast den Mann vergessen.",
+    "bild": "Kind hält eine Zeichnung hoch, hinter ihm steht der Schrank einen Spalt offen",
+    "figur": true,
+    "raetsel": 1,
+    "stumm": true
+   },
+   "punkte": {
+    "satz": [
+     2,
+     "Auf dem Bild wohnt jemand mehr als im Haus"
+    ],
+    "gegner": [
+     2,
+     "Unbekannter Mann im Haus"
+    ],
+    "falle": [
+     2,
+     "Nachts allein zu Hause, neues Schloss von innen verriegelt"
+    ],
+    "naehe": [
+     2,
+     "Dein kleiner Sohn"
+    ],
+    "beweis": [
+     2,
+     "Die Zeichnungen zeigen, wo er steht"
+    ],
+    "klar": [
+     2,
+     "Kinderbild versteht jeder"
+    ],
+    "mitdenken": [
+     2,
+     "Zuschauer sucht den Mann im Zimmer"
+    ]
+   },
+   "treppe": [
+    [
+     "Ein Mann mehr auf dem Bild",
+     2
+    ],
+    [
+     "Auf jedem Bild steht er näher am Bett",
+     4
+    ],
+    [
+     "Der Platz auf dem Bild ist euer Schrank, er ist warm",
+     6
+    ],
+    [
+     "Du rufst deinen Freund, er kommt sofort",
+     7
+    ],
+    [
+     "Sohn: Mama, der Mann hat Angst vor ihm",
+     8
+    ],
+    [
+     "Dein Freund schließt die Tür von innen ab",
+     10
+    ]
+   ],
+   "twist": {
+    "satz": "Der Mann im Schrank wollte euch warnen. Gefährlich ist dein neuer Freund.",
+    "hinweise": [
+     "Der Mann steht auf jedem Bild zwischen Kind und Freund",
+     "Der Freund hat das neue Schloss eingebaut",
+     "Den Freund malt das Kind ohne Augen"
+    ],
+    "anfang_neu": "Der Fremde hat das Kind bewacht",
+    "erraten": 2
+   },
+   "orte": 3,
+   "figuren": 4
+  },
+  {
+   "titel": "Der Richter",
+   "genre": "wer-luegt",
+   "motor": "Falsche Person",
+   "satz": "Die Zeugin soll auf den Täter zeigen und zeigt auf dich, den Richter.",
+   "hook": {
+    "ton": "Der da war es!",
+    "bild": "Zeugin streckt den Arm direkt in die Kamera",
+    "figur": true,
+    "raetsel": 1,
+    "stumm": true
+   },
+   "punkte": {
+    "satz": [
+     2,
+     "Der Richter wird beschuldigt"
+    ],
+    "gegner": [
+     1,
+     "Der wahre Täter ist im Saal"
+    ],
+    "falle": [
+     1,
+     "Der Saal ist verschlossen"
+    ],
+    "naehe": [
+     2,
+     "Du selbst wirst beschuldigt"
+    ],
+    "beweis": [
+     1,
+     "Die Tatwaffe liegt vor dir"
+    ],
+    "klar": [
+     2,
+     "Gerichtssaal versteht jeder"
+    ],
+    "mitdenken": [
+     2,
+     "Zuschauer prüft, wohin sie wirklich zeigt"
+    ]
+   },
+   "treppe": [
+    [
+     "Sie zeigt auf dich",
+     3
+    ],
+    [
+     "Dein Fingerabdruck ist auf der Tatwaffe",
+     5
+    ],
+    [
+     "Dein Wachmann war in der Nacht bei dir, er schweigt",
+     7
+    ],
+    [
+     "Sie zeigt noch einmal, etwas höher",
+     8
+    ],
+    [
+     "Hinter dir knarrt der Boden",
+     10
+    ]
+   ],
+   "twist": {
+    "satz": "Sie hat nie auf dich gezeigt, sondern auf den Justizwachmann hinter dir.",
+    "hinweise": [
+     "Er wechselt bei jeder Frage den Platz",
+     "Sie schaut an dir vorbei"
+    ],
+    "anfang_neu": "Der ausgestreckte Arm galt nicht dir",
+    "erraten": 2
+   },
+   "orte": 2,
+   "figuren": 4,
+   "aehnlich": "„Der Nachbar gegenüber“ (@exodus.story) nutzt dieselbe Überraschung „hinter dir“"
+  },
+  {
+   "titel": "Fünf Fremde",
+   "genre": "raetsel",
+   "motor": "Wer lügt",
+   "satz": "Fünf Fremde wachen in einem Raum auf und auf deinem Arm steht: Du warst es.",
+   "hook": {
+    "ton": "Was habe ich getan?",
+    "bild": "Fünf Menschen starren dich an",
+    "figur": true,
+    "raetsel": 1,
+    "stumm": true
+   },
+   "punkte": {
+    "satz": [
+     2,
+     "Du bist Täter und weißt es nicht"
+    ],
+    "gegner": [
+     2,
+     "Einer der fünf hat es geschrieben"
+    ],
+    "falle": [
+     2,
+     "Raum ohne Tür"
+    ],
+    "naehe": [
+     1,
+     "Nur du, niemand zu schützen"
+    ],
+    "beweis": [
+     2,
+     "Schrift auf dem Arm"
+    ],
+    "klar": [
+     1,
+     "Vorgeschichte muss erklärt werden"
+    ],
+    "mitdenken": [
+     2,
+     "Zuschauer sucht den Täter"
+    ]
+   },
+   "treppe": [
+    [
+     "Schrift auf dem Arm",
+     3
+    ],
+    [
+     "Alle erinnern sich, nur du nicht",
+     5
+    ],
+    [
+     "Einer kennt den Ausgang",
+     6
+    ],
+    [
+     "Das Licht geht aus, vier sind übrig",
+     8
+    ],
+    [
+     "Die Handschrift ist deine",
+     10
+    ]
+   ],
+   "twist": {
+    "satz": "Du hast alles selbst geplant und dir die Erinnerung genommen.",
+    "hinweise": [
+     "Handschrift",
+     "Du kennst den Raum"
+    ],
+    "anfang_neu": "Die Nachricht war von dir an dich",
+    "erraten": 4
+   },
+   "orte": 1,
+   "figuren": 6
+  },
+  {
+   "titel": "Der Schein von morgen",
+   "genre": "raetsel",
+   "motor": "Falle mit Gegner",
+   "satz": "Du findest einen Lottoschein und das Datum darauf ist morgen.",
+   "hook": {
+    "ton": "Der ist ja von morgen.",
+    "bild": "Hand hält einen Lottoschein",
+    "figur": false,
+    "raetsel": 1,
+    "stumm": true
+   },
+   "punkte": {
+    "satz": [
+     2,
+     "Schein aus der Zukunft"
+    ],
+    "gegner": [
+     0,
+     "Es gibt keinen Gegner im Bild"
+    ],
+    "falle": [
+     0,
+     "Man könnte ihn einfach wegwerfen"
+    ],
+    "naehe": [
+     1,
+     "Es betrifft dich, aber ohne Gefahr"
+    ],
+    "beweis": [
+     2,
+     "Das Datum auf dem Schein"
+    ],
+    "klar": [
+     2,
+     "Lotto kennt jeder"
+    ],
+    "mitdenken": [
+     1,
+     "Man rätselt kurz über das Datum"
+    ]
+   },
+   "treppe": [
+    [
+     "Datum von morgen",
+     2
+    ],
+    [
+     "Die Zahlen stimmen",
+     4
+    ],
+    [
+     "Jemand ruft an",
+     6
+    ]
+   ],
+   "twist": {
+    "satz": "Der Schein ist eine Falle der Lottogesellschaft.",
+    "hinweise": [
+     "Papier ist zu neu"
+    ],
+    "anfang_neu": "",
+    "erraten": 3
+   },
+   "orte": 3,
+   "figuren": 3
+  }
+ ]
+}

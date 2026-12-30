@@ -6,6 +6,10 @@ Neueste Einträge oben. Format:
     - O-Ton: "..."
     - Regel: ... (dauerhaft | einmalig)
 
+## 2026-12-30 – Selbstständig Themen finden (alle Videos)
+- O-Ton: "es müssen nicht immer Horror Storys sein", "die ersten Sekunden sehr stark", "die Spannung immer besser wird", "Analysiere immer als erstes die besten viralsten tik toks und die schlechtesten", "abwechslungsreiche virale Themen über Themen wie wer lügt, horror, Kriminalfälle, Rätsel", "Mache noch kein Video"
+- Regel: neuer Skill `themen-finder` mit Ablauf, Test und Account-Analyse (dauerhaft). Vor jedem neuen Thema zuerst Gewinner und Verlierer vergleichen.
+
 ## 2026-12-30 – Zwei Mamas Teil 2, fünfte Fassung (Treppen-Ende)
 - O-Ton: "Füge in einer passenden stelle ein die szene ein, wo der sohn merkt dass die schlüsser der mama an der tür hängen und sie nie weg war", "Sage sowas wie: Mamas schlüssel sind hier, sie hat das haus nie verlassen"
 - Umgesetzt bei 8–13,6 s, direkt nach dem Zuschlagen der Haustür. Regel: Beweise aus Teil 1 sichtbar auflösen (dauerhaft).
