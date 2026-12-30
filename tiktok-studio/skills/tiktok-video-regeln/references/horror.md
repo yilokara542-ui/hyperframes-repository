@@ -28,6 +28,7 @@ Weniger erzählen, mehr zeigen. Animationsstil, Figuren und visuelle Identität 
 - **Gefühle sieht und hört man:** Wer Schreckliches sieht, erschrickt, schreit, weicht zurück. Wer getroffen wird oder fällt, schreit. Keine neutralen Gesichter in Schreckmomenten.
 - **Regeln der Wesen gelten von Anfang an.** Keine neue Fähigkeit mitten in der Geschichte, die vorher nicht zu sehen war (Beispiel: plötzliches Nachmachen).
 - **Hook:** im ersten Bild passiert schon etwas Gewaltsames oder Unmögliches (Hand bricht durch die Tür und packt das Kind), kein ruhiges Standbild.
+- **Flackerlicht und Blitze: höchstens drei Hell-Dunkel-Wechsel je Sekunde** (sonst gefährlich für Menschen mit Epilepsie). Gesichter in Schreckmomenten liegen in der hellen Phase.
 - Mittel, die funktionieren: Blitz zeigt etwas, beim zweiten Blitz ist es näher; Gestalten hinter Milchglas; Geräusch ohne sichtbare Quelle, dann langsames Umdrehen; plötzliche Stille vor der Wendung.
 
 ## Reihen
