@@ -2,6 +2,9 @@
 import json
 from pathlib import Path
 O = Path(__file__).resolve().parent
+EIN, CUT = 5.6, 8.05                                                              # Einschub am Schlüsselbrett
+neu = lambda t: t if t < CUT else round(t + EIN, 3)
+alt = lambda t: t if t < CUT else max(CUT, round(t - EIN, 3))
 P = [
  (0.12, 'mia', 'mia', .05, 2.30, [('HILFE!', .08), ('SIE HAT MICH!', 1.15)]),
  (2.62, 'w', 'falsch', .05, 1.02, [('', .05)]),
@@ -22,7 +25,8 @@ P = [
  (74.9, 'w', 'falsch', 7.45, 9.55, [('Gut gemacht,', 7.50), ('mein Schatz.', 8.60)]),
  (78.5, 'echt', 'echt', 8.86, 10.12, [('NEIN!', 8.92)]),
 ]
-ENDE, KARTE = 83.6, 80.9
+P = sorted([(neu(t), *r) for t, *r in P] + [(8.8, 'du', 'schl', .12, 4.54, [('Mamas Schlüssel sind hier.', .22), ('Sie hat das Haus', 2.54), ('nie verlassen!', 3.42)])])
+ENDE, KARTE = 89.2, 86.5
 if __name__ == '__main__':
     import wave, numpy as np
     A = {}

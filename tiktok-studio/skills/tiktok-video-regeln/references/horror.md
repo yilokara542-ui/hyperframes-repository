@@ -33,6 +33,7 @@ Weniger erzählen, mehr zeigen. Animationsstil, Figuren und visuelle Identität 
 - **Was die Wendung braucht, sieht man vorher deutlich** (Beispiel: eigenes Spiegelbild, damit man den Doppelgänger sofort erkennt).
 - **Beine dürfen sich nie verdrehen oder kreuzen:** Drehungen laufen über kleine Schritte (höchstens 60° je Schritt, äußerer Fuß zuerst), der Körper folgt den Füßen. `bewegung.js` meldet unter `BEINE` die schlechten Bilder, erlaubt sind **0** bei jeder Figur.
 - **Niemand taucht aus dem Nichts auf:** Kommt eine Figur dazu, sieht man ihren Weg (Tür geht auf, Treppe herunter, erst Beine, dann Gesicht). Ihr Kommen selbst ist eine Spannungsszene: Geräusch, Reaktion der anderen, wir drehen uns um, sie kommt Schritt für Schritt näher. Kein Versetzen, solange der Zuschauer nicht wusste, dass sie in der Nähe ist.
+- **Beweise aus Teil 1 löst die Hauptfigur sichtbar auf:** Sie sieht den Gegenstand groß im Bild, berührt ihn und sagt in einem klaren Satz, was er bedeutet („Mamas Schlüssel sind hier. Sie hat das Haus nie verlassen!“). Die Erkenntnis führt direkt zur nächsten Handlung.
 - **Sätze am Höhepunkt sagen direkt, was los ist** („Du bist nicht mein Sohn!“ statt „Mein Sohn ist hier!“). Muss man über einen Satz nachdenken, wird er ersetzt.
 - Vor Abgabe das ganze Video in Einzelbildern ansehen: schwebende Teile, Hände vor Gesichtern, Körper in Wänden, plötzliches Auftauchen.
 

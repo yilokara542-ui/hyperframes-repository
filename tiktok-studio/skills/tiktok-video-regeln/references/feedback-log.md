@@ -6,6 +6,10 @@ Neueste Einträge oben. Format:
     - O-Ton: "..."
     - Regel: ... (dauerhaft | einmalig)
 
+## 2026-12-30 – Zwei Mamas Teil 2, fünfte Fassung (Treppen-Ende)
+- O-Ton: "Füge in einer passenden stelle ein die szene ein, wo der sohn merkt dass die schlüsser der mama an der tür hängen und sie nie weg war", "Sage sowas wie: Mamas schlüssel sind hier, sie hat das haus nie verlassen"
+- Umgesetzt bei 8–13,6 s, direkt nach dem Zuschlagen der Haustür. Regel: Beweise aus Teil 1 sichtbar auflösen (dauerhaft).
+
 ## 2026-12-30 – Zwei Mamas Teil 2, vierte Fassung
 - O-Ton: "bei der Animation verdrehen sich manchmal die Beine", "mein Sohn ist hier" "verwirrt und macht die Story schlechte", "Das aus dem nichts die Mutter da ist ist verwirrend, zeige wie die anderen Mütter unten in den Keller kommen und baue da nochmal Spannung auf"
 - Nachgemessen: Füße bis 179° gegen den Körper verdreht, Mia in 109 Prüfbildern mit gekreuzten Beinen. Ursache: Füße und Körper drehten in verschiedene Richtungen.

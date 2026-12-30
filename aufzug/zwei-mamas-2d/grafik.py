@@ -1,14 +1,14 @@
 """Untertitel je Rolle, Hinweis auf Teil 2 und Schlusskarte."""
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
-from plan import P
+from plan import P, alt
 O = Path(__file__).resolve().parent; z = lambda t: f'0:{int(t // 60):02d}:{t % 60:05.2f}'; F = dict(w='&H009AAAFF', echt='&H00B9CFFF', mia='&H00C9A6FF', du='&H00FFFFFF', junge='&H008CE6FF')
 o = "[Script Info]\nPlayResX: 1080\nPlayResY: 1920\n[V4+ Styles]\nFormat: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\n"
 for k, c in F.items(): o += f"Style: {k},Montserrat ExtraBold,70,{c},&H0,&H00101010,&H80000000,0,{-1 if False else 0},0,0,100,100,0,0,1,7,2,5,70,70,0,1\n"
 o += "[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n"
 for t, k, _, a, b, T in P:
     for i, (s, w) in enumerate(T):
-        y = 1190 if t < 2.4 else 860 if 37 < t < 42 else 1400 if 56 < t < 61 else 1480 if 74 < t < 78 else 1350
+        y = 1190 if t < 2.4 else 860 if 37 < alt(t) < 42 else 1400 if 56 < alt(t) < 61 else 1480 if 74 < alt(t) < 78 else 1350
         if not s: continue
         e = T[i + 1][1] if i + 1 < len(T) else b + .15; g = ''; o += f"Dialogue: 0,{z(max(0, t + w - a - .05))},{z(t + e - a - .05)},{k},,0,0,0,,{{\\pos(540,{y}){g}}}{s}\n"
 (O / 'untertitel.ass').write_text(o)

@@ -13,23 +13,26 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 0,0:00:00.10,0:00:01.17,mia,,0,0,0,,{\pos(540,1190)}HILFE!
 Dialogue: 0,0:00:01.17,0:00:02.47,mia,,0,0,0,,{\pos(540,1190)}SIE HAT MICH!
 Dialogue: 0,0:00:05.39,0:00:07.19,mia,,0,0,0,,{\pos(540,1350)}Da draußen sind noch mehr!
-Dialogue: 0,0:00:08.20,0:00:09.42,du,,0,0,0,,{\pos(540,1350)}Ich kenne ein Versteck!
-Dialogue: 0,0:00:12.81,0:00:13.80,du,,0,0,0,,{\pos(540,1350)}Mia, komm!
-Dialogue: 0,0:00:14.21,0:00:15.66,w,,0,0,0,,{\pos(540,1350)}Lauft doch nicht weg.
-Dialogue: 0,0:00:23.21,0:00:24.50,du,,0,0,0,,{\pos(540,1350)}Sie sind im Haus.
-Dialogue: 0,0:00:37.69,0:00:38.73,du,,0,0,0,,{\pos(540,860)}Mia?
-Dialogue: 0,0:00:38.73,0:00:40.34,du,,0,0,0,,{\pos(540,860)}Du darfst doch keine Nüsse.
-Dialogue: 0,0:00:40.81,0:00:41.92,mia,,0,0,0,,{\pos(540,860)}Ich weiß.
-Dialogue: 0,0:00:43.30,0:00:44.42,mia,,0,0,0,,{\pos(540,1350)}Mama!
-Dialogue: 0,0:00:44.42,0:00:45.70,mia,,0,0,0,,{\pos(540,1350)}Hier sind wir!
-Dialogue: 0,0:00:46.49,0:00:48.02,w,,0,0,0,,{\pos(540,1350)}Kommt, Kinder.
-Dialogue: 0,0:00:54.00,0:00:55.86,du,,0,0,0,,{\pos(540,1350)}Mama! Ich bin's!
-Dialogue: 0,0:00:56.91,0:00:57.89,echt,,0,0,0,,{\pos(540,1400)}NEIN!
-Dialogue: 0,0:00:57.89,0:00:59.36,echt,,0,0,0,,{\pos(540,1400)}BLEIB WEG VON UNS!
-Dialogue: 0,0:00:59.75,0:01:00.71,echt,,0,0,0,,{\pos(540,1400)}DU BIST NICHT
-Dialogue: 0,0:01:00.71,0:01:01.86,echt,,0,0,0,,{\pos(540,1400)}MEIN SOHN!
-Dialogue: 0,0:01:03.01,0:01:04.09,junge,,0,0,0,,{\pos(540,1350)}Mama?
-Dialogue: 0,0:01:04.09,0:01:05.20,junge,,0,0,0,,{\pos(540,1350)}Wer ist das?
-Dialogue: 0,0:01:14.90,0:01:16.00,w,,0,0,0,,{\pos(540,1480)}Gut gemacht,
-Dialogue: 0,0:01:16.00,0:01:17.10,w,,0,0,0,,{\pos(540,1480)}mein Schatz.
-Dialogue: 0,0:01:18.51,0:01:19.86,echt,,0,0,0,,{\pos(540,1350)}NEIN!
+Dialogue: 0,0:00:08.85,0:00:11.17,du,,0,0,0,,{\pos(540,1350)}Mamas Schlüssel sind hier.
+Dialogue: 0,0:00:11.17,0:00:12.05,du,,0,0,0,,{\pos(540,1350)}Sie hat das Haus
+Dialogue: 0,0:00:12.05,0:00:13.32,du,,0,0,0,,{\pos(540,1350)}nie verlassen!
+Dialogue: 0,0:00:13.80,0:00:15.02,du,,0,0,0,,{\pos(540,1350)}Ich kenne ein Versteck!
+Dialogue: 0,0:00:18.41,0:00:19.40,du,,0,0,0,,{\pos(540,1350)}Mia, komm!
+Dialogue: 0,0:00:19.81,0:00:21.26,w,,0,0,0,,{\pos(540,1350)}Lauft doch nicht weg.
+Dialogue: 0,0:00:28.81,0:00:30.10,du,,0,0,0,,{\pos(540,1350)}Sie sind im Haus.
+Dialogue: 0,0:00:43.29,0:00:44.33,du,,0,0,0,,{\pos(540,860)}Mia?
+Dialogue: 0,0:00:44.33,0:00:45.94,du,,0,0,0,,{\pos(540,860)}Du darfst doch keine Nüsse.
+Dialogue: 0,0:00:46.41,0:00:47.52,mia,,0,0,0,,{\pos(540,860)}Ich weiß.
+Dialogue: 0,0:00:48.90,0:00:50.02,mia,,0,0,0,,{\pos(540,1350)}Mama!
+Dialogue: 0,0:00:50.02,0:00:51.30,mia,,0,0,0,,{\pos(540,1350)}Hier sind wir!
+Dialogue: 0,0:00:52.09,0:00:53.62,w,,0,0,0,,{\pos(540,1350)}Kommt, Kinder.
+Dialogue: 0,0:00:59.60,0:01:01.46,du,,0,0,0,,{\pos(540,1350)}Mama! Ich bin's!
+Dialogue: 0,0:01:02.51,0:01:03.49,echt,,0,0,0,,{\pos(540,1400)}NEIN!
+Dialogue: 0,0:01:03.49,0:01:04.96,echt,,0,0,0,,{\pos(540,1400)}BLEIB WEG VON UNS!
+Dialogue: 0,0:01:05.35,0:01:06.31,echt,,0,0,0,,{\pos(540,1400)}DU BIST NICHT
+Dialogue: 0,0:01:06.31,0:01:07.46,echt,,0,0,0,,{\pos(540,1400)}MEIN SOHN!
+Dialogue: 0,0:01:08.61,0:01:09.69,junge,,0,0,0,,{\pos(540,1350)}Mama?
+Dialogue: 0,0:01:09.69,0:01:10.80,junge,,0,0,0,,{\pos(540,1350)}Wer ist das?
+Dialogue: 0,0:01:20.50,0:01:21.60,w,,0,0,0,,{\pos(540,1480)}Gut gemacht,
+Dialogue: 0,0:01:21.60,0:01:22.70,w,,0,0,0,,{\pos(540,1480)}mein Schatz.
+Dialogue: 0,0:01:24.11,0:01:25.46,echt,,0,0,0,,{\pos(540,1350)}NEIN!
