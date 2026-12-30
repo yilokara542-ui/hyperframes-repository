@@ -791,6 +791,810 @@
    },
    "orte": 3,
    "figuren": 3
+  },
+  {
+   "titel": "Zwei Polizisten",
+   "genre": "wer-luegt",
+   "motor": "Wer lügt",
+   "satz": "Zwei Polizisten stehen vor deiner Tür und jeder warnt dich vor dem anderen.",
+   "hook": {
+    "ton": "Mach nicht auf! Er ist kein Polizist!",
+    "bild": "Blick durch den Türspion, zwei Uniformen starren sich an",
+    "figur": true,
+    "raetsel": 1,
+    "stumm": true
+   },
+   "punkte": {
+    "satz": [
+     2,
+     "Zwei Helfer beschuldigen sich gegenseitig"
+    ],
+    "gegner": [
+     2,
+     "Mindestens einer will herein"
+    ],
+    "falle": [
+     2,
+     "Einziger Ausgang ist genau diese Tür"
+    ],
+    "naehe": [
+     2,
+     "Dein kleiner Bruder schläft nebenan"
+    ],
+    "beweis": [
+     2,
+     "Dienstausweise und Schuhe im Türspion"
+    ],
+    "klar": [
+     2,
+     "Polizei an der Tür kennt jeder"
+    ],
+    "mitdenken": [
+     2,
+     "Zuschauer vergleicht beide durch den Spion"
+    ]
+   },
+   "treppe": [
+    [
+     "Jeder nennt den anderen einen Einbrecher",
+     3
+    ],
+    [
+     "Der Notruf sagt: Wir haben niemanden geschickt",
+     5
+    ],
+    [
+     "Einer hat trockene Schuhe, obwohl es regnet",
+     6
+    ],
+    [
+     "Einer kennt den Namen deines Bruders",
+     7
+    ],
+    [
+     "Du öffnest dem mit den nassen Schuhen",
+     8
+    ],
+    [
+     "Beide treten ein und schließen gemeinsam ab",
+     10
+    ]
+   ],
+   "twist": {
+    "satz": "Beide gehören zusammen. Der Streit war nur Theater, damit du aufmachst.",
+    "hinweise": [
+     "Beide Ausweise haben dieselbe Nummer",
+     "Sie berühren sich im Streit nie"
+    ],
+    "anfang_neu": "Die Warnung im ersten Satz war der Trick",
+    "erraten": 2
+   },
+   "orte": 3,
+   "figuren": 4
+  },
+  {
+   "titel": "Er sitzt am Tisch",
+   "genre": "krimi",
+   "motor": "Er ist schon drin",
+   "satz": "Deine kleine Schwester hat den Einbrecher gesehen und sagt, er ist am Esstisch.",
+   "hook": {
+    "ton": "Der böse Mann ist hier am Tisch.",
+    "bild": "Kind zeigt mit der Gabel, vier Erwachsene erstarren",
+    "figur": true,
+    "raetsel": 1,
+    "stumm": true
+   },
+   "punkte": {
+    "satz": [
+     2,
+     "Der Einbrecher soll beim Essen dabei sein"
+    ],
+    "gegner": [
+     2,
+     "Bewaffneter Einbrecher ist im Haus"
+    ],
+    "falle": [
+     2,
+     "Eingeschneit, das Telefon ist tot"
+    ],
+    "naehe": [
+     2,
+     "Die eigene Familie und die kleine Schwester"
+    ],
+    "beweis": [
+     1,
+     "Das Messer fehlt im Block"
+    ],
+    "klar": [
+     2,
+     "Abendessen mit der Familie kennt jeder"
+    ],
+    "mitdenken": [
+     2,
+     "Zuschauer verdächtigt jeden am Tisch"
+    ]
+   },
+   "treppe": [
+    [
+     "Sie zeigt auf den Tisch",
+     3
+    ],
+    [
+     "Im Messerblock fehlt ein Messer",
+     5
+    ],
+    [
+     "Der Onkel hat ein falsches Alibi, alle fallen über ihn her",
+     6
+    ],
+    [
+     "Der Hund knurrt den Boden an",
+     7
+    ],
+    [
+     "Sie sagt: Nicht auf dem Stuhl",
+     8
+    ],
+    [
+     "Die Tischdecke bewegt sich",
+     10
+    ]
+   ],
+   "twist": {
+    "satz": "Er sitzt nicht am Tisch, sondern darunter.",
+    "hinweise": [
+     "Der Hund knurrt nach unten",
+     "Heruntergefallenes Brot verschwindet"
+    ],
+    "anfang_neu": "Das Kind hat von Anfang an die Wahrheit gesagt",
+    "erraten": 2
+   },
+   "orte": 3,
+   "figuren": 5
+  },
+  {
+   "titel": "Du riechst anders",
+   "genre": "raetsel",
+   "motor": "Falsche Person",
+   "satz": "Du bist blind und heute riecht dein Mann ganz anders.",
+   "hook": {
+    "ton": "Schatz, du riechst heute anders.",
+    "bild": "Blinde Frau umarmt einen Mann, nur der Zuschauer sieht sein erschrockenes Gesicht",
+    "figur": true,
+    "raetsel": 1,
+    "stumm": true
+   },
+   "punkte": {
+    "satz": [
+     2,
+     "Der eigene Mann ist vielleicht ein Fremder"
+    ],
+    "gegner": [
+     2,
+     "Ein Mann, der seine Stimme verstellt"
+    ],
+    "falle": [
+     2,
+     "Sie sieht nichts und ist mit ihm eingeschlossen"
+    ],
+    "naehe": [
+     2,
+     "Es geht um sie und ihren Mann"
+    ],
+    "beweis": [
+     2,
+     "Geruch, Ehering und Türcode"
+    ],
+    "klar": [
+     2,
+     "Sofort ohne Erklärung verständlich"
+    ],
+    "mitdenken": [
+     2,
+     "Zuschauer sieht, was sie nicht sehen kann"
+    ]
+   },
+   "treppe": [
+    [
+     "Er riecht anders",
+     2
+    ],
+    [
+     "Sein Ehering hat eine andere Gravur",
+     5
+    ],
+    [
+     "Er weiß einen Kosenamen, den lange niemand gesagt hat",
+     6
+    ],
+    [
+     "Ein zweiter Mann kommt nach Hause, mit der gewohnten Stimme",
+     8
+    ],
+    [
+     "Beide sagen: Ich bin dein Mann",
+     9
+    ],
+    [
+     "Der Gewohnte schließt ab und flüstert: Schade",
+     10
+    ]
+   ],
+   "twist": {
+    "satz": "Der Fremde ist dein echter Mann. Der andere lebt seit einem Jahr an seiner Stelle.",
+    "hinweise": [
+     "Der Türcode wurde vor einem Jahr geändert",
+     "Nur der Neue kennt den alten Kosenamen",
+     "Der Gewohnte hat alle Fotos abgehängt"
+    ],
+    "anfang_neu": "Der falsche Geruch war der richtige Mann",
+    "erraten": 1
+   },
+   "orte": 3,
+   "figuren": 3
+  },
+  {
+   "titel": "Omas Tee",
+   "genre": "krimi",
+   "motor": "Falle mit Gegner",
+   "satz": "Oma liest ihr eigenes Testament vor, denn ihr Mörder sitzt mit am Tisch.",
+   "hook": {
+    "ton": "Einer von euch wollte mich umbringen.",
+    "bild": "Oma sitzt vor dem eigenen Sarg und schenkt lächelnd Tee ein",
+    "figur": true,
+    "raetsel": 1,
+    "stumm": true
+   },
+   "punkte": {
+    "satz": [
+     2,
+     "Die Tote liest selbst vor"
+    ],
+    "gegner": [
+     2,
+     "Einer der Verwandten ist der Täter"
+    ],
+    "falle": [
+     2,
+     "Tür zu, der Tee soll vergiftet sein"
+    ],
+    "naehe": [
+     2,
+     "Es ist die eigene Familie"
+    ],
+    "beweis": [
+     2,
+     "Teetassen vor jedem Gast"
+    ],
+    "klar": [
+     2,
+     "Testament und Erbstreit kennt jeder"
+    ],
+    "mitdenken": [
+     2,
+     "Zuschauer beobachtet, wer trinkt"
+    ]
+   },
+   "treppe": [
+    [
+     "Oma lebt und nennt keinen Namen",
+     3
+    ],
+    [
+     "Ihr habt alle davon getrunken, noch zehn Minuten",
+     5
+    ],
+    [
+     "Jeder verrät ein Geheimnis eines anderen",
+     6
+    ],
+    [
+     "Das Gegengift reicht nur für einen",
+     8
+    ],
+    [
+     "Alle kämpfen darum, nur einer bleibt ruhig sitzen",
+     9
+    ],
+    [
+     "Oma schaut auf seine volle Tasse",
+     10
+    ]
+   ],
+   "twist": {
+    "satz": "Der Tee war nie vergiftet. Nur der Täter hat ihn nicht angerührt.",
+    "hinweise": [
+     "Seine Tasse bleibt immer voll",
+     "Oma trinkt selbst davon"
+    ],
+    "anfang_neu": "Das Teetrinken im ersten Bild war der Test",
+    "erraten": 2
+   },
+   "orte": 2,
+   "figuren": 5
+  },
+  {
+   "titel": "Fünf Paar Schuhe",
+   "genre": "ueberleben",
+   "motor": "Der Helfer ist der Täter",
+   "satz": "Ihr seid zu viert eingeschneit, aber im Flur stehen fünf Paar nasse Schuhe.",
+   "hook": {
+    "ton": "Wem gehören die Schuhe?",
+    "bild": "Taschenlampe auf fünf tropfende Paar Schuhe, dahinter das Gesicht des Wirts",
+    "figur": true,
+    "raetsel": 1,
+    "stumm": true
+   },
+   "punkte": {
+    "satz": [
+     2,
+     "Mehr Schuhe als Menschen"
+    ],
+    "gegner": [
+     2,
+     "Jemand versteckt etwas im Haus"
+    ],
+    "falle": [
+     2,
+     "Schneesturm, die nächste Hilfe ist weit weg"
+    ],
+    "naehe": [
+     2,
+     "Deine Schwester ist mit dir dort"
+    ],
+    "beweis": [
+     2,
+     "Fünftes Paar Schuhe ist noch nass"
+    ],
+    "klar": [
+     2,
+     "Eingeschneite Hütte versteht jeder"
+    ],
+    "mitdenken": [
+     2,
+     "Zuschauer zählt selbst nach"
+    ]
+   },
+   "treppe": [
+    [
+     "Fünf Paar Schuhe für vier Menschen",
+     2
+    ],
+    [
+     "Unter dem Boden klopft es",
+     4
+    ],
+    [
+     "Der Wirt sagt, das seien Marder",
+     5
+    ],
+    [
+     "Das Funkgerät ist zerschnitten",
+     7
+    ],
+    [
+     "Du öffnest den Keller: Dort liegt ein Bergretter",
+     8
+    ],
+    [
+     "Oben fällt die Klappe zu",
+     10
+    ]
+   ],
+   "twist": {
+    "satz": "Der Fünfte wollte euch retten. Der freundliche Wirt hat ihn eingesperrt.",
+    "hinweise": [
+     "Orange Fäden an der Jacke des Wirts",
+     "Nur er trägt den Kellerschlüssel"
+    ],
+    "anfang_neu": "Nicht der Unsichtbare war die Gefahr, sondern der Gastgeber",
+    "erraten": 2
+   },
+   "orte": 4,
+   "figuren": 4
+  },
+  {
+   "titel": "Papas zweites Handy",
+   "genre": "familie",
+   "motor": "Er ist schon drin",
+   "satz": "Papas zweites Handy klingelt und der Anrufer heißt genau wie du.",
+   "hook": {
+    "ton": "Papa, warum rufe ich dich an?",
+    "bild": "Kind hält ein klingelndes altes Handy, auf dem Display steht sein eigener Name",
+    "figur": true,
+    "raetsel": 1,
+    "stumm": true
+   },
+   "punkte": {
+    "satz": [
+     2,
+     "Der eigene Name ruft an"
+    ],
+    "gegner": [
+     2,
+     "Papa verheimlicht jemanden"
+    ],
+    "falle": [
+     1,
+     "Papa kommt gleich nach Hause"
+    ],
+    "naehe": [
+     2,
+     "Dein eigener Vater"
+    ],
+    "beweis": [
+     2,
+     "Das versteckte zweite Handy"
+    ],
+    "klar": [
+     2,
+     "Handy und Name sofort verständlich"
+    ],
+    "mitdenken": [
+     2,
+     "Türrahmen und Kleidung verraten die Wahrheit"
+    ]
+   },
+   "treppe": [
+    [
+     "Dein Name auf dem Display",
+     2
+    ],
+    [
+     "Ein Mädchen flüstert: Sag Papa nicht, dass ich anrufe",
+     5
+    ],
+    [
+     "Sie beschreibt dein Zimmer genau",
+     6
+    ],
+    [
+     "Am Türrahmen sind Größen von vor deiner Geburt",
+     7
+    ],
+    [
+     "Das Klingeln kommt aus eurem Haus",
+     8
+    ],
+    [
+     "Papa steht hinter dir: Leg auf, Lina",
+     10
+    ]
+   ],
+   "twist": {
+    "satz": "Sie ist die echte Lina. Du hast ihren Namen bekommen, als sie verschwand.",
+    "hinweise": [
+     "Größenstriche älter als du",
+     "In deiner Jacke steht der Name in verblasster Schrift"
+    ],
+    "anfang_neu": "Der Anruf kam wirklich von Lina",
+    "erraten": 1
+   },
+   "orte": 4,
+   "figuren": 3
+  },
+  {
+   "titel": "Der Brunnen",
+   "genre": "horror",
+   "motor": "Falsche Person",
+   "satz": "Du rufst in den alten Brunnen und das Echo antwortet mit etwas anderem.",
+   "hook": {
+    "ton": "Hallo? – Hilf mir!",
+    "bild": "Kind beugt sich über den Brunnen, dahinter steht regungslos der Bruder",
+    "figur": true,
+    "raetsel": 1,
+    "stumm": true
+   },
+   "punkte": {
+    "satz": [
+     2,
+     "Ein Echo, das nicht wiederholt"
+    ],
+    "gegner": [
+     2,
+     "Das Wesen hinter dir"
+    ],
+    "falle": [
+     2,
+     "Nachts allein im Wald, er hält das Seil"
+    ],
+    "naehe": [
+     2,
+     "Dein kleiner Bruder"
+    ],
+    "beweis": [
+     1,
+     "Seine Mütze liegt unten"
+    ],
+    "klar": [
+     2,
+     "Brunnen und Echo kennt jeder"
+    ],
+    "mitdenken": [
+     2,
+     "Zuschauer beobachtet den Bruder dahinter"
+    ]
+   },
+   "treppe": [
+    [
+     "Das Echo sagt etwas anderes",
+     2
+    ],
+    [
+     "Die Stimme kennt deinen Namen",
+     4
+    ],
+    [
+     "Dein Bruder will sofort nach Hause",
+     5
+    ],
+    [
+     "Unten liegt seine Mütze",
+     7
+    ],
+    [
+     "Es regnet, aber dein Bruder ist trocken",
+     8
+    ],
+    [
+     "Die Stimme unten: Wer steht da neben dir?",
+     10
+    ]
+   ],
+   "twist": {
+    "satz": "Dein Bruder liegt im Brunnen. Der Junge hinter dir ist nicht dein Bruder.",
+    "hinweise": [
+     "Er bleibt im Regen trocken",
+     "Der Hund geht nicht zu ihm"
+    ],
+    "anfang_neu": "Hinter dir stand von Anfang an der Falsche",
+    "erraten": 2
+   },
+   "orte": 2,
+   "figuren": 3,
+   "aehnlich": "Falsches Geschwisterkind wie in „Zwei Mamas“, deshalb erst mit Abstand machen"
+  },
+  {
+   "titel": "Platz 12C",
+   "genre": "ueberleben",
+   "motor": "Eigene Entscheidung war der Fehler",
+   "satz": "Dein Sitznachbar im Flugzeug schreibt dir: Der Pilot ist nicht der Pilot.",
+   "hook": {
+    "ton": "Nicht reden. Lies das.",
+    "bild": "Zitternde Hand schiebt dir einen Zettel zu, der Mann starrt nach vorne",
+    "figur": true,
+    "raetsel": 1,
+    "stumm": true
+   },
+   "punkte": {
+    "satz": [
+     2,
+     "Der wichtigste Mensch an Bord soll falsch sein"
+    ],
+    "gegner": [
+     2,
+     "Ein Entführer ist an Bord"
+    ],
+    "falle": [
+     2,
+     "Zehntausend Meter Höhe, kein Ausgang"
+    ],
+    "naehe": [
+     2,
+     "Mama und du sitzt im selben Flugzeug"
+    ],
+    "beweis": [
+     2,
+     "Der Zettel in deiner Hand"
+    ],
+    "klar": [
+     2,
+     "Flugzeug versteht jeder sofort"
+    ],
+    "mitdenken": [
+     2,
+     "Zuschauer prüft, wem er glauben soll"
+    ]
+   },
+   "treppe": [
+    [
+     "Der Zettel",
+     3
+    ],
+    [
+     "Die Durchsage nennt den falschen Zielort",
+     5
+    ],
+    [
+     "Die Stewardess hat Angst, aber nicht vor dem Piloten",
+     6
+    ],
+    [
+     "Er gibt dir den Türcode: Du bist klein, dich lassen sie durch",
+     8
+    ],
+    [
+     "Du öffnest das Cockpit",
+     9
+    ],
+    [
+     "Hinter dir steht der Mann auf und zieht die Tür zu",
+     10
+    ]
+   ],
+   "twist": {
+    "satz": "Der Pilot war echt. Der Mann brauchte nur jemanden, der ihm die Tür öffnet.",
+    "hinweise": [
+     "Er kennt den Türcode",
+     "Die Stewardess schaut immer zu ihm",
+     "Platz 12C steht auf keiner Liste"
+    ],
+    "anfang_neu": "Der Zettel war eine Falle für dich",
+    "erraten": 2
+   },
+   "orte": 3,
+   "figuren": 5
+  },
+  {
+   "titel": "Falsche Oma",
+   "genre": "betrug",
+   "motor": "Geheime Botschaft",
+   "satz": "Ein Betrüger ruft deine Oma an und merkt zu spät, wen er dran hat.",
+   "hook": {
+    "ton": "Oma, ich brauche ganz schnell Geld!",
+    "bild": "Oma mit Strickzeug am Telefon, hinter ihr eine Wand voller Fahndungsfotos",
+    "figur": true,
+    "raetsel": 1,
+    "stumm": true
+   },
+   "punkte": {
+    "satz": [
+     2,
+     "Das Opfer ist gefährlicher als der Täter"
+    ],
+    "gegner": [
+     2,
+     "Ein Betrüger am Telefon"
+    ],
+    "falle": [
+     1,
+     "Er kann auflegen, wird aber gierig"
+    ],
+    "naehe": [
+     2,
+     "Es ist deine eigene Oma"
+    ],
+    "beweis": [
+     2,
+     "Die Wand mit den Fotos"
+    ],
+    "klar": [
+     2,
+     "Enkeltrick kennt in Deutschland jeder"
+    ],
+    "mitdenken": [
+     2,
+     "Zuschauer weiß mehr als der Betrüger"
+    ]
+   },
+   "treppe": [
+    [
+     "Der Betrüger spielt den Enkel",
+     2
+    ],
+    [
+     "Oma stellt harmlose Fragen und notiert alles",
+     4
+    ],
+    [
+     "Sie beschreibt nebenbei das Geräusch an seinem Fenster",
+     6
+    ],
+    [
+     "Er verspricht, einen Boten zu schicken",
+     7
+    ],
+    [
+     "Oma nennt ihn bei seinem echten Namen",
+     9
+    ],
+    [
+     "Bei ihm klingelt es an der Tür",
+     10
+    ]
+   ],
+   "twist": {
+    "satz": "Nicht er hat Oma gefunden. Sie sucht ihn seit Jahren und hat ihn angelockt.",
+    "hinweise": [
+     "Ihre Nummer steht nur in einer einzigen Anzeige",
+     "Am Telefon hängt ein Aufnahmegerät"
+    ],
+    "anfang_neu": "Oma hat auf diesen Anruf gewartet",
+    "erraten": 2
+   },
+   "orte": 2,
+   "figuren": 4
+  },
+  {
+   "titel": "Meine Beerdigung",
+   "genre": "krimi",
+   "motor": "Falle mit Gegner",
+   "satz": "Du kommst nach Hause und deine Familie feiert gerade deine Beerdigung.",
+   "hook": {
+    "ton": "Wer liegt da in meinem Sarg?",
+    "bild": "Trauergäste drehen sich gleichzeitig zu dir um, hinter ihnen dein Foto mit schwarzem Band",
+    "figur": true,
+    "raetsel": 1,
+    "stumm": true
+   },
+   "punkte": {
+    "satz": [
+     2,
+     "Lebendig auf der eigenen Beerdigung"
+    ],
+    "gegner": [
+     2,
+     "Jemand in der Familie hat es geplant"
+    ],
+    "falle": [
+     2,
+     "Die Haustür wird hinter dir abgeschlossen"
+    ],
+    "naehe": [
+     2,
+     "Die eigene Familie trauert um dich"
+    ],
+    "beweis": [
+     2,
+     "Sarg, Foto und Datum"
+    ],
+    "klar": [
+     2,
+     "Beerdigung versteht jeder"
+    ],
+    "mitdenken": [
+     2,
+     "Das Datum verrät es vor der Auflösung"
+    ]
+   },
+   "treppe": [
+    [
+     "Alle starren dich an",
+     3
+    ],
+    [
+     "Niemand freut sich, dass du lebst",
+     5
+    ],
+    [
+     "Deine Frau sagt: Du bist zu früh",
+     7
+    ],
+    [
+     "Auf dem Kreuz steht das Datum von heute",
+     8
+    ],
+    [
+     "Der Sarg ist leer",
+     9
+    ],
+    [
+     "Der Bestatter schließt die Tür ab",
+     10
+    ]
+   ],
+   "twist": {
+    "satz": "Der Sarg ist noch leer. Er ist für dich, heute Nacht.",
+    "hinweise": [
+     "Zwei Männer tragen den Sarg mühelos",
+     "Auf dem Kreuz steht das heutige Datum"
+    ],
+    "anfang_neu": "Die Beerdigung war keine Verwechslung, sondern ein Plan",
+    "erraten": 2
+   },
+   "orte": 3,
+   "figuren": 5,
+   "aehnlich": "„Lebend auf der eigenen Beerdigung“ gibt es öfter (z. B. „The Second Body“, Reedsy), der leere Sarg für heute Nacht wurde nicht gefunden"
   }
  ]
 }
