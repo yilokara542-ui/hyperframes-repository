@@ -37,6 +37,23 @@ Seine Bauarten: Figur zweifelt eine Behauptung an · Erzähler wird im Wort unte
 ## Warum das Video vom 29.12. schwächer ist (Deutung)
 Harmloses erstes Bild (Spaziergang), Gefahr erst bei 13 s, 92 s lang. Bus und Schrank zeigen die Gefahr im ersten Bild, der Hook-Satz steht nach 5 s.
 
+## Zweiter Blick auf Wunsch des Nutzers (31.12.2026): Was bleibt, was wechselt
+Acht Videos über je 60 Einzelbilder verglichen. Ton weiter nicht gehört.
+| Video | Ort | Gegner | Spielidee | Erzähler |
+|---|---|---|---|---|
+| Schulbus, 1,9 Mio. | Bus am hellen Tag | Busfahrer | Er sucht den einzigen echten Fahrgast, Thema Sicherheit | setzt die Szene und nennt Tatsachen, kein Gespräch |
+| Hund, 182.000 | Park bei Nacht | Gestaltwandler | Test: Welcher Hund ist echt? | mehrere kurze Wortwechsel |
+| Nachbarin, 591.000 | Blick übers Fenster ins Nachbarhaus | Einbrecher | Er kürzt die Geschichte ab und greift ein | die meisten Wortwechsel |
+| Glas Wasser, 1,9 Mio. | Flur, dann Küche | Einbrecher | Er behandelt ihn wie schlechten Besuch | nur der Einstieg |
+| Nicht blinzeln, 415.000 | Hotelartiger Flur | Wesen | Livestream mit Spenden, das Wesen wird verkleidet | Einstieg und Zeitsprung |
+| Zwei Mütter, 2,3 Mio. | fahrendes Auto | falsche Mutter | Streit um das letzte Nugget | erzählt durchgehend |
+| Letzter Zug, 140.000 | U-Bahn | Mann im Anzug | Er rückt bei jedem Flackern näher | erzählt durchgehend |
+| Falscher Polizist, 1,3 Mio. | Haustür | Polizist | Regeln und Schlüssel zählen | erzählt durchgehend |
+
+- **Der Erzähler ist in keinem davon zu sehen und in keinem Teil der Handlung.** Er setzt die Szene, nennt Fakten, springt in der Zeit und wechselt in zwei Videos ein paar Worte mit der Figur.
+- **Gleich sind nur Figur, Haltung und Stimme.** Ort, Gegner, Requisite, Licht und vor allem die Spielidee sind jedes Mal anders. Deshalb wirkt es wie eine Serie und nicht wie eine Wiederholung.
+- **Unser Fehler bei „Der Erzähler“:** Wir haben das Gespräch zur ganzen Geschichte gemacht und den Erzähler zum Täter. Dazu wieder ein Kinderzimmer bei Nacht.
+
 ## Was wir nicht übernehmen
 Figur, Kleidung, Namen, Sätze, Geschichten. Viel Fluchen, Schusswaffen bei einer Kinderfigur. Reihen mit mehreren Teilen: Seine Fortsetzungen fallen ab (Bus 2,3 Mio. → 722.000 → 288.000).
 

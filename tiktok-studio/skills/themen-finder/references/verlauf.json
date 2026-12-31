@@ -1,0 +1,68 @@
+{
+ "hinweis": "Jedes gebaute Video. Neue Ideen dürfen Ort, Spielidee und Wendungsart nie wiederholen, die Gegnerart nicht aus den letzten drei. Nach jedem fertigen Video hier ergänzen.",
+ "videos": [
+  {
+   "titel": "Der 13. Stock",
+   "ort": "aufzug",
+   "gegner": "doppelgaenger",
+   "spielidee": "notruf_gibt_anweisungen",
+   "wendung": "helfer_ist_der_taeter"
+  },
+  {
+   "titel": "Nicht aussteigen",
+   "ort": "auto",
+   "gegner": "doppelgaenger",
+   "spielidee": "tuer_nicht_oeffnen",
+   "wendung": "held_warnt_sich_selbst"
+  },
+  {
+   "titel": "Zwei Mamas",
+   "ort": "wohnhaus",
+   "gegner": "falsche_mutter",
+   "spielidee": "echt_oder_falsch",
+   "wendung": "die_echte_ist_die_falsche"
+  },
+  {
+   "titel": "Toni",
+   "ort": "kinderzimmer",
+   "gegner": "babysitter",
+   "spielidee": "babyfon",
+   "wendung": "unsichtbarer_freund_ist_echt"
+  },
+  {
+   "titel": "Hundert",
+   "ort": "wohnhaus",
+   "gegner": "vater",
+   "spielidee": "verstecken",
+   "wendung": "verfolger_schuetzt"
+  },
+  {
+   "titel": "Meine Beerdigung",
+   "ort": "wohnhaus",
+   "gegner": "familie",
+   "spielidee": "eigene_beerdigung",
+   "wendung": "familie_ist_der_taeter"
+  },
+  {
+   "titel": "Mach nicht auf",
+   "ort": "wohnhaus",
+   "gegner": "betrueger",
+   "spielidee": "wette_tuer_zu_lassen",
+   "wendung": "helfer_ist_der_taeter"
+  },
+  {
+   "titel": "Theo und Hachishakusama (vom Nutzer)",
+   "ort": "kinderzimmer",
+   "gegner": "riesenfrau",
+   "spielidee": "monster_blamiert_sich",
+   "wendung": "es_kommt_ein_groesseres"
+  },
+  {
+   "titel": "Der Erzähler",
+   "ort": "kinderzimmer",
+   "gegner": "monster_mit_zettel",
+   "spielidee": "text_umschreiben",
+   "wendung": "erzaehler_ist_der_taeter"
+  }
+ ]
+}

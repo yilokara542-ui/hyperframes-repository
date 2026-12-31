@@ -229,5 +229,11 @@ Neueste Einträge oben. Format:
 - Regel: `theo.md`. Theo ist die Hauptfigur in jedem neuen Video, Aussehen und Stimme bleiben gleich. Frieda ist verworfen
 - Gelernt: Nennt der Nutzer eine Figur, zuerst nach der vorhandenen suchen oder fragen, nie eine eigene Fassung erfinden
 
+## 2026-12-31 – Rückmeldung zu „Der Erzähler“
+- O-Ton: „Der erzähler ist keine person die gezegit wird sie ist einfach nur zum erzählen da, theo und der erzähler tauschen nur paar mal die wörter miteinander. Der erzähler an sich hat nie was mit der story zutun … Die geschichte soll nicht immer gleich stattfinden und die story soll sich nicht wiederholen. Sonst wirkt das zu langweilig. … Deine Ziel ist es bei jedem neuen video ein starkes thema mit eigener story und umsetzung zu erstellen nur der hauptcharakter und der erzähler bleiben die gleichen.“
+- Regeln: Erzähler nur Stimme, zwei bis vier Wortwechsel, neuer Ort, neue Spielidee, neue Umsetzung in jedem Video (`erzaehler-duell.md`, `verlauf.json`, beide Prüfungen)
+
+- O-Ton: „nutze auch diesen account für mehr ideen“ (@shortscreepypastas). Regel: Jeder Gegner hat eine Regel, Theo dreht sie um
+
 ## Offene Entscheidungen des Nutzers
 - keine

@@ -1,6 +1,7 @@
 """Prüft ein Drehbuch VOR dem Rendern:  python drehbuch.py <ordner>/drehbuch.json [...]
 Je Szene: t, bild, text, wer, art, neu (was erfährt man), weil (Nummer der auslösenden Szene), frage/antwort (öffnet/schließt eine Frage), figur, karte.
 ort: wo sind wir; dauer: wie lange steht die Information. [M] = Grenze aus eigenen Messwerten, [V] = Vorgabe des Nutzers, [E] = Einschätzung."""
+from pathlib import Path
 import json, re, sys
 W = lambda s: len(s.replace('…', ' ').split())
 def pruefe(d):
@@ -32,7 +33,11 @@ def pruefe(d):
     test(sum(s['art'] == 'wendung' for s in S) >= 2, 'V', 'Mindestens zwei Wendungen'); test(len({s['art'] for s in S}) >= 4, 'V', 'Mindestens vier Arten von Ereignissen'); test(60 <= E <= 100, 'V', f'Länge {E} s')
     if duell:                                                                              # Erzähler-Duell, siehe erzaehler-duell.md
         an = [s for s in S if s.get('an') == 'erzaehler']; sch = sum(s.get('schnitte', 1) for s in S if not s.get('karte')); tak = E / max(1, sch)
-        test(an and an[0]['t'] <= 8, 'V', f'Hauptfigur antwortet dem Erzähler bis 8 s ({an[0]["t"] if an else "nie"})'); test(3 <= len(an) <= 6, 'V', f'Drei bis sechs Wortwechsel ({len(an)})')
+        test(d.get('erzaehler') == 'nur_stimme', 'V', 'Der Erzähler ist nur eine Stimme, nie im Bild, nie Teil der Handlung ("erzaehler": "nur_stimme")')
+        test(an and an[0]['t'] <= 15, 'V', f'Theo antwortet dem Erzähler bis 15 s ({an[0]["t"] if an else "nie"})'); test(2 <= len(an) <= 4, 'V', f'Zwei bis vier Wortwechsel ({len(an)})')
+        test(len({s['ort'] for s in S}) >= 2, 'V', 'Mindestens zwei Schauplätze'); test(all(d.get(k) for k in ('hauptort', 'spielidee')), 'V', 'Hauptort und Spielidee genannt'); vl = Path(__file__).resolve().parents[1] / 'tiktok-studio/skills/themen-finder/references/verlauf.json'
+        for v in json.load(open(vl))['videos'] if vl.exists() else []:
+            if v['titel'] != d['titel']: test(d.get('hauptort') != v['ort'] and d.get('spielidee') != v['spielidee'], 'V', f'Ort und Spielidee anders als in „{v["titel"]}“')
         test(2 <= tak <= 3.5, 'M', f'Schnitt alle 2 bis 3,5 s ({tak:.1f} s, {sch} Schnitte)'); test(sum(bool(s.get('uebertreibung')) for s in S) >= 3, 'E', 'Mindestens drei Übertreibungen')
         test(any(s.get('ernst') and .3 * E <= s['t'] <= .65 * E for s in S), 'E', 'Eine ernste Stelle in der Mitte'); test(bool(d.get('schleife')), 'M', 'Letztes Bild führt in Bild 1 zurück'); test(sum(s.get('figur') == 'gross' for s in S) >= len(S) / 2, 'M', 'Gesicht in mindestens der Hälfte der Szenen groß')
     return F, L

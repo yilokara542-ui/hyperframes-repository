@@ -2520,7 +2520,7 @@
     "schleife": "Gleiche Einstellung, jetzt sitzt Theo im Schrank und erzählt über das nächste Kind",
     "rueckgriff": "Die Pizza von Bild 1 liegt am Ende bei Paul"
    },
-   "feedback": "Gebaut am 31.12.2026 mit Theo (aufzug/erzaehler), Rückmeldung steht noch aus"
+   "feedback": "Gebaut am 31.12.2026. Vom Nutzer abgelehnt: Der Erzähler war eine Person in der Handlung. Nie wieder so"
   },
   {
    "titel": "Miete",
@@ -2628,7 +2628,8 @@
     "ernst": "Das Monster flüstert, was mit dem Kind vor ihr geschah",
     "schleife": "Gleiche Einstellung, jetzt sitzen zwei unter dem Bett und eine neue Mieterin oben",
     "rueckgriff": "Der Taschenrechner zeigt am Ende Theos Schulden"
-   }
+   },
+   "feedback": "Zurückgestellt: spielt wieder zu Hause bei Nacht"
   },
   {
    "titel": "Bitte eine Nummer ziehen",
@@ -2736,6 +2737,1331 @@
     "ernst": "Er findet den Zettel eines Vorgängers mit „Hilfe“",
     "schleife": "Gleiche Einstellung, neues Bein im Fenster, Nummer 49",
     "rueckgriff": "„Haben Sie einen Termin?“ sagt am Ende die Stimme aus dem Keller"
+   },
+   "feedback": "Zurückgestellt: spielt wieder zu Hause bei Nacht"
+  },
+  {
+   "titel": "Der Greifautomat",
+   "genre": "horror",
+   "motor": "Der Gerettete ist die Falle",
+   "format": "duell",
+   "satz": "Im Greifautomaten steckt ein echter Junge, und Theo hat noch drei Münzen.",
+   "hook": {
+    "ton": "In diesem Automaten blinzelt ein Kuscheltier.",
+    "bild": "Theo groß vor dem leuchtenden Automaten, hinter der Scheibe zwischen Kuscheltieren zwei echte Augen",
+    "figur": true,
+    "raetsel": 1,
+    "stumm": true
+   },
+   "punkte": {
+    "satz": [
+     2,
+     "Spielzeug, das ein Kind ist"
+    ],
+    "gegner": [
+     2,
+     "Der Aufseher will den Jungen behalten"
+    ],
+    "falle": [
+     2,
+     "Tür der Spielhalle ist zu, nur drei Münzen"
+    ],
+    "naehe": [
+     1,
+     "Ein Kind in Not, Theo allein"
+    ],
+    "beweis": [
+     2,
+     "Das halb verdeckte Schild am Automaten"
+    ],
+    "klar": [
+     2,
+     "Greifautomat kennt jeder"
+    ],
+    "mitdenken": [
+     2,
+     "Zuschauer können das Schild vor Theo zu Ende lesen"
+    ]
+   },
+   "treppe": [
+    [
+     "Ein Kuscheltier blinzelt und klopft an die Scheibe",
+     4
+    ],
+    [
+     "Münze eins: Die Kralle greift daneben",
+     5
+    ],
+    [
+     "Der Aufseher kommt, Kopf einer Puppe, viel zu lange Beine",
+     6
+    ],
+    [
+     "Münze zwei: Der Junge hängt, die Kralle lässt los",
+     8
+    ],
+    [
+     "Letzte Münze: Der Junge fällt heraus und lächelt",
+     9
+    ],
+    [
+     "Das Schild fällt ganz auf, die Kralle senkt sich über Theo",
+     10
+    ]
+   ],
+   "twist": {
+    "satz": "Einer raus heißt einer rein: Der Junge ist frei, jetzt sitzt Theo im Automaten.",
+    "hinweise": [
+     "Auf dem Schild liest man nur „Einer raus“, der Rest ist überklebt",
+     "Der Junge fragt zuerst nach Theos Schuhgröße"
+    ],
+    "anfang_neu": "Der Junge hat nicht um Hilfe geklopft, sondern um Ersatz",
+    "erraten": 2
+   },
+   "orte": 2,
+   "figuren": 3,
+   "aehnlich": "bei einer kurzen Suche am 31.12.2026 keine gleiche Geschichte gefunden",
+   "duell": {
+    "erzaehler": "nur_stimme",
+    "ort": "spielhalle",
+    "gegner": "puppenmann",
+    "spielidee": "drei_muenzen",
+    "wendung": "rettung_ist_tausch",
+    "umsetzung": "Neonlicht, Automatensicht von innen, jede Münze ein eigener Versuch",
+    "haltung": "Will eigentlich nur den Plüsch-Hai gewinnen",
+    "wechsel": [
+     [
+      "Theo wollte den Jungen retten.",
+      "Ich will den Hai."
+     ],
+     [
+      "Seine Hand zitterte.",
+      "Der Automat ist kaputt, Digga."
+     ]
+    ],
+    "uebertreibung": [
+     "Aufseher faltet sich dreimal durch die Tür",
+     "Die Kralle wird groß wie ein Bagger",
+     "Theo schüttelt den ganzen Automaten hoch"
+    ],
+    "ernst": "An der Scheibe innen sind viele kleine Handabdrücke",
+    "schleife": "Gleiche Einstellung, jetzt blinzelt Theo hinter der Scheibe und spielt weiter",
+    "rueckgriff": "Der Plüsch-Hai: Drinnen hat er ihn endlich",
+    "regel_umgedreht": "Der Automat lockt mit einem Preis, am Ende ist Theo der Preis"
+   }
+  },
+  {
+   "titel": "Die Kasse",
+   "genre": "familie",
+   "motor": "Der Preis ist, was du vergisst",
+   "format": "duell",
+   "satz": "Im Nachtmarkt bezahlt Theo mit Erinnerungen, und die Kassiererin will immer mehr.",
+   "hook": {
+    "ton": "Hier kostet eine Pizza eine Erinnerung.",
+    "bild": "Theo legt eine Pizza aufs Band, die Kassiererin mit Scanner-Augen beugt sich riesig über ihn",
+    "figur": true,
+    "raetsel": 1,
+    "stumm": true
+   },
+   "punkte": {
+    "satz": [
+     2,
+     "Pizza kostet Erinnerung statt Geld"
+    ],
+    "gegner": [
+     2,
+     "Kassiererin sammelt Erinnerungen in Gläsern"
+    ],
+    "falle": [
+     2,
+     "Ohne Bezahlen öffnet die Tür nicht"
+    ],
+    "naehe": [
+     2,
+     "Es geht um seine Schwester"
+    ],
+    "beweis": [
+     2,
+     "Kassenzettel mit allen Einkäufen"
+    ],
+    "klar": [
+     2,
+     "Supermarktkasse kennt jeder"
+    ],
+    "mitdenken": [
+     2,
+     "Das Mädchen trägt die gleiche Kette"
+    ]
+   },
+   "treppe": [
+    [
+     "Theo zahlt mit Mathe und freut sich",
+     4
+    ],
+    [
+     "Ein kleines Mädchen zupft an seinem Ärmel, er kennt es nicht",
+     5
+    ],
+    [
+     "Die Kassiererin will den Geburtstag von gestern",
+     6
+    ],
+    [
+     "Das Mädchen weiß, welche Pizza er mag",
+     8
+    ],
+    [
+     "Der Kassenzettel rollt heraus: 212 Einkäufe",
+     9
+    ],
+    [
+     "Letzte Zeile: bezahlt mit Schwester",
+     10
+    ]
+   ],
+   "twist": {
+    "satz": "Das fremde Mädchen ist seine Schwester. Mit ihr hat er schon bezahlt.",
+    "hinweise": [
+     "Das Mädchen trägt die gleiche Goldkette, mit einem L",
+     "Sie sagt „ohne Pilze“, bevor er es sagt"
+    ],
+    "anfang_neu": "Er kam nicht zufällig vorbei, er war schon 212-mal hier",
+    "erraten": 2
+   },
+   "orte": 2,
+   "figuren": 3,
+   "aehnlich": "bei einer kurzen Suche am 31.12.2026 keine gleiche Geschichte gefunden",
+   "duell": {
+    "erzaehler": "nur_stimme",
+    "ort": "supermarkt",
+    "gegner": "kassiererin",
+    "spielidee": "mit_erinnerungen_zahlen",
+    "wendung": "fremde_ist_familie",
+    "umsetzung": "Endloses Kassenband, Erinnerungen als leuchtende Gläser im Regal",
+    "haltung": "Verkauft Mathe, bevor er bar bezahlt",
+    "wechsel": [
+     [
+      "Es war ein schrecklicher Preis.",
+      "Mathe? Kann sie haben."
+     ],
+     [
+      "Theo, wer ist das Mädchen?",
+      "Keine Ahnung.",
+      "…Theo."
+     ]
+    ],
+    "uebertreibung": [
+     "Kassenzettel rollt durch den ganzen Laden",
+     "Arme der Kassiererin reichen über acht Kassen",
+     "Theo bietet auch noch Deutsch und Sport an"
+    ],
+    "ernst": "Sie malt mit dem Finger „Bruder“ auf die beschlagene Scheibe",
+    "schleife": "Gleiche Einstellung, Einkauf 213, diesmal steht er ganz allein da",
+    "rueckgriff": "„Ohne Pilze“ sagt am Ende nur noch das Mädchen",
+    "regel_umgedreht": "Sie nimmt jede Erinnerung, also gibt Theo ihr nur schlechte"
+   }
+  },
+  {
+   "titel": "Die Schneemänner",
+   "genre": "ueberleben",
+   "motor": "Die Gefahr ist hinter der Gefahr",
+   "format": "duell",
+   "satz": "Theo hängt nachts im Sessellift, und unter ihm kommen Schneemänner immer näher.",
+   "hook": {
+    "ton": "Die Schneemänner standen eben noch unten.",
+    "bild": "Theo mit Kakao im Sessellift, tief unter ihm ein Hang voller Schneemänner, die alle zu ihm schauen",
+    "figur": true,
+    "raetsel": 1,
+    "stumm": true
+   },
+   "punkte": {
+    "satz": [
+     2,
+     "Schneemänner bewegen sich, wenn keiner schaut"
+    ],
+    "gegner": [
+     2,
+     "Eine ganze Armee und etwas im Nebel"
+    ],
+    "falle": [
+     2,
+     "Lift steht still, zehn Meter hoch"
+    ],
+    "naehe": [
+     1,
+     "Kind allein über dem Abgrund"
+    ],
+    "beweis": [
+     2,
+     "Skibrillen und Mützen echter Leute"
+    ],
+    "klar": [
+     2,
+     "Schneemann und Lift kennt jeder"
+    ],
+    "mitdenken": [
+     2,
+     "Zuschauer sehen, wohin sie wirklich schauen"
+    ]
+   },
+   "treppe": [
+    [
+     "Bei jedem Blinken der Lampe stehen sie näher",
+     4
+    ],
+    [
+     "Sie tragen Skibrillen und Startnummern",
+     5
+    ],
+    [
+     "Sie bauen eine Leiter aus sich selbst",
+     7
+    ],
+    [
+     "Einer greift nach Theo und zeigt nach unten",
+     8
+    ],
+    [
+     "Alle Schneemänner rennen am Lift vorbei nach oben",
+     9
+    ],
+    [
+     "Unten im Nebel gehen zwei Augen auf, breit wie die Piste",
+     10
+    ]
+   ],
+   "twist": {
+    "satz": "Die Schneemänner jagen Theo nicht. Sie rennen vor dem weg, was hinter ihnen kommt.",
+    "hinweise": [
+     "Alle Spuren führen von unten weg",
+     "Der Schneemann hält sich den Finger an den Mund"
+    ],
+    "anfang_neu": "Sie schauten nie Theo an, sondern den einzigen Ausweg",
+    "erraten": 2
+   },
+   "orte": 2,
+   "figuren": 3,
+   "aehnlich": "bei einer kurzen Suche am 31.12.2026 keine gleiche Geschichte gefunden",
+   "duell": {
+    "erzaehler": "nur_stimme",
+    "ort": "skilift",
+    "gegner": "schneemaenner",
+    "spielidee": "rotes_licht_gruenes_licht",
+    "wendung": "feind_flieht_selbst",
+    "umsetzung": "Fast alles in der Luft, Lampe blinkt an und aus, Tiefe unter den Füßen",
+    "haltung": "Hat Angst um seinen Kakao, nicht um sich",
+    "wechsel": [
+     [
+      "Unter ihm ging es zehn Meter abwärts.",
+      "Mein Kakao wird kalt."
+     ],
+     [
+      "Sie wollten ihn holen.",
+      "Die haben nicht mal Beine."
+     ]
+    ],
+    "uebertreibung": [
+     "Leiter aus vierzig Schneemännern",
+     "Schneemann schmilzt im Kakaodampf zu einer Pfütze mit Mütze",
+     "Augen so breit wie die ganze Piste"
+    ],
+    "ernst": "An einem Schneemann hängt eine Vermisstenmarke mit Kinderfoto",
+    "schleife": "Gleiche Einstellung, Theo trägt jetzt selbst Schnee und Möhrennase",
+    "rueckgriff": "Der Kakao: Am Ende fällt der Becher hinunter und etwas fängt ihn",
+    "regel_umgedreht": "Sie bewegen sich nur ungesehen, also blinzelt Theo absichtlich"
+   }
+  },
+  {
+   "titel": "Das Verhör",
+   "genre": "krimi",
+   "motor": "Die Polizei ist nicht echt",
+   "format": "duell",
+   "satz": "Theo hat als Einziger den Bankräuber gesehen, und der Kommissar will zu viel wissen.",
+   "hook": {
+    "ton": "Nur Theo hat den Räuber gesehen.",
+    "bild": "Theo mit baumelnden Beinen im Verhörraum, Lampe im Gesicht, davor der riesige Kommissar",
+    "figur": true,
+    "raetsel": 1,
+    "stumm": true
+   },
+   "punkte": {
+    "satz": [
+     2,
+     "Zeuge verhört den Polizisten"
+    ],
+    "gegner": [
+     2,
+     "Falscher Kommissar will den Zeugen loswerden"
+    ],
+    "falle": [
+     2,
+     "Tür hat innen keine Klinke"
+    ],
+    "naehe": [
+     1,
+     "Kind allein im Verhör"
+    ],
+    "beweis": [
+     2,
+     "Dienstmarke mit Schreibfehler"
+    ],
+    "klar": [
+     2,
+     "Verhör kennt jeder aus Filmen"
+    ],
+    "mitdenken": [
+     2,
+     "Fehler im Raum sind vor Theo zu finden"
+    ]
+   },
+   "treppe": [
+    [
+     "Theo will für jede Antwort ein Stück Pizza",
+     3
+    ],
+    [
+     "Auf der Marke steht POLIZAI",
+     5
+    ],
+    [
+     "Die Sirene kommt aus einem Lautsprecher",
+     6
+    ],
+    [
+     "Theo beschreibt den Räuber, der Kommissar wird immer nasser",
+     8
+    ],
+    [
+     "Theo zieht am Bart, er klebt nur",
+     9
+    ],
+    [
+     "Theo hat die echte Polizei gerufen, das Telefon klingelt im Nebenraum",
+     10
+    ]
+   ],
+   "twist": {
+    "satz": "Das Revier ist eine Kulisse. Der Kommissar ist der Räuber.",
+    "hinweise": [
+     "Dienstmarke falsch geschrieben, Telefon ohne Kabel",
+     "Er fragt nie, wo das Geld ist"
+    ],
+    "anfang_neu": "Er suchte keinen Täter, sondern den Zeugen",
+    "erraten": 2
+   },
+   "orte": 2,
+   "figuren": 3,
+   "aehnlich": "noch nicht per Suche geprüft",
+   "duell": {
+    "erzaehler": "nur_stimme",
+    "ort": "polizeirevier",
+    "gegner": "falscher_kommissar",
+    "spielidee": "verhoer_umgedreht",
+    "wendung": "kulisse",
+    "umsetzung": "Kammerspiel mit einer Lampe, am Ende fallen die Wände um wie im Theater",
+    "haltung": "Nimmt die Pizza wichtiger als den Fall",
+    "wechsel": [
+     [
+      "Theo wusste nicht, wer das war.",
+      "Doch.",
+      "Oh."
+     ],
+     [
+      "Er schwitzte vor Angst.",
+      "Der schwitzt, nicht ich."
+     ]
+    ],
+    "uebertreibung": [
+     "Schweiß füllt den Aschenbecher, dann den Tisch",
+     "Zwölf Pizzakartons stapeln sich während des Verhörs",
+     "Alle vier Wände kippen gleichzeitig um"
+    ],
+    "ernst": "Unter dem Tisch hat ein anderer Zeuge „Er ist es“ eingeritzt",
+    "schleife": "Gleiche Einstellung, neuer Kommissar, die Marke stimmt diesmal fast",
+    "rueckgriff": "Der Schreibfehler: Auf der neuen Marke steht POLIZEII",
+    "regel_umgedreht": "Wer fragt, hat die Macht, also stellt Theo die Fragen"
+   }
+  },
+  {
+   "titel": "Zwei Sterne",
+   "genre": "horror",
+   "motor": "Der Gast ist die Attraktion",
+   "format": "duell",
+   "satz": "Theo fährt Geisterbahn und bewertet jeden Geist, bis die Geister zurückbewerten.",
+   "hook": {
+    "ton": "Theo gibt dem Monster zwei Sterne.",
+    "bild": "Theo gelangweilt im Geisterbahnwagen mit Handy, direkt neben ihm springt ein riesiger Geist aus der Wand",
+    "figur": true,
+    "raetsel": 1,
+    "stumm": true
+   },
+   "punkte": {
+    "satz": [
+     2,
+     "Kind bewertet Monster wie ein Restaurant"
+    ],
+    "gegner": [
+     2,
+     "Geister, die ihn nicht gehen lassen"
+    ],
+    "falle": [
+     2,
+     "Der Wagen fährt immer tiefer"
+    ],
+    "naehe": [
+     1,
+     "Kind allein in der Bahn"
+    ],
+    "beweis": [
+     2,
+     "Eintrittskarten in Geisterhänden"
+    ],
+    "klar": [
+     2,
+     "Geisterbahn und Sterne kennt jeder"
+    ],
+    "mitdenken": [
+     2,
+     "Karten und Blitzlichter verraten es"
+    ]
+   },
+   "treppe": [
+    [
+     "Erster Geist bekommt zwei Sterne und weint",
+     3
+    ],
+    [
+     "Geister strengen sich an, das Skelett fällt auseinander",
+     4
+    ],
+    [
+     "Blitzlicht: Jemand fotografiert Theo",
+     6
+    ],
+    [
+     "Alle Geister halten Eintrittskarten",
+     8
+    ],
+    [
+     "Der Wagen hält auf einer Bühne, tausend Augen im Saal",
+     9
+    ],
+    [
+     "Auf dem Plakat steht: Der letzte lebende Junge",
+     10
+    ]
+   ],
+   "twist": {
+    "satz": "Die Geister erschrecken Theo nicht. Sie haben Eintritt bezahlt, um ihn zu sehen.",
+    "hinweise": [
+     "Geister halten Karten in der Hand",
+     "Blitzlicht im Dunkeln, obwohl niemand mitfährt"
+    ],
+    "anfang_neu": "Er ist nicht der Besucher, er ist die Attraktion",
+    "erraten": 2
+   },
+   "orte": 2,
+   "figuren": 3,
+   "aehnlich": "bei einer kurzen Suche am 31.12.2026 keine gleiche Geschichte gefunden",
+   "duell": {
+    "erzaehler": "nur_stimme",
+    "ort": "geisterbahn",
+    "gegner": "geister",
+    "spielidee": "sterne_vergeben",
+    "wendung": "held_ist_die_attraktion",
+    "umsetzung": "Fahrt auf Schienen, bei jeder Kurve eine neue Kulisse, Sterne erscheinen im Bild",
+    "haltung": "Bewertet, statt sich zu fürchten",
+    "wechsel": [
+     [
+      "Es war der Schrecken seines Lebens.",
+      "Zwei Sterne."
+     ],
+     [
+      "Zwei?!",
+      "Einer für die Mühe."
+     ]
+    ],
+    "uebertreibung": [
+     "Geist übt vor dem Spiegel das Erschrecken",
+     "Skelett wird mit Klebeband repariert",
+     "Saal mit tausend Geistern und Popcorn"
+    ],
+    "ernst": "An der Wand hängen Fotos früherer Kinder, unter jedem ein Datum",
+    "schleife": "Gleiche Einstellung, der Geist kommt wieder und gibt Theo zwei Sterne",
+    "rueckgriff": "Die zwei Sterne bekommt am Ende Theo",
+    "regel_umgedreht": "Geister leben von Angst, also gibt Theo schlechte Bewertungen"
+   }
+  },
+  {
+   "titel": "Einer zu viel",
+   "genre": "wer-luegt",
+   "motor": "Der Gute versteckt das Monster",
+   "format": "duell",
+   "satz": "In Theos Klasse sitzen heute 25 Kinder, aber es gibt nur 24 Stühle.",
+   "hook": {
+    "ton": "Einer in dieser Klasse ist kein Kind.",
+    "bild": "Klassenzimmer von vorn, Theo groß in der ersten Reihe, hinter ihm lächeln alle genau gleich",
+    "figur": true,
+    "raetsel": 1,
+    "stumm": true
+   },
+   "punkte": {
+    "satz": [
+     2,
+     "Ein Kind mehr als Stühle"
+    ],
+    "gegner": [
+     2,
+     "Vertretungslehrer sucht das falsche Kind"
+    ],
+    "falle": [
+     2,
+     "Tür zu, bis es gefunden ist"
+    ],
+    "naehe": [
+     2,
+     "Es kann der beste Freund sein"
+    ],
+    "beweis": [
+     2,
+     "Klassenfoto mit einem Kind ohne Schatten"
+    ],
+    "klar": [
+     2,
+     "Schule kennt jeder"
+    ],
+    "mitdenken": [
+     2,
+     "Zuschauer raten bei jeder Frage mit"
+    ]
+   },
+   "treppe": [
+    [
+     "Der Lehrer zählt, es sind 25",
+     3
+    ],
+    [
+     "Frage eins: Wer blutet? Alle zeigen ein Pflaster, einer zeigt es am falschen Arm",
+     5
+    ],
+    [
+     "Ein Mädchen wird verdächtigt und weint",
+     6
+    ],
+    [
+     "Alle Finger zeigen auf Theo",
+     8
+    ],
+    [
+     "Theo lügt den Lehrer an, zum ersten Mal ernst",
+     9
+    ],
+    [
+     "Der Lehrer zählt noch einmal: 26",
+     10
+    ]
+   ],
+   "twist": {
+    "satz": "Theo wusste es seit der ersten Klasse: Es ist sein bester Freund Finn.",
+    "hinweise": [
+     "Finn teilt jeden Tag sein Brot, isst aber nie",
+     "Theo setzt sich immer so, dass Finn verdeckt ist"
+    ],
+    "anfang_neu": "Theo langweilt sich nicht, er lenkt ab",
+    "erraten": 2
+   },
+   "orte": 2,
+   "figuren": 5,
+   "aehnlich": "noch nicht per Suche geprüft",
+   "duell": {
+    "erzaehler": "nur_stimme",
+    "ort": "schule",
+    "gegner": "vertretungslehrer",
+    "spielidee": "klasse_durchzaehlen",
+    "wendung": "held_wusste_es",
+    "umsetzung": "Bei Tag und hell, Ratespiel mit drei Fragen, Zuschauer suchen mit",
+    "haltung": "Will nur, dass die Mathestunde ausfällt",
+    "wechsel": [
+     [
+      "Einer von ihnen war kein Mensch.",
+      "Fällt Mathe dann aus?"
+     ],
+     [
+      "Theo, du weißt etwas.",
+      "Psst."
+     ]
+    ],
+    "uebertreibung": [
+     "Lehrer wächst bei jeder Frage ein Stück bis zur Decke",
+     "Zeigestock wird sechs Meter lang",
+     "25 Köpfe drehen sich gleichzeitig um"
+    ],
+    "ernst": "Finn flüstert: „Wenn er mich findet, bin ich weg.“",
+    "schleife": "Gleiche Einstellung, ein neues Kind lächelt in der letzten Reihe",
+    "rueckgriff": "Das Pausenbrot: Finn hat es nie gegessen, die Schublade ist voll",
+    "regel_umgedreht": "Der Lehrer glaubt nur Zahlen, also verzählt Theo sich absichtlich"
+   }
+  },
+  {
+   "titel": "Der Goldzahn",
+   "genre": "raetsel",
+   "motor": "Der Dieb ist der Held",
+   "format": "duell",
+   "satz": "Die Zahnfee ist drei Meter groß und will Theos Goldzahn zurück.",
+   "hook": {
+    "ton": "Die Zahnfee kommt heute persönlich.",
+    "bild": "Theo im Zahnarztstuhl mit offenem Mund, der Goldzahn blitzt, über ihm ein Wesen ganz aus Zähnen",
+    "figur": true,
+    "raetsel": 1,
+    "stumm": true
+   },
+   "punkte": {
+    "satz": [
+     2,
+     "Zahnfee als Eintreiberin"
+    ],
+    "gegner": [
+     2,
+     "Ein Wesen aus tausend Zähnen"
+    ],
+    "falle": [
+     2,
+     "Gurt am Zahnarztstuhl, die Praxis ist leer"
+    ],
+    "naehe": [
+     1,
+     "Theos Markenzeichen steht auf dem Spiel"
+    ],
+    "beweis": [
+     2,
+     "Die Lücke in ihrem Lächeln"
+    ],
+    "klar": [
+     2,
+     "Zahnfee kennt jeder"
+    ],
+    "mitdenken": [
+     2,
+     "Die Form der Lücke verrät es"
+    ]
+   },
+   "treppe": [
+    [
+     "Sie bietet einen Euro, Theo lacht",
+     3
+    ],
+    [
+     "Theo handelt sie auf ein Haus hoch",
+     4
+    ],
+    [
+     "Sie zählt ihre Zähne, bei einem stockt sie",
+     6
+    ],
+    [
+     "Aus ihrem Mantel rufen Kinderstimmen ihre Namen",
+     8
+    ],
+    [
+     "Sie lächelt: Eine Lücke, genau so groß wie sein Goldzahn",
+     9
+    ],
+    [
+     "Sie zeigt ein altes Foto: Theo mit Zange auf ihrem Schoß",
+     10
+    ]
+   ],
+   "twist": {
+    "satz": "Der Goldzahn gehört nicht Theo. Er hat ihn ihr damals selbst gezogen.",
+    "hinweise": [
+     "In ihrem Lächeln fehlt genau ein Zahn",
+     "Theo sagt dreimal, er habe ihn gefunden"
+    ],
+    "anfang_neu": "Sie ist keine Diebin, sie wurde bestohlen",
+    "erraten": 2
+   },
+   "orte": 2,
+   "figuren": 2,
+   "aehnlich": "noch nicht per Suche geprüft",
+   "duell": {
+    "erzaehler": "nur_stimme",
+    "ort": "zahnarztpraxis",
+    "gegner": "zahnwesen",
+    "spielidee": "feilschen",
+    "wendung": "held_ist_der_dieb",
+    "umsetzung": "Zwei Figuren, ein Stuhl, Preisschilder steigen im Bild",
+    "haltung": "Verhandelt wie auf dem Flohmarkt",
+    "wechsel": [
+     [
+      "Theo zitterte im Stuhl.",
+      "Ich verhandle, Digga."
+     ],
+     [
+      "Woher hast du den Zahn?",
+      "Gefunden.",
+      "Theo.",
+      "…Gefunden!"
+     ]
+    ],
+    "uebertreibung": [
+     "Angebot steigt von einem Euro auf ein Haus auf einen Planeten",
+     "Ihr Grinsen geht einmal um den Kopf",
+     "Bohrer so lang wie das Zimmer"
+    ],
+    "ernst": "In einem Glas liegt ein winziger Milchzahn mit dem Namen Mia und Tränen am Etikett",
+    "schleife": "Gleiche Einstellung, ein noch größeres Wesen fragt, wem der Zahn wirklich gehört",
+    "rueckgriff": "„Gefunden“ sagt am Ende auch die Zahnfee",
+    "regel_umgedreht": "Sie kauft Zähne, also treibt Theo den Preis hoch"
+   }
+  },
+  {
+   "titel": "Der Stöpsel",
+   "genre": "horror",
+   "motor": "Das Monster beschützt",
+   "format": "duell",
+   "satz": "Im Hallenbad lebt ein Monster, und Theo verbietet ihm das Rennen am Beckenrand.",
+   "hook": {
+    "ton": "Im tiefen Becken schwimmt etwas ohne Badekappe.",
+    "bild": "Theo mit Trillerpfeife auf einem aufblasbaren Flamingo, unter ihm ein riesiger Schatten im Wasser",
+    "figur": true,
+    "raetsel": 1,
+    "stumm": true
+   },
+   "punkte": {
+    "satz": [
+     2,
+     "Kind weist Wassermonster zurecht"
+    ],
+    "gegner": [
+     2,
+     "Ein Monster und etwas darunter"
+    ],
+    "falle": [
+     2,
+     "Mitten im Becken, ohne Schwimmflügel"
+    ],
+    "naehe": [
+     1,
+     "Kind allein im Wasser"
+    ],
+    "beweis": [
+     2,
+     "Der Wasserstand an den Fliesen"
+    ],
+    "klar": [
+     2,
+     "Schwimmbad kennt jeder"
+    ],
+    "mitdenken": [
+     2,
+     "Wasserstand sinkt jedes Mal sichtbar"
+    ]
+   },
+   "treppe": [
+    [
+     "Ein Schatten zieht Kreise um den Flamingo",
+     4
+    ],
+    [
+     "Theo pfeift: Badekappe auf, das Monster gehorcht",
+     5
+    ],
+    [
+     "Jedes Mal, wenn es auftaucht, sinkt das Wasser",
+     6
+    ],
+    [
+     "Theo gibt ihm Hausverbot, es fleht mit den Händen",
+     8
+    ],
+    [
+     "Es steigt weinend aus dem Becken",
+     9
+    ],
+    [
+     "Der Abfluss ist offen, und von unten greift etwas nach dem Rand",
+     10
+    ]
+   ],
+   "twist": {
+    "satz": "Das Monster hat das Becken nicht bewohnt. Es war der Stöpsel.",
+    "hinweise": [
+     "Der Wasserstand sinkt bei jedem Auftauchen",
+     "Es schaut immer nur nach unten"
+    ],
+    "anfang_neu": "Es wollte niemanden fressen, es durfte nicht weg",
+    "erraten": 2
+   },
+   "orte": 2,
+   "figuren": 3,
+   "aehnlich": "noch nicht per Suche geprüft",
+   "duell": {
+    "erzaehler": "nur_stimme",
+    "ort": "hallenbad",
+    "gegner": "wassermonster",
+    "spielidee": "baderegeln",
+    "wendung": "monster_war_schutz",
+    "umsetzung": "Halb über, halb unter Wasser gefilmt, türkises Licht, spiegelnde Fliesen",
+    "haltung": "Regeln sind Regeln, auch für Monster",
+    "wechsel": [
+     [
+      "Tief unter ihm lauerte der Tod.",
+      "Ohne Badekappe."
+     ],
+     [
+      "Vielleicht solltest du es bleiben lassen.",
+      "Hausverbot ist Hausverbot."
+     ]
+    ],
+    "uebertreibung": [
+     "Monster mit winziger Badekappe",
+     "Es sitzt in der Strafecke auf einem Kinderstuhl",
+     "Strudel verschluckt Sprungturm und Liegen"
+    ],
+    "ernst": "Unten am Abfluss hängen alte Taucheruhren, alle gleich stehen geblieben",
+    "schleife": "Gleiche Einstellung, Theo sitzt jetzt selbst auf dem Abfluss",
+    "rueckgriff": "Die Trillerpfeife: Am Ende pfeift es von unten zurück",
+    "regel_umgedreht": "Das Monster gehorcht der Badeordnung, also gibt Theo Hausverbot"
+   }
+  },
+  {
+   "titel": "Das längste Spiel der Welt",
+   "genre": "ueberleben",
+   "motor": "Sieg mit Preis",
+   "format": "duell",
+   "satz": "Der Tod will Theo holen, aber Theo darf das Spiel aussuchen.",
+   "hook": {
+    "ton": "Der Tod kam pünktlich um zwölf.",
+    "bild": "Theo auf einer sonnigen Parkbank mit Eis, neben ihm sitzt riesig der Tod und zeigt auf seine Uhr",
+    "figur": true,
+    "raetsel": 1,
+    "stumm": true
+   },
+   "punkte": {
+    "satz": [
+     2,
+     "Kind sucht das Spiel gegen den Tod aus"
+    ],
+    "gegner": [
+     2,
+     "Der Tod persönlich"
+    ],
+    "falle": [
+     2,
+     "Verliert er, muss er mit"
+    ],
+    "naehe": [
+     2,
+     "Am Ende geht es um Opa"
+    ],
+    "beweis": [
+     2,
+     "Die Sanduhr läuft rückwärts"
+    ],
+    "klar": [
+     2,
+     "Brettspiel und Tod kennt jeder"
+    ],
+    "mitdenken": [
+     2,
+     "Zuschauer sehen den Park im Hintergrund voller werden"
+    ]
+   },
+   "treppe": [
+    [
+     "Der Tod erlaubt ein Spiel, Theo wählt eins mit 900 Seiten Regeln",
+     3
+    ],
+    [
+     "Der Tod landet im Gefängnis und muss aussetzen",
+     4
+    ],
+    [
+     "Schnee, Frühling, wieder Schnee: Sie spielen immer noch",
+     6
+    ],
+    [
+     "Im Park sitzen immer mehr uralte Leute",
+     7
+    ],
+    [
+     "Opa ist 147 und so müde, dass er im Stehen schläft",
+     9
+    ],
+    [
+     "Opa legt Theo die Hand auf den Würfel: Lass ihn gewinnen",
+     10
+    ]
+   ],
+   "twist": {
+    "satz": "Solange der Tod spielt, stirbt niemand mehr. Auch Opa nicht, und der will.",
+    "hinweise": [
+     "Der Park wird mit jeder Runde voller",
+     "Die Vögel im Hintergrund haben graue Federn"
+    ],
+    "anfang_neu": "Theos Trick war kein Sieg, er hat die ganze Welt angehalten",
+    "erraten": 2
+   },
+   "orte": 2,
+   "figuren": 3,
+   "aehnlich": "kurze Suche am 31.12.2026: Schach gegen den Tod gibt es oft (Kurzfilm „Post Mortem“), ein absichtlich endloses Spiel mit diesen Folgen nicht gefunden",
+   "duell": {
+    "erzaehler": "nur_stimme",
+    "ort": "park",
+    "gegner": "der_tod",
+    "spielidee": "endloses_brettspiel",
+    "wendung": "sieg_ist_das_problem",
+    "umsetzung": "Heller Sommertag, eine Einstellung, in der die Jahreszeiten durchlaufen",
+    "haltung": "Will unbedingt den Bahnhof kaufen, nicht überleben",
+    "wechsel": [
+     [
+      "Er spielte um sein Leben.",
+      "Nee, um den Bahnhof."
+     ],
+     [
+      "Theo, wie lange noch?",
+      "Bis Runde neunhundert."
+     ]
+    ],
+    "uebertreibung": [
+     "Regelbuch so dick wie die Bank",
+     "Der Tod sitzt im Papp-Gefängnis",
+     "Drei Jahreszeiten in vier Sekunden"
+    ],
+    "ernst": "Opa lächelt: „Ich hab genug gespielt, Kleiner.“",
+    "schleife": "Gleiche Bank, Theo hält den Würfel, die Uhr des Todes tickt wieder",
+    "rueckgriff": "Der Bahnhof: Am Ende fährt dort ein Zug ab",
+    "regel_umgedreht": "Der Tod muss jedes Spiel zu Ende spielen, also wählt Theo ein endloses"
+   }
+  },
+  {
+   "titel": "Der Vampir zählt",
+   "genre": "horror",
+   "motor": "Zwang als Waffe",
+   "format": "duell",
+   "satz": "Vampire müssen alles zählen, was herunterfällt, und Theo sitzt in der Eisdiele.",
+   "hook": {
+    "ton": "Der letzte Gast hat kein Spiegelbild.",
+    "bild": "Theo mit Rieseneisbecher am Tresen, im Spiegel dahinter sitzt neben ihm niemand, im Bild aber ein bleicher riesiger Mann",
+    "figur": true,
+    "raetsel": 1,
+    "stumm": true
+   },
+   "punkte": {
+    "satz": [
+     2,
+     "Vampir wird von Streuseln besiegt"
+    ],
+    "gegner": [
+     2,
+     "Vampir mit einem Zwang"
+    ],
+    "falle": [
+     2,
+     "Die Tür ist abgeschlossen"
+    ],
+    "naehe": [
+     1,
+     "Kind allein im Laden"
+    ],
+    "beweis": [
+     2,
+     "Der Spiegel hinter dem Tresen"
+    ],
+    "klar": [
+     2,
+     "Vampir und Eisdiele kennt jeder"
+    ],
+    "mitdenken": [
+     2,
+     "Zuschauer können im Spiegel selbst nachzählen"
+    ]
+   },
+   "treppe": [
+    [
+     "Er bestellt etwas Warmes, Rotes",
+     4
+    ],
+    [
+     "Theo kippt Streusel um, der Vampir geht auf die Knie",
+     5
+    ],
+    [
+     "9.998, 9.999, Theo wirft noch einen",
+     6
+    ],
+    [
+     "Er zählt jetzt alles: Fliesen, Löffel, Leute",
+     7
+    ],
+    [
+     "Er sagt: drei Leute im Raum, zwei Herzen",
+     9
+    ],
+    [
+     "Die Eisverkäuferin schließt lächelnd das Rollo",
+     10
+    ]
+   ],
+   "twist": {
+    "satz": "Der Vampir zählt nur ein Herz zu wenig: Die Eisverkäuferin hat auch keins.",
+    "hinweise": [
+     "Sie steht nie vor dem Spiegel",
+     "Sie probiert ihr eigenes Eis nie"
+    ],
+    "anfang_neu": "Der Mann war nur ein Gast, der Laden gehört ihr",
+    "erraten": 2
+   },
+   "orte": 2,
+   "figuren": 3,
+   "aehnlich": "kurze Suche am 31.12.2026: Zählzwang ist alte Vampir-Sage (auch Graf Zahl), Eisdiele und diese Wendung nicht gefunden",
+   "duell": {
+    "erzaehler": "nur_stimme",
+    "ort": "eisdiele",
+    "gegner": "vampir",
+    "spielidee": "streusel_zaehlen",
+    "wendung": "unbeteiligte_ist_die_gefahr",
+    "umsetzung": "Rosa Eisdiele im Abendrot, Bodensicht zwischen bunten Streuseln, Spiegelbilder",
+    "haltung": "Ärgert sich nur um die verschwendeten Streusel",
+    "wechsel": [
+     [
+      "Es gab kein Entkommen.",
+      "Doch. Bunte Streusel."
+     ],
+     [
+      "Wie viele waren es?",
+      "Frag ihn."
+     ]
+    ],
+    "uebertreibung": [
+     "Vampir baut Streuselhaufen nach Farben",
+     "Er weint, weil er sich verzählt hat",
+     "Eisbecher so hoch wie Theo"
+    ],
+    "ernst": "Unter dem Tresen stehen viele kleine Kinderschuhe",
+    "schleife": "Gleiche Einstellung, neuer Gast, im Spiegel fehlen jetzt zwei",
+    "rueckgriff": "Der letzte Streusel: Theo hält ihn ihr am Ende hin",
+    "regel_umgedreht": "Er muss alles zählen, also wirft Theo immer noch einen Streusel"
+   }
+  },
+  {
+   "titel": "Die Sirene",
+   "genre": "horror",
+   "motor": "Der Trick macht es schlimmer",
+   "format": "duell",
+   "satz": "Wer die Sirene hört, springt ins Meer, aber Theo trägt Kopfhörer.",
+   "hook": {
+    "ton": "Alle auf dem Schiff springen. Theo nicht.",
+    "bild": "Theo mit Kopfhörern an der Reling, hinter ihm laufen alle Passagiere lächelnd zum Rand",
+    "figur": true,
+    "raetsel": 1,
+    "stumm": true
+   },
+   "punkte": {
+    "satz": [
+     2,
+     "Alle folgen dem Lied, nur einer nicht"
+    ],
+    "gegner": [
+     2,
+     "Sirene mit Absicht"
+    ],
+    "falle": [
+     2,
+     "Mitten auf dem Meer"
+    ],
+    "naehe": [
+     2,
+     "Es trifft am Ende die Zuschauer selbst"
+    ],
+    "beweis": [
+     2,
+     "Zähler auf dem Handy"
+    ],
+    "klar": [
+     2,
+     "Lied, Schiff, Handy versteht jeder"
+    ],
+    "mitdenken": [
+     2,
+     "Zuschauer sehen den Zähler vor Theo"
+    ]
+   },
+   "treppe": [
+    [
+     "Passagiere gehen lächelnd zum Rand",
+     4
+    ],
+    [
+     "Die Sirene ist beleidigt, weil Theo nicht hinhört",
+     5
+    ],
+    [
+     "Theo hört kurz rein und macht den Juror: Schief",
+     6
+    ],
+    [
+     "Er spielt ihr eigenes Lied ab, sie muss sich selbst folgen",
+     8
+    ],
+    [
+     "Alle wachen auf, Theo stellt den Ton online",
+     9
+    ],
+    [
+     "40.000 Leute nutzen den Sound, im Hafen gehen Lichter an und Schritte los",
+     10
+    ]
+   ],
+   "twist": {
+    "satz": "Theo hat das Lied nicht gestoppt. Er hat es allen geschickt.",
+    "hinweise": [
+     "Theo nimmt sie von Anfang an auf",
+     "Sie fragt ganz ruhig: „Teilst du das?“"
+    ],
+    "anfang_neu": "Sie wollte nicht das Schiff, sie wollte die Aufnahme",
+    "erraten": 2
+   },
+   "orte": 2,
+   "figuren": 3,
+   "aehnlich": "kurze Suche am 31.12.2026: keine gleiche Geschichte gefunden",
+   "duell": {
+    "erzaehler": "nur_stimme",
+    "ort": "kreuzfahrtschiff",
+    "gegner": "sirene",
+    "spielidee": "lied_bewerten",
+    "wendung": "loesung_verbreitet_es",
+    "umsetzung": "Weites Meer im Sonnenuntergang, alles wippt im Takt, Zähler im Bild",
+    "haltung": "Will nur Klicks für seinen Kanal",
+    "wechsel": [
+     [
+      "Keiner konnte ihr widerstehen.",
+      "Bisschen schief, oder?"
+     ],
+     [
+      "Theo, lösch das.",
+      "Ist doch viral."
+     ]
+    ],
+    "uebertreibung": [
+     "Sechshundert Leute laufen im Gleichschritt",
+     "Welle formt eine Showbühne",
+     "Die Sirene hustet Fische"
+    ],
+    "ernst": "Ein kleiner Schuh bleibt an der Reling liegen",
+    "schleife": "Gleiche Einstellung, jetzt laufen im Hafen Tausende mit Handys zum Wasser",
+    "rueckgriff": "Das Teilen: ihre erste Frage war ihr Plan",
+    "regel_umgedreht": "Wer das Lied hört, muss folgen, also spielt Theo es ihr vor"
+   }
+  },
+  {
+   "titel": "Kinderticket",
+   "genre": "raetsel",
+   "motor": "Die Regel gilt für beide",
+   "format": "duell",
+   "satz": "Der Fährmann der Toten verlangt eine Münze, und Theo verlangt den Kinderpreis.",
+   "hook": {
+    "ton": "Dieses Boot fährt nur in eine Richtung.",
+    "bild": "Theo steht mit Schwimmring am nebligen Steg, vor ihm das schwarze Boot mit einem riesigen Fährmann",
+    "figur": true,
+    "raetsel": 1,
+    "stumm": true
+   },
+   "punkte": {
+    "satz": [
+     2,
+     "Kind verhandelt mit dem Fährmann der Toten"
+    ],
+    "gegner": [
+     2,
+     "Fährmann, der niemanden zurücklässt"
+    ],
+    "falle": [
+     2,
+     "Mitten auf dem Fluss"
+    ],
+    "naehe": [
+     1,
+     "Theo ist aus Versehen eingestiegen"
+    ],
+    "beweis": [
+     2,
+     "Das Schild mit den Preisen"
+    ],
+    "klar": [
+     2,
+     "Boot, Ticket, Münze versteht jeder"
+    ],
+    "mitdenken": [
+     2,
+     "Das Kleingedruckte steht im Bild"
+    ]
+   },
+   "treppe": [
+    [
+     "Theo zahlt mit einem Schokotaler",
+     3
+    ],
+    [
+     "Er verlangt Wechselgeld und einen Beleg",
+     4
+    ],
+    [
+     "Auf dem Schild steht: Wer zahlt, bestimmt das Ziel",
+     6
+    ],
+    [
+     "Theo lenkt das Boot zur Pommesbude, die anderen Toten jubeln",
+     7
+    ],
+    [
+     "Der Fährmann bittet: Halt nur kurz mal das Ruder",
+     9
+    ],
+    [
+     "Theo merkt, dass er es nicht mehr loslassen kann",
+     10
+    ]
+   ],
+   "twist": {
+    "satz": "Wer das Ruder hält, ist der Fährmann. Der alte ist jetzt frei.",
+    "hinweise": [
+     "Der Fährmann lässt das Ruder nie los, nicht mal zum Kratzen",
+     "Unter seiner Kapuze ist ein altes Kindergesicht"
+    ],
+    "anfang_neu": "Er war kein Gegner, er hat auf den Nächsten gewartet",
+    "erraten": 2
+   },
+   "orte": 2,
+   "figuren": 3,
+   "aehnlich": "kurze Suche am 31.12.2026: Das Ruder, das man nicht loswird, ist ein altes Märchenmotiv (Grimm, „Der Teufel mit den drei goldenen Haaren“), frei nutzbar",
+   "duell": {
+    "erzaehler": "nur_stimme",
+    "ort": "fluss_der_toten",
+    "gegner": "faehrmann",
+    "spielidee": "ticket_verhandeln",
+    "wendung": "amt_geht_ueber",
+    "umsetzung": "Nebel, Laternen auf schwarzem Wasser, alles spiegelt sich, langsam und still",
+    "haltung": "Besteht auf dem Kinderpreis",
+    "wechsel": [
+     [
+      "Von dort kam nie jemand zurück.",
+      "Dann Hin und zurück, bitte."
+     ],
+     [
+      "Theo, lass das Ruder los.",
+      "Geht nicht."
+     ]
+    ],
+    "uebertreibung": [
+     "Beleg wird drei Meter lang",
+     "Geister wollen alle eine Gruppenkarte",
+     "Pommesbude mitten im Totenfluss"
+    ],
+    "ernst": "Der Fährmann sagt leise, wie alt er war, als er einstieg: sechs",
+    "schleife": "Gleiche Einstellung, jetzt steht Theo im Boot und jemand Neues am Steg",
+    "rueckgriff": "Der Kinderpreis: Theo muss ihn jetzt selbst geben",
+    "regel_umgedreht": "Wer zahlt, bestimmt das Ziel, also fährt Theo zur Pommesbude"
    }
   }
  ]

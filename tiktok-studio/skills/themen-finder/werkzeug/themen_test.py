@@ -34,7 +34,15 @@ def pruefe(d, vorher):
     if d.get('format') == 'duell':
         u = d['duell']
         if W(u.get('haltung', '')) < 4: F.append('Duell: keine klare falsche Priorität der Hauptfigur')
-        if len(u.get('wechsel', [])) < 3: F.append('Duell: weniger als drei Wortwechsel mit dem Erzähler')
+        if not 2 <= len(u.get('wechsel', [])) <= 4: F.append('Zwei bis vier kurze Wortwechsel mit dem Erzähler, nicht mehr und nicht weniger')
+        if u.get('erzaehler') != 'nur_stimme': F.append('Der Erzähler ist nur eine Stimme und gehört nie zur Handlung')
+        alt = json.load(open(H / 'verlauf.json'))['videos']; alt = [v for v in alt if v['titel'] != d['titel']]
+        for k in ('ort', 'spielidee', 'wendung', 'gegner'):
+            if not u.get(k): F.append(f'{k} fehlt (für die Prüfung auf Wiederholung)'); continue
+            war = [v['titel'] for v in (alt[-3:] if k == 'gegner' else alt) if v[k] == u[k]]
+            if war: F.append(f'Wiederholung: {k} „{u[k]}“ gab es schon in „{war[-1]}“')
+        if W(u.get('regel_umgedreht', '')) < 6: F.append('Der Gegner hat keine einfache Regel, die Theo gegen ihn dreht')
+        if W(u.get('umsetzung', '')) < 5: F.append('Keine eigene Umsetzung beschrieben (Bildidee, Licht, Kamera, Ablauf)')
         if any(len(w) < 2 or max(W(x) for x in w) > 7 for w in u.get('wechsel', [])): F.append('Duell: Wortwechsel braucht Rede und Antwort, je höchstens 7 Wörter')
         if len(u.get('uebertreibung', [])) < 3: F.append('Duell: weniger als drei Übertreibungen')
         if not u.get('ernst'): F.append('Duell: keine ernste Stelle, die Gefahr hat kein Gewicht')

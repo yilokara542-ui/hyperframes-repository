@@ -10,11 +10,11 @@ O-Ton: „mache die videos immer mit theo als hauptcharakter damit ich ein wiede
 - Große schwarze Kopfhörer mit orangen Polstern
 - Dunkelblaue Steppweste mit goldenem Reißverschluss, weißer Pulli mit Rollkragen, dunkle Hose, weiße Schuhe
 - Goldene Gliederkette mit Anhänger **T**, goldenes Armband
-- Weißer Controller. Lieblingsessen: Pizza ohne Pilze
+- Weißer Controller, wenn er zum Ort passt. Zusätze zum Ort sind erlaubt (Schal, Schwimmring), Kopf, Haare, Kette und Weste bleiben. Lieblingsessen: Pizza ohne Pilze
 
 ## Art
 - Kleiner Gangster: cool, frech, gelangweilt. Hat nie Angst und behandelt Monster wie lästige Leute
-- Zockt oder isst weiter, während das Schreckliche passiert. Falsche Priorität ist sein Humor (Spiel, Pizza)
+- Zockt oder isst weiter, während das Schreckliche passiert. Falsche Priorität ist sein Humor. **Nicht immer Pizza und Zocken**: jedes Mal etwas, das zum Ort passt (Kakao im Lift, Plüsch-Hai im Automaten)
 - Sprache: „Digga“, „Alter“, „Ey“, „Boah“, dazu lustige Spitznamen („du Lauch“, „du Spargel“, „du Brummkreisel“, „du Lappen“). Kurze Sätze, höchstens ein „Digga“ je 20 s
 - Keine Flüche, keine Waffen, keine Drogen, kein Alkohol: Er ist sechs, „Gangster“ meint nur Stil und Haltung
 - Nie aus der Rolle: Er weint nicht und bittet nicht. Selten wird er ernst, dann ist es wichtig
@@ -24,6 +24,9 @@ O-Ton: „mache die videos immer mit theo als hauptcharakter damit ich ein wiede
 - Danach **Tonhöhe ×1,35 bei gleichem Tempo**: `ffmpeg -af "rubberband=pitch=1.35:pitchq=quality"` (gemessen am Video des Nutzers: 286 statt 212 Hz)
 - Teurer als die anderen Stimmen: rund 420 Credits für 16 kurze Sätze. Alle Sätze in einer Aufnahme, nicht mehrfach erzeugen
 - Keine andere Figur bekommt diese Stimme
+
+## Der Erzähler (bleibt ebenfalls immer gleich, nur Stimme)
+ElevenLabs `wA27YdIdSd63EF6hvj7b` („Tim“), `eleven_v4`, tief, ruhig, feierlich. Nie zu sehen, nie Teil der Handlung (`erzaehler-duell.md`).
 
 ## Technik
 `aufzug/erzaehler/welt.js` (`kT`: Kopf, Braids, Kopfhörer, Goldzahn) und `regie.js` (`theo`: Weste, Kette, Armband, Controller, Pizza). Für jedes neue Video von dort übernehmen.

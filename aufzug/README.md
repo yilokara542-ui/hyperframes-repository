@@ -27,7 +27,7 @@ Kurzfilm (92 s, 1080×1920) in 3D-Ich-Perspektive, gerendert mit three.js in Hea
 | `beerdigung/` | „Meine Beerdigung“ (Krimi), Muster für eine ganz neue Welt mit drei Orten, Hemd und Krawatte über Eckpunktfarben (`anzug`) |
 | `mach-nicht-auf/` | „Mach nicht auf“ (Betrug), Muster für ein Fernsehbild aus einer zweiten Kamera, Blick durch den Türspion, Countdown |
 | `hundert/` | „Hundert“ (Verstecken), Muster für die Qualitätsregeln 3.0 |
-| `erzaehler/` | „Der Erzähler“, Muster für Erzähler-Duell und **Theo**: Comic-Kopf (`KopfC`), harte Schnitte (`SH_`), Schleife |
+| `erzaehler/` | „Der Erzähler“, nur Technik-Muster (**Theo**, Geschichte vom Nutzer abgelehnt): Comic-Kopf (`KopfC`), harte Schnitte (`SH_`), Schleife |
 | `messung.py` | Bewegung, Schnitte, Lautheit fremder Videos messen |
 
 Voraussetzungen: Node mit `playwright` und Chromium, ffmpeg, Python mit `numpy`, `scipy`, `scikit-image`, `pillow`.

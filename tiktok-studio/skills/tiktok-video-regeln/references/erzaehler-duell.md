@@ -1,4 +1,4 @@
-# Format „Erzähler-Duell“ (Standard seit 31.12.2026)
+# Theo-Geschichten mit Erzähler (Format „Erzähler-Duell“, Standard seit 31.12.2026)
 
 Vorgabe des Nutzers: „In den videos sieht man, dass der dem erzähler antwortet und der erzähler darauf hin auch mit ihm spricht das fehlt unseren videos noch füge das deinem skill hinzu.“
 Analyse dazu: `../../themen-finder/references/analyse-levrai-nox.md`. Technik, Ton, Verständlichkeit und Sicherheit weiter nach `horror.md`. **Bei Widerspruch gilt diese Datei**, zum Beispiel bei Perspektive, Schnitten und Tempo.
@@ -15,17 +15,32 @@ Vorgabe des Nutzers: In jedem Video ist **Theo** die Hauptfigur. Aussehen, Stimm
 - Humor durch falsche Priorität: Die Welt geht unter, er sorgt sich um seine Pizza.
 - Frech, aber ohne Flüche und ohne Schusswaffen. Er gewinnt mit Alltagsdingen, einer Regel oder einem Trick.
 
-## Der Erzähler ist eine Figur
-1. Er beginnt ernst wie in einem echten Gruselfilm („Es ist zwei Uhr nachts. Theo kann nicht schlafen.“).
-2. **Theo unterbricht ihn spätestens bei 8 s** und schaut dabei in die Kamera.
-3. **Drei bis fünf Wortwechsel** je Video, jeder 2–4 Sätze, jeder Satz höchstens 7 Wörter.
-4. Jeder Wortwechsel hat eine Aufgabe: er verrät etwas, er irrt sich, er wird verbessert, er warnt zu spät, er hält zur falschen Seite. Reine Plauderei streichen.
-5. Er hat eine Entwicklung: überlegen → genervt → verunsichert → muss ihm recht geben. Das letzte Wort hat Theo oder die Gefahr.
-6. Mindestens einmal wird er **mitten im Wort** abgeschnitten.
-7. Die Gefahr hört den Erzähler nicht. Bricht man das, ist es die Wendung und kommt nur einmal.
-8. Nach jeder Pointe 0,5–1,0 s Stille der Stimmen und Theos Gesicht groß (Raumton läuft weiter).
+## Der Erzähler ist nur eine Stimme (Vorgabe des Nutzers, 31.12.2026)
+O-Ton: „Der erzähler ist keine person die gezegit wird sie ist einfach nur zum erzählen da, theo und der erzähler tauschen nur paar mal die wörter miteinander. Der erzähler an sich hat nie was mit der story zutun er erzählt diese nur und unterhält sich mit theo“
+1. **Nie im Bild, nie Täter, nie Opfer, nie Auflösung.** Kein Mikrofon, kein Studio, kein Schrank. Kein Rätsel darüber, wer er ist oder woher er spricht.
+2. **Er erzählt:** Ort und Zeit in einem Satz, dann knappe Tatsachen, die gruseln („Elf Leute gingen dort hinein. Keiner kam zurück.“), Zeitsprünge und die Steigerung. Er erklärt nicht, was man sieht.
+3. **Zwei bis vier kurze Wortwechsel** mit Theo, je 2–4 Sätze, höchstens 7 Wörter je Satz. Der erste bis 15 s, der letzte kurz vor oder nach der Wendung.
+4. **Die Hauptsache ist Theo gegen den Gegner.** Die meisten Sätze wechseln Theo und der Gegner, nicht Theo und der Erzähler.
+5. Arten von Wortwechseln, jede höchstens einmal je Video und nicht dieselben wie im letzten Video: Er behauptet ein Gefühl, Theo verneint · Theo kürzt ihn ab · er gibt eine Tatsache, Theo antwortet praktisch · er findet den Gegner besser · er fragt moralisch, Theo zuckt die Schultern · er merkt etwas, Theo sagt „Psst“.
+6. Figuren in der Geschichte hören ihn nicht. Streicht man seine Sätze, funktioniert die Handlung trotzdem.
+7. Nach jeder Pointe 0,5–1,0 s ohne Stimme und Theos Gesicht groß (Raumton läuft weiter).
 
-Muster in eigenen Worten: Erzähler „Sein Herz raste.“ – Theo „Nö.“ – Erzähler „Ein bisschen?“ – Theo „Ich esse, du Lauch!“
+## Jedes Video ist eine neue Geschichte (Vorgabe des Nutzers, 31.12.2026)
+O-Ton: „Die geschichte soll nicht immer gleich stattfinden und die story soll sich nicht wiederholen. … nur der hauptcharakter und der erzähler bleiben die gleichen.“
+**Gleich bleiben nur:** Theo (`theo.md`), die Stimme des Erzählers, Untertitel. **Neu sind jedes Mal:**
+| Was | Regel |
+|---|---|
+| Ort | Nie wiederholen. Kinderzimmer und Haus bei Nacht sind verbraucht. Raus: Bus, Lift, Schwimmbad, Schule, Markt, Bahnhof … |
+| Gegner | Andere Art, andere Form, anderer Wunsch als in den letzten drei Videos |
+| **Spielidee** | Das, was Theo die ganze Zeit *tut*: verhören, bewerten, feilschen, zählen, drei Versuche. Sie trägt den Humor und darf sich nie wiederholen |
+| Wendung | Andere Art der Wendung, nicht nur ein anderer Täter |
+| Umsetzung | Eigenes Licht, eigene Farben, eigene Kameraidee, mindestens eine Bildidee, die es nur hier gibt |
+| Tageszeit | Abwechseln, auch heller Tag |
+| Lauf | Nicht immer: Erzähler droht, Theo sagt „Nö“, Monster weint. Auch der Aufbau wechselt |
+
+**Eine Regel, ein Dreh:** Der Gegner hat genau eine einfache Regel, die bis 15 s klar ist. Theo gewinnt nie mit Gewalt, sondern mit genau dieser Regel („Der Tod muss jedes Spiel zu Ende spielen, also wählt Theo ein endloses“). Danach folgt die Wendung, die zeigt, was sein Sieg kostet. Beleg: `../../themen-finder/references/analyse-shortscreepypastas.md`.
+
+Vor dem Schreiben `../../themen-finder/references/verlauf.json` lesen, nach jedem fertigen Video dort eintragen. Beide Prüfungen lehnen Wiederholungen ab.
 
 **Untertitel:** Erzähler weiß, Hauptfigur gelb, Gefahr orange, weitere Figuren je eine Farbe. Höchstens 4 Wörter je Einblendung.
 **Stimmen:** Erzähler tief, ruhig, feierlich, ohne Hall. Hauptfigur müde, flach, nah am Mikrofon, Pausen vor der Pointe. Gefahr stark übertrieben. Aufnahmen je Rolle getrennt, damit Unterbrechungen genau sitzen.
@@ -34,8 +49,8 @@ Muster in eigenen Worten: Erzähler „Sein Herz raste.“ – Theo „Nö.“ �
 | Zeit | Was |
 |---|---|
 | 0–3 | Ein Bild, das Alltag und Gefahr zugleich zeigt. Gesicht groß, die Gefahr steht schon sichtbar dahinter |
-| 3–8 | Der Erzähler nennt das Unmögliche, er antwortet falsch gelassen |
-| 8–25 | Gefahr zeigt sich ganz, erster Wortwechsel, erste Übertreibung |
+| 3–8 | Der Erzähler oder der Gegner nennt das Unmögliche, Theo reagiert falsch gelassen |
+| 8–25 | Gefahr zeigt sich ganz, die Spielidee startet, erste Übertreibung |
 | 25–40 | **Eine echte ernste Stelle ohne Witz** (jemand weint, ein Beweis, ein Opfer). Ohne sie hat die Gefahr kein Gewicht |
 | 40–60 | Gefahr greift an, Theo dreht die Lage mit etwas, das vorher schon zu sehen war |
 | 60–72 | Wendung |
@@ -59,4 +74,4 @@ Muster in eigenen Worten: Erzähler „Sein Herz raste.“ – Theo „Nö.“ �
 - Kleine Witze im Hintergrund (Schilder, Zettel, Uhrzeit) für das zweite Anschauen.
 
 ## Prüfen
-`drehbuch.json` bekommt `"format": "duell"` und `"schleife": "…"`. Szenen nutzen `wer: "erzaehler"`, `"held"` oder `"gegner"`, `"an": "erzaehler"` für Antworten an ihn, `"schnitte": n`, `"uebertreibung": true`, `"ernst": true`. `python aufzug/drehbuch.py` prüft Einstieg, Wortwechsel, Schnittzahl, ernste Stelle, Übertreibung und Schleife. Muster: `erzaehler-duell-beispiel.json`, fertiges Video: `aufzug/erzaehler`.
+`drehbuch.json` bekommt `"format": "duell"` und `"schleife": "…"`. Szenen nutzen `wer: "erzaehler"`, `"held"` oder `"gegner"`, `"an": "erzaehler"` für Antworten an ihn, `"schnitte": n`, `"uebertreibung": true`, `"ernst": true`. `python aufzug/drehbuch.py` prüft Einstieg, Wortwechsel, Schnittzahl, ernste Stelle, Übertreibung und Schleife. Pflichtfelder dazu: `"erzaehler": "nur_stimme"`, `"hauptort"`, `"spielidee"`. Muster: `erzaehler-duell-beispiel.json`. Technik-Muster (Theo, Schnitte, Köpfe): `aufzug/erzaehler`, **dessen Geschichte ist kein Vorbild** (vom Nutzer abgelehnt).

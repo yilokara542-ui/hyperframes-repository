@@ -7,7 +7,7 @@ description: Alle Regeln für die TikTok-Videos des Nutzers im Format „Erzähl
 
 **Hauptfigur in jedem neuen Video: Theo** (6, Braids, Goldkette, kleiner Gangster). Zuerst `references/theo.md` lesen, nie eine andere Hauptfigur erfinden.
 
-**Drei Formate.** Story-Videos (Horror, Krimi, Rätsel, Wer lügt …): **zuerst** `references/erzaehler-duell.md` (Standard seit 31.12.2026: sichtbare Hauptfigur, die mit dem Erzähler streitet), dazu `references/horror.md` für Technik und Ton. Thema mit dem Skill `themen-finder` wählen. THE CRAZY NEIGHBORHOOD (verrückte Nachbarschaft, Günther, Regina, Norbert …): **nur**
+**Drei Formate.** Story-Videos (Horror, Krimi, Rätsel, Wer lügt …): **zuerst** `references/erzaehler-duell.md` (Standard seit 31.12.2026: Theo ist sichtbar, der Erzähler ist **nur eine Stimme** und nie Teil der Handlung, jedes Video hat neuen Ort, neue Geschichte und neue Umsetzung), dazu `references/horror.md` für Technik und Ton. Thema mit dem Skill `themen-finder` wählen. THE CRAZY NEIGHBORHOOD (verrückte Nachbarschaft, Günther, Regina, Norbert …): **nur**
 `references/nachbarschaft.md` lesen und befolgen. Alles hier unten gilt für „Dein Hund will …“.
 
 Rangfolge bei Widerspruch: neuestes Nutzer-Feedback > ältere Nutzer-Vorgaben > Werte aus den Referenzen.
