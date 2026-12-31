@@ -28,3 +28,5 @@ O-Ton: „mache die videos immer mit theo als hauptcharakter damit ich ein wiede
 ## Technik
 `aufzug/erzaehler/welt.js` (`kT`: Kopf, Braids, Kopfhörer, Goldzahn) und `regie.js` (`theo`: Weste, Kette, Armband, Controller, Pizza). Für jedes neue Video von dort übernehmen.
 Lider zwischen .40 und .56, Brauen `sorge` um −.45. Pupille nie unter .84 verkleinern, sonst verschwindet das Grün.
+Sitzt er auf einer Kante, in `regie.js` `sitzHoehe` passend zur Kante und `haengt: true` setzen, sonst stecken die Oberschenkel im Möbel.
+Steht die Kamera dort, wo er gerade geht, ihn für diese Einstellung ausblenden (`SICHT`), sonst ragt sein Kopf durchs Bild. Redet er über einen Gegenstand, muss der im selben Bild zu sehen sein.
