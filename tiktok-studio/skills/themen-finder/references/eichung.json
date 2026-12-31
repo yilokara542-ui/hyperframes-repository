@@ -564,6 +564,126 @@
     "mitdenken": 0
    },
    "account": "taraminds"
+  },
+  {
+   "thema": "Mama fährt mich heim und ruft gleichzeitig an",
+   "datum": "20.12.",
+   "aufrufe_tsd": 2300,
+   "punkte": {
+    "satz": 2,
+    "gegner": 2,
+    "falle": 2,
+    "naehe": 2,
+    "beweis": 2,
+    "klar": 2,
+    "mitdenken": 1
+   },
+   "account": "levrai_nox"
+  },
+  {
+   "thema": "Jedes Kind im Schulbus ist eine Puppe, nur eins nicht",
+   "datum": "30.12.",
+   "aufrufe_tsd": 1800,
+   "punkte": {
+    "satz": 2,
+    "gegner": 2,
+    "falle": 2,
+    "naehe": 1,
+    "beweis": 2,
+    "klar": 2,
+    "mitdenken": 1
+   },
+   "account": "levrai_nox"
+  },
+  {
+   "thema": "Einbrecher im Schrank, Kind will nur Wasser",
+   "datum": "27.12.",
+   "aufrufe_tsd": 1800,
+   "punkte": {
+    "satz": 1,
+    "gegner": 2,
+    "falle": 1,
+    "naehe": 1,
+    "beweis": 1,
+    "klar": 2,
+    "mitdenken": 1
+   },
+   "account": "levrai_nox"
+  },
+  {
+   "thema": "Kind streitet mit dem Erzähler, Einbrecher bei der Nachbarin",
+   "datum": "28.12.",
+   "aufrufe_tsd": 568,
+   "punkte": {
+    "satz": 1,
+    "gegner": 2,
+    "falle": 0,
+    "naehe": 1,
+    "beweis": 1,
+    "klar": 2,
+    "mitdenken": 0
+   },
+   "account": "levrai_nox"
+  },
+  {
+   "thema": "Das Wesen bewegt sich nur, wenn man blinzelt",
+   "datum": "25.12.",
+   "aufrufe_tsd": 406,
+   "punkte": {
+    "satz": 2,
+    "gegner": 2,
+    "falle": 2,
+    "naehe": 1,
+    "beweis": 1,
+    "klar": 2,
+    "mitdenken": 1
+   },
+   "account": "levrai_nox"
+  },
+  {
+   "thema": "Zwei gleiche Hunde, einer ist falsch",
+   "datum": "29.12.",
+   "aufrufe_tsd": 171,
+   "punkte": {
+    "satz": 2,
+    "gegner": 2,
+    "falle": 1,
+    "naehe": 1,
+    "beweis": 2,
+    "klar": 1,
+    "mitdenken": 2
+   },
+   "account": "levrai_nox"
+  },
+  {
+   "thema": "Babyfon geht von allein an, jemand sitzt im Schaukelstuhl",
+   "datum": "17.12.",
+   "aufrufe_tsd": 91,
+   "punkte": {
+    "satz": 2,
+    "gegner": 2,
+    "falle": 1,
+    "naehe": 1,
+    "beweis": 2,
+    "klar": 2,
+    "mitdenken": 1
+   },
+   "account": "levrai_nox"
+  },
+  {
+   "thema": "Aufzug zeigt 148, dann 301, Teil 3",
+   "datum": "13.12.",
+   "aufrufe_tsd": 57,
+   "punkte": {
+    "satz": 1,
+    "gegner": 1,
+    "falle": 1,
+    "naehe": 1,
+    "beweis": 1,
+    "klar": 0,
+    "mitdenken": 1
+   },
+   "account": "levrai_nox"
   }
  ],
  "eigene": [

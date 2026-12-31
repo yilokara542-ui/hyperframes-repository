@@ -5,12 +5,12 @@ description: Findet selbstständig abwechslungsreiche virale Themen für die Tik
 
 # Themen-Finder
 
-Ziel des Nutzers: selbstständig starke Themen wählen, **abwechslungsreich, nicht immer Horror**. Entscheidend sind starke erste Sekunden, Spannung, die immer weiter steigt, und ein sehr guter Plottwist. Danach folgt die Produktion nach `../tiktok-video-regeln/references/horror.md` (gilt für Technik, Ton und Verständlichkeit aller Genres).
+Ziel des Nutzers: selbstständig starke Themen wählen, **abwechslungsreich, nicht immer Horror**. Entscheidend sind starke erste Sekunden, Spannung, die immer weiter steigt, und ein sehr guter Plottwist. Danach folgt die Produktion im **Format „Erzähler-Duell“** (`../tiktok-video-regeln/references/erzaehler-duell.md`): sichtbare, wiederkehrende Hauptfigur, die mit dem Erzähler streitet. Technik, Ton und Verständlichkeit weiter nach `../tiktok-video-regeln/references/horror.md`.
 
 **Ein Video erst bauen, wenn der Nutzer es verlangt.** Sagt er „nur analysieren“, enden die Schritte bei 6.
 
 ## Ablauf
-1. **Immer zuerst analysieren (Vorgabe des Nutzers):** beste und schlechteste Videos der Vorbild-Accounts vergleichen, neueste zuerst. Vorbilder: @survialinstinctsi, @exodus.story (deutsch, unsere Zielgruppe), @taraminds. Schickt er neue Links, kommen sie dazu.
+1. **Immer zuerst analysieren (Vorgabe des Nutzers):** beste und schlechteste Videos der Vorbild-Accounts vergleichen, neueste zuerst. Vorbilder: @levrai_nox (Analyse in `references/analyse-levrai-nox.md`, wichtigstes Vorbild für Figur, Witz und Gespräch mit dem Erzähler), @survialinstinctsi, @exodus.story (deutsch, unsere Zielgruppe), @taraminds. Schickt er neue Links, kommen sie dazu.
    - Kurzlink auflösen: `curl -o /dev/null -w '%{redirect_url}' https://www.tiktok.com/t/<code>/` (vm.tiktok.com ist gesperrt).
    - Zahlen: `python werkzeug/recherche.py <account> …`. Zählt ist der **Faktor zum Median des Accounts**, nicht die nackte Zahl.
    - Je 3–5 Gewinner und Verlierer **aus demselben Zeitraum** ansehen: erste 6 s in Bildern, ganzer Text, Länge, Schnitte. Fortsetzungen nicht mit neuen Geschichten vergleichen.
@@ -33,6 +33,8 @@ Ziel des Nutzers: selbstständig starke Themen wählen, **abwechslungsreich, nic
 | beweis | ein Gegenstand es zeigt (Handy, Plakat, Schlüssel) |
 | klar | niemand Politik, Orte oder Regeln erklärt bekommen muss |
 | mitdenken | der Zuschauer etwas entschlüsselt oder mehr weiß als der Gegner |
+
+**Zusätzlich im Format Erzähler-Duell** (`"format": "duell"`, Feld `duell`): klare falsche Priorität der Hauptfigur, mindestens drei Wortwechsel mit Rede und Antwort, drei Übertreibungen, eine ernste Stelle, ein Rückgriff, eine Schleife. Grund: Ein gleich gutes Thema hatte beim Vorbild mit ängstlicher Figur 91.000 Aufrufe, mit frecher Figur 171.000 bis 1,8 Mio.
 
 ## Harte Regeln
 - **Hook:** erster Satz höchstens 9 Wörter, Figur groß im Bild, genau eine Frage, ohne Ton verständlich. Kein Titel, kein „Teil 1“, kein „Würdest du …?“ am Anfang.

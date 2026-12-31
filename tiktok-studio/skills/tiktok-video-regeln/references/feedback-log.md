@@ -219,5 +219,10 @@ Neueste Einträge oben. Format:
 - Beim Bauen gelernt: Ein sichtbarer Countdown hält die Spannung und muss mit dem gesprochenen Text übereinstimmen. Eine Requisite führt den Blick zur Wendung (gelbes Kabel bis unter die Tür). Dieselbe Figur in zwei Rollen (Paketbotin, Polizistin) an Gesicht und Zopf erkennbar lassen
 - Rückmeldung des Nutzers zum fertigen Video: steht noch aus
 
+## 2026-12-31 – Analyse @levrai_nox
+- O-Ton: „In den videos sieht man, dass der dem erzähler antwortet und der erzähler darauf hin auch mit ihm spricht das fehlt unseren videos noch füge das deinem skill hinzu. … Dein ziel ist es am ende mir selbständig ein thema raussuchen zu können und mir bessere videos als die viralen tiktoks mit deiner analyse machen zu können.“
+- Regel: neues Standardformat „Erzähler-Duell“ (`erzaehler-duell.md`), Prüfung in `drehbuch.py` und `themen_test.py`
+- Unterscheidung: Das Gespräch mit dem Erzähler kommt in 2 der 6 Videos vor. Sichtbare Figur, trockene Haltung, Schnitte und Schleife kommen in fast allen vor
+
 ## Offene Entscheidungen des Nutzers
 - keine

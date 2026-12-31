@@ -31,6 +31,15 @@ def pruefe(d, vorher):
     if t['erraten'] > 2: F.append(f'{t["erraten"]} von 5 raten die Wendung vorher (höchstens 2)')
     if d['orte'] < 2 or d['orte'] > 6: F.append(f'{d["orte"]} Orte (2 bis 6)')
     if d['figuren'] > 5: F.append(f'{d["figuren"]} Figuren (höchstens 5)')
+    if d.get('format') == 'duell':
+        u = d['duell']
+        if W(u.get('haltung', '')) < 4: F.append('Duell: keine klare falsche Priorität der Hauptfigur')
+        if len(u.get('wechsel', [])) < 3: F.append('Duell: weniger als drei Wortwechsel mit dem Erzähler')
+        if any(len(w) < 2 or max(W(x) for x in w) > 7 for w in u.get('wechsel', [])): F.append('Duell: Wortwechsel braucht Rede und Antwort, je höchstens 7 Wörter')
+        if len(u.get('uebertreibung', [])) < 3: F.append('Duell: weniger als drei Übertreibungen')
+        if not u.get('ernst'): F.append('Duell: keine ernste Stelle, die Gefahr hat kein Gewicht')
+        if not u.get('schleife'): F.append('Duell: letztes Bild führt nicht zurück ins erste')
+        if not u.get('rueckgriff'): F.append('Duell: kein Satz oder Gegenstand kehrt als Pointe zurück')
     if d.get('echte_person'): F.append('Echte Person oder echter Fall: nicht erlaubt')
     if d['genre'] in vorher[-2:]: H_.append(f'Genre „{d["genre"]}“ kam gerade erst, lieber abwechseln')
     if d.get('aehnlich'): H_.append(f'Ähnlich zu: {d["aehnlich"]}')

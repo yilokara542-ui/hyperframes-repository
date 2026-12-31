@@ -1,0 +1,182 @@
+{
+ "titel": "Der Erzähler (Musterdrehbuch, nicht produziert)",
+ "format": "duell",
+ "schleife": "Gleiche Einstellung wie Bild 1, anderes Kind, Frieda ist die Stimme",
+ "ende": 74,
+ "raetsel_im_hook": 1,
+ "figuren": 4,
+ "klar": {
+  "gefahr": 0,
+  "betroffen": 0,
+  "schuetzen": 0
+ },
+ "hauptfrage": "Ist Frieda jetzt der Erzähler?",
+ "szenen": [
+  {
+   "t": 0,
+   "ort": "Zimmer",
+   "bild": "Frieda groß mit Puddingbecher auf dem Bett, hinter ihr geht der Schrank einen Spalt auf.",
+   "text": "Heute Nacht verschwindet Frieda.",
+   "wer": "erzaehler",
+   "art": "gefahr",
+   "neu": "Der Erzähler kündigt ihr Verschwinden an",
+   "weil": null,
+   "schnitte": 1,
+   "figur": "gross",
+   "frage": [
+    "Verschwindet Frieda?"
+   ]
+  },
+  {
+   "t": 3,
+   "ort": "Zimmer",
+   "bild": "Sie schaut in die Kamera und löffelt weiter.",
+   "text": "Heute ist Dienstag. Da hab ich Pudding.",
+   "wer": "held",
+   "art": "entscheidung",
+   "neu": "Sie hört den Erzähler",
+   "weil": 0,
+   "schnitte": 2,
+   "figur": "gross",
+   "an": "erzaehler"
+  },
+  {
+   "t": 8,
+   "ort": "Zimmer",
+   "bild": "Nahaufnahme, ihr Gesicht regt sich nicht.",
+   "text": "Ihr Herz raste. Nö. Ein bisschen?",
+   "wer": "held",
+   "art": "druck",
+   "neu": "Der Erzähler irrt sich",
+   "weil": 1,
+   "schnitte": 3,
+   "figur": "gross",
+   "an": "erzaehler"
+  },
+  {
+   "t": 14,
+   "ort": "Zimmer",
+   "bild": "Der Boden bebt. Ein Monster drückt sich durch die Tür und nimmt den Rahmen mit.",
+   "text": "Da kam das Mons… Steht schon hier.",
+   "wer": "held",
+   "art": "schreck",
+   "neu": "Was er sagt, passiert wirklich",
+   "weil": 2,
+   "schnitte": 4,
+   "figur": "gross",
+   "an": "erzaehler",
+   "uebertreibung": true
+  },
+  {
+   "t": 21,
+   "ort": "Zimmer",
+   "bild": "Es brüllt ihr die Haare nach hinten. Sie hält den Pudding zu.",
+   "text": "Nicht in den Becher.",
+   "wer": "held",
+   "art": "wendung",
+   "neu": "Sie hat keine Angst, das Monster schon",
+   "weil": 3,
+   "schnitte": 3,
+   "figur": "gross",
+   "uebertreibung": true
+  },
+  {
+   "t": 28,
+   "ort": "Zimmer",
+   "bild": "Das Monster setzt sich und weint. Es zeigt einen Zettel mit genau diesen Sätzen.",
+   "text": "Ich muss das sagen. Sonst verschwinde ich.",
+   "wer": "gegner",
+   "art": "hinweis",
+   "neu": "Jemand schreibt dem Monster den Text vor",
+   "weil": 4,
+   "schnitte": 3,
+   "figur": "gross",
+   "ernst": true,
+   "uebertreibung": true,
+   "frage": [
+    "Wer schreibt die Zettel?"
+   ]
+  },
+  {
+   "t": 35,
+   "ort": "Zimmer",
+   "bild": "Frieda schaut langsam in die Kamera.",
+   "text": "Wie viele Löffel hab ich noch? Drei.",
+   "wer": "held",
+   "art": "wendung",
+   "neu": "Der Erzähler kann sie sehen",
+   "weil": 5,
+   "schnitte": 3,
+   "figur": "gross",
+   "an": "erzaehler"
+  },
+  {
+   "t": 42,
+   "ort": "Flur",
+   "bild": "Sie geht hinaus, die Stimme wird leiser. Sie kommt zurück, die Stimme wird lauter.",
+   "text": "Red weiter. Warum? Nur so.",
+   "wer": "held",
+   "art": "entscheidung",
+   "neu": "Die Stimme kommt aus dem Zimmer",
+   "weil": 6,
+   "schnitte": 4,
+   "figur": "gross",
+   "an": "erzaehler"
+  },
+  {
+   "t": 50,
+   "ort": "Zimmer",
+   "bild": "Sie steht vor dem Schrank. Das Monster versteckt sich hinter ihr.",
+   "text": "Wo sitzt du eigentlich?",
+   "wer": "held",
+   "art": "druck",
+   "neu": "Alle Spuren führen zum Schrank",
+   "weil": 7,
+   "schnitte": 3,
+   "figur": "gross",
+   "an": "erzaehler"
+  },
+  {
+   "t": 57,
+   "ort": "Schrank",
+   "bild": "Die Tür schwingt auf: ein Mann mit Mikrofon, Decke, leeren Puddingbechern und Zetteln bis zur Decke.",
+   "text": "Seit Montag.",
+   "wer": "erzaehler",
+   "art": "wendung",
+   "neu": "Der Erzähler wohnt in ihrem Schrank",
+   "weil": 8,
+   "schnitte": 3,
+   "figur": "gross",
+   "antwort": [
+    "Wer schreibt die Zettel?"
+   ]
+  },
+  {
+   "t": 64,
+   "ort": "Zimmer",
+   "bild": "Sie klemmt den Löffel in den Griff. Er hämmert von innen, das Monster klatscht.",
+   "text": "Und Frieda ging schlafen.",
+   "wer": "held",
+   "art": "entscheidung",
+   "neu": "Jetzt erzählt sie",
+   "weil": 9,
+   "schnitte": 3,
+   "figur": "gross"
+  },
+  {
+   "t": 70,
+   "ort": "Anderes Zimmer",
+   "bild": "Gleiche Einstellung wie am Anfang, ein anderes Kind auf dem Bett, der Schrank geht auf. Friedas Stimme.",
+   "text": "Heute Nacht verschwindet Paul.",
+   "wer": "held",
+   "art": "schreck",
+   "neu": "Es geht weiter, mit ihr als Stimme",
+   "weil": 10,
+   "schnitte": 2,
+   "figur": "gross",
+   "frage": [
+    "Ist Frieda jetzt der Erzähler?"
+   ]
+  }
+ ]
+}

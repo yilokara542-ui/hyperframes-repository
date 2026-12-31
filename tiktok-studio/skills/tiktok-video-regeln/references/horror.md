@@ -1,5 +1,7 @@
 # 3D-Cartoon-Horror (Aufzug-Serie): Story-Regeln
 
+**Neu seit 31.12.2026: Zuerst `erzaehler-duell.md` lesen.** Neue Videos entstehen in dieser Form (dritte Person, sichtbare Hauptfigur, Gespräch mit dem Erzähler, harte Schnitte). Bei Widerspruch geht sie vor. Diese Datei gilt weiter für Technik, Ton, Verständlichkeit und Sicherheit.
+
 Vorgabe des Nutzers vom 2026-12-29. Gilt für alle Horrorvideos in Ich-Perspektive (`aufzug/`). Storytelling ist wichtiger als Länge.
 Weniger erzählen, mehr zeigen. Animationsstil, Figuren und visuelle Identität bleiben, nur die Geschichte wird besser.
 

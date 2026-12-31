@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-30",
+ "stand": "2026-12-31",
  "zuletzt_genres": [
   "krimi",
   "betrug"
@@ -2407,6 +2407,335 @@
    "orte": 4,
    "figuren": 4,
    "aehnlich": "Fremde auf dem Dachboden gibt es oft, der sprechende Lautsprecher als Bote wurde nicht gefunden"
+  },
+  {
+   "titel": "Der Erzähler",
+   "genre": "raetsel",
+   "motor": "Er ist schon drin",
+   "format": "duell",
+   "satz": "Der Erzähler sagt, dass Frieda heute Nacht verschwindet, und Frieda widerspricht ihm.",
+   "hook": {
+    "ton": "Heute Nacht verschwindet Frieda.",
+    "bild": "Frieda löffelt groß im Bild Pudding, hinter ihr geht langsam die Schranktür auf",
+    "figur": true,
+    "raetsel": 1,
+    "stumm": true
+   },
+   "punkte": {
+    "satz": [
+     2,
+     "Eine Figur streitet mit ihrem Erzähler"
+    ],
+    "gegner": [
+     2,
+     "Jemand will, dass sie verschwindet"
+    ],
+    "falle": [
+     2,
+     "Die Haustür geht nicht mehr auf"
+    ],
+    "naehe": [
+     2,
+     "Ein Kind allein in seinem Zimmer"
+    ],
+    "beweis": [
+     2,
+     "Zettel mit den Sätzen des Erzählers"
+    ],
+    "klar": [
+     2,
+     "Jeder kennt Erzähler aus Filmen"
+    ],
+    "mitdenken": [
+     2,
+     "Zuschauer merken, dass er zu viel sieht"
+    ]
+   },
+   "treppe": [
+    [
+     "Der Erzähler sagt, was gleich passiert, und es passiert",
+     4
+    ],
+    [
+     "Er weiß, wie viele Löffel Pudding noch da sind",
+     5
+    ],
+    [
+     "Ein riesiges Monster kommt, wie er es sagt",
+     7
+    ],
+    [
+     "Das Monster zeigt weinend einen Zettel mit seinem Text",
+     8
+    ],
+    [
+     "Frieda hält sich die Ohren zu und hört ihn trotzdem, aus dem Schrank",
+     9
+    ],
+    [
+     "Im Schrank sitzt ein Mann mit Mikrofon",
+     10
+    ]
+   ],
+   "twist": {
+    "satz": "Der Erzähler ist keine Stimme. Er sitzt seit Tagen in ihrem Schrank.",
+    "hinweise": [
+     "Er beschreibt Dinge, die nur jemand im Zimmer sehen kann",
+     "Bei jedem Satz geht der Schrank einen Spalt weiter auf"
+    ],
+    "anfang_neu": "Der erste Satz war keine Geschichte, sondern eine Drohung",
+    "erraten": 1
+   },
+   "orte": 3,
+   "figuren": 4,
+   "aehnlich": "Figuren, die ihren Erzähler hören, gibt es (Film „Stranger than Fiction“). Männer im Schrank gibt es oft. Beides zusammen am 31.12.2026 bei einer kurzen Suche nicht gefunden",
+   "duell": {
+    "haltung": "Der Pudding ist wichtiger als das Verschwinden",
+    "wechsel": [
+     [
+      "Ihr Herz raste.",
+      "Nö."
+     ],
+     [
+      "Sie rannte los.",
+      "Ich sitze.",
+      "Dann renn halt."
+     ],
+     [
+      "Da kam das Mons…",
+      "Das steht schon hier."
+     ],
+     [
+      "Woher weißt du das?",
+      "Ich bin der Erzähler.",
+      "Wo sitzt du?"
+     ]
+    ],
+    "uebertreibung": [
+     "Monster ist dreimal so groß wie die Tür",
+     "Monster heult einen See auf den Teppich",
+     "Zettelstapel reicht bis zur Decke"
+    ],
+    "ernst": "Das Monster zeigt den Zettel, auf dem steht, dass es sonst selbst verschwindet",
+    "schleife": "Gleiche Einstellung, jetzt sitzt Frieda im Schrank und erzählt über das nächste Kind",
+    "rueckgriff": "Der Puddinglöffel verklemmt am Ende die Schranktür"
+   }
+  },
+  {
+   "titel": "Miete",
+   "genre": "horror",
+   "motor": "Falle mit Gegner",
+   "format": "duell",
+   "satz": "Unter Friedas Bett wohnt ein Monster, und Frieda verlangt Miete.",
+   "hook": {
+    "ton": "Du bist drei Monate im Rückstand.",
+    "bild": "Frieda sitzt mit Taschenrechner auf dem Bett, darunter leuchten riesige Augen",
+    "figur": true,
+    "raetsel": 1,
+    "stumm": true
+   },
+   "punkte": {
+    "satz": [
+     2,
+     "Kind verlangt Miete vom Monster"
+    ],
+    "gegner": [
+     2,
+     "Erst das Monster, dann der im Schrank"
+    ],
+    "falle": [
+     1,
+     "Nachts im eigenen Zimmer"
+    ],
+    "naehe": [
+     2,
+     "Kinderzimmer, eigenes Bett"
+    ],
+    "beweis": [
+     2,
+     "Mietvertrag mit Pfotenabdruck"
+    ],
+    "klar": [
+     2,
+     "Monster unterm Bett kennt jeder"
+    ],
+    "mitdenken": [
+     1,
+     "Zuschauer sehen den Schrank zuerst"
+    ]
+   },
+   "treppe": [
+    [
+     "Das Monster brüllt, sie tippt auf den Rechner",
+     3
+    ],
+    [
+     "Es zahlt mit alten Socken",
+     4
+    ],
+    [
+     "Es will nicht ausziehen und zittert",
+     6
+    ],
+    [
+     "Es sagt: Unter dem Bett ist es sicherer",
+     8
+    ],
+    [
+     "Die Schranktür geht auf",
+     9
+    ],
+    [
+     "Aus dem Schrank kommt ein Mietvertrag für Frieda",
+     10
+    ]
+   ],
+   "twist": {
+    "satz": "Das Monster versteckt sich selbst, denn das Zimmer gehört dem im Schrank.",
+    "hinweise": [
+     "Das Monster schaut nie Frieda an, sondern den Schrank",
+     "Auf dem Türschild steht ein fremder Name"
+    ],
+    "anfang_neu": "Nicht das Monster ist der Untermieter, sondern Frieda",
+    "erraten": 2
+   },
+   "orte": 2,
+   "figuren": 3,
+   "aehnlich": "Monster unterm Bett gibt es sehr oft, das Mietverhältnis als Wendung am 31.12.2026 bei einer kurzen Suche nicht gefunden",
+   "duell": {
+    "haltung": "Schulden sind schlimmer als Reißzähne",
+    "wechsel": [
+     [
+      "Zitternd sah sie es an.",
+      "Ich rechne."
+     ],
+     [
+      "Es hat sie gefressen.",
+      "Hat es nicht.",
+      "Noch nicht."
+     ],
+     [
+      "Lauf, Frieda!",
+      "Und meine Kaution?"
+     ]
+    ],
+    "uebertreibung": [
+     "Monster klappt sich aus dem Bett wie ein Zelt",
+     "Berg aus tausend Socken",
+     "Kassenzettel rollt durch die ganze Wohnung"
+    ],
+    "ernst": "Das Monster flüstert, was mit dem Kind vor ihr geschah",
+    "schleife": "Gleiche Einstellung, jetzt sitzen zwei unter dem Bett und eine neue Mieterin oben",
+    "rueckgriff": "Der Taschenrechner zeigt am Ende Friedas Schulden"
+   }
+  },
+  {
+   "titel": "Bitte eine Nummer ziehen",
+   "genre": "betrug",
+   "motor": "Der Helfer ist der Täter",
+   "format": "duell",
+   "satz": "Ein Einbrecher steigt nachts ein, und Frieda lässt ihn eine Nummer ziehen.",
+   "hook": {
+    "ton": "Haben Sie einen Termin?",
+    "bild": "Einbrecher halb im Fenster, davor Frieda im Bademantel mit einem Nummernspender",
+    "figur": true,
+    "raetsel": 1,
+    "stumm": true
+   },
+   "punkte": {
+    "satz": [
+     2,
+     "Einbrecher muss sich anstellen"
+    ],
+    "gegner": [
+     2,
+     "Erst der Einbrecher, dann die Familie"
+    ],
+    "falle": [
+     2,
+     "Das Fenster fällt hinter ihm zu"
+    ],
+    "naehe": [
+     1,
+     "Kind allein mit dem Einbrecher"
+    ],
+    "beweis": [
+     2,
+     "Die Nummer auf seinem Zettel"
+    ],
+    "klar": [
+     2,
+     "Nummer ziehen kennt jeder"
+    ],
+    "mitdenken": [
+     2,
+     "Zuschauer fragen, wer die anderen Nummern sind"
+    ]
+   },
+   "treppe": [
+    [
+     "Er zieht Nummer 48",
+     3
+    ],
+    [
+     "Sie bietet ihm Pudding an und fragt nach Allergien",
+     4
+    ],
+    [
+     "Er findet 47 leere Paar Schuhe",
+     7
+    ],
+    [
+     "Er will gehen, das Fenster ist zu",
+     8
+    ],
+    [
+     "Aus dem Keller ruft jemand: Siebenundvierzig!",
+     9
+    ],
+    [
+     "Die Anzeige springt auf 48",
+     10
+    ]
+   ],
+   "twist": {
+    "satz": "Der Einbrecher ist nicht die Gefahr. Er ist die Lieferung für den Keller.",
+    "hinweise": [
+     "Im Flur stehen lauter einzelne Männerschuhe",
+     "Frieda fragt nach Allergien"
+    ],
+    "anfang_neu": "Der Nummernspender war kein Witz, sondern Alltag",
+    "erraten": 2
+   },
+   "orte": 3,
+   "figuren": 3,
+   "aehnlich": "noch nicht per Suche geprüft",
+   "duell": {
+    "haltung": "Ordnung geht vor Einbruch",
+    "wechsel": [
+     [
+      "Sie war in Todesangst.",
+      "Er hat dreckige Schuhe."
+     ],
+     [
+      "Er war gefährlich.",
+      "Er ist Nummer 48."
+     ],
+     [
+      "Frieda, was ist im Keller?",
+      "Mama.",
+      "Oh."
+     ]
+    ],
+    "uebertreibung": [
+     "Einbrecher passt kaum durchs Fenster",
+     "Regal mit 47 Paar Schuhen bis zur Decke",
+     "Nummernanzeige groß wie im Bahnhof"
+    ],
+    "ernst": "Er findet den Zettel eines Vorgängers mit „Hilfe“",
+    "schleife": "Gleiche Einstellung, neues Bein im Fenster, Nummer 49",
+    "rueckgriff": "„Haben Sie einen Termin?“ sagt am Ende die Stimme aus dem Keller"
+   }
   }
  ]
 }
