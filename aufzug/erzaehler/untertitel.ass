@@ -1,0 +1,59 @@
+[Script Info]
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: erz,Montserrat ExtraBold,70,&H00FFFFFF,&H0,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,7,2,5,70,70,0,1
+Style: theo,Montserrat ExtraBold,70,&H0066D6FF,&H0,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,7,2,5,70,70,0,1
+Style: mon,Montserrat ExtraBold,70,&H007FB4FF,&H0,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,7,2,5,70,70,0,1
+Style: paul,Montserrat ExtraBold,70,&H00FFD9A0,&H0,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,7,2,5,70,70,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.16,0:00:01.36,erz,,0,0,0,,{\pos(540,1560)}Heute Nacht
+Dialogue: 0,0:00:01.36,0:00:03.01,erz,,0,0,0,,{\pos(540,1560)}verschwindet Theo.
+Dialogue: 0,0:00:03.44,0:00:04.96,theo,,0,0,0,,{\pos(540,1450)}Heute ist Dienstag.
+Dialogue: 0,0:00:04.96,0:00:06.26,theo,,0,0,0,,{\pos(540,1450)}Da gibt's Pizza.
+Dialogue: 0,0:00:07.01,0:00:08.72,erz,,0,0,0,,{\pos(540,1450)}Sein Herz raste.
+Dialogue: 0,0:00:08.79,0:00:09.60,theo,,0,0,0,,{\pos(540,1450)}Nö.
+Dialogue: 0,0:00:09.71,0:00:10.95,erz,,0,0,0,,{\pos(540,1560)}Ein bisschen?
+Dialogue: 0,0:00:11.09,0:00:12.50,theo,,0,0,0,,{\pos(540,1450)}Ich esse, du Lauch!
+Dialogue: 0,0:00:12.80,0:00:13.90,erz,,0,0,0,,{\pos(540,1450)}Doch plötzlich
+Dialogue: 0,0:00:13.90,0:00:15.23,erz,,0,0,0,,{\pos(540,1450)}bebte der Boden.
+Dialogue: 0,0:00:15.58,0:00:17.14,erz,,0,0,0,,{\pos(540,1450)}Da kam das Mons …
+Dialogue: 0,0:00:17.90,0:00:19.30,theo,,0,0,0,,{\pos(540,1450)}Steht schon hier, Digga.
+Dialogue: 0,0:00:21.29,0:00:22.13,theo,,0,0,0,,{\pos(540,1450)}Alter!
+Dialogue: 0,0:00:22.13,0:00:23.64,theo,,0,0,0,,{\pos(540,1450)}Nicht auf die Pizza!
+Dialogue: 0,0:00:23.58,0:00:24.54,mon,,0,0,0,,{\pos(540,1450)}Hast du …
+Dialogue: 0,0:00:24.54,0:00:25.95,mon,,0,0,0,,{\pos(540,1450)}keine Angst?
+Dialogue: 0,0:00:26.00,0:00:27.00,theo,,0,0,0,,{\pos(540,1450)}Wovor?
+Dialogue: 0,0:00:28.59,0:00:30.26,mon,,0,0,0,,{\pos(540,1450)}Ich muss das machen.
+Dialogue: 0,0:00:30.26,0:00:31.27,mon,,0,0,0,,{\pos(540,1450)}Steht hier.
+Dialogue: 0,0:00:32.99,0:00:34.02,mon,,0,0,0,,{\pos(540,1450)}Die anderen Kinder
+Dialogue: 0,0:00:34.02,0:00:35.20,mon,,0,0,0,,{\pos(540,1450)}sind alle weg.
+Dialogue: 0,0:00:37.40,0:00:38.70,theo,,0,0,0,,{\pos(540,1450)}Erzähler?
+Dialogue: 0,0:00:38.99,0:00:39.62,erz,,0,0,0,,{\pos(540,1450)}Ja?
+Dialogue: 0,0:00:39.90,0:00:40.78,theo,,0,0,0,,{\pos(540,1560)}Wie viele Stücke
+Dialogue: 0,0:00:40.78,0:00:41.77,theo,,0,0,0,,{\pos(540,1560)}hab ich noch?
+Dialogue: 0,0:00:42.00,0:00:42.58,erz,,0,0,0,,{\pos(540,1450)}Drei.
+Dialogue: 0,0:00:43.89,0:00:45.40,theo,,0,0,0,,{\pos(540,1450)}Du siehst mich.
+Dialogue: 0,0:00:45.41,0:00:47.43,erz,,0,0,0,,{\pos(540,1450)}Ich … bin der Erzähler.
+Dialogue: 0,0:00:47.90,0:00:49.45,erz,,0,0,0,,{\pos(540,1450)}Er ging zum Fenster.
+Dialogue: 0,0:00:49.44,0:00:50.54,theo,,0,0,0,,{\pos(540,1450)}Kalt.
+Dialogue: 0,0:00:50.50,0:00:51.76,erz,,0,0,0,,{\pos(540,1450)}Was machst du da?
+Dialogue: 0,0:00:51.84,0:00:52.89,theo,,0,0,0,,{\pos(540,1450)}Warm.
+Dialogue: 0,0:00:52.91,0:00:54.62,erz,,0,0,0,,{\pos(540,1450)}Theo … hör auf.
+Dialogue: 0,0:00:55.00,0:00:55.76,theo,,0,0,0,,{\pos(540,1450)}Heiß!
+Dialogue: 0,0:00:58.29,0:00:59.10,theo,,0,0,0,,{\pos(540,1450)}Wie lange sitzt du
+Dialogue: 0,0:00:59.10,0:00:59.93,theo,,0,0,0,,{\pos(540,1450)}schon hier?
+Dialogue: 0,0:01:00.30,0:01:01.82,erz,,0,0,0,,{\pos(540,1450)}Seit Montag.
+Dialogue: 0,0:01:03.20,0:01:03.83,theo,,0,0,0,,{\pos(540,1560)}DAS WAR
+Dialogue: 0,0:01:03.83,0:01:05.22,theo,,0,0,0,,{\pos(540,1560)}MEINE PIZZA!
+Dialogue: 0,0:01:05.39,0:01:06.83,erz,,0,0,0,,{\pos(540,1450)}Und jetzt …
+Dialogue: 0,0:01:06.83,0:01:08.60,erz,,0,0,0,,{\pos(540,1450)}verschwindet Theo.
+Dialogue: 0,0:01:10.90,0:01:12.28,theo,,0,0,0,,{\pos(540,1450)}Neuer Text, Digga.
+Dialogue: 0,0:01:12.19,0:01:14.29,mon,,0,0,0,,{\pos(540,1450)}Da kam das Monster …
+Dialogue: 0,0:01:14.29,0:01:16.49,mon,,0,0,0,,{\pos(540,1450)}und nahm den Erzähler mit!
+Dialogue: 0,0:01:16.39,0:01:18.58,erz,,0,0,0,,{\pos(540,1450)}NEIN! NEIN! NEIN!
+Dialogue: 0,0:01:21.60,0:01:22.80,theo,,0,0,0,,{\pos(540,1560)}Heute Nacht
+Dialogue: 0,0:01:22.80,0:01:24.48,theo,,0,0,0,,{\pos(540,1560)}verschwindet Paul.
+Dialogue: 0,0:01:24.70,0:01:26.15,paul,,0,0,0,,{\pos(540,1560)}Wer redet da?

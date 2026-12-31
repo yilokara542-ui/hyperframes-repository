@@ -1,0 +1,276 @@
+{
+ "titel": "Der Erzähler",
+ "format": "duell",
+ "schleife": "Gleiche Einstellung wie Bild 1, Paul statt Theo",
+ "ende": 86.4,
+ "raetsel_im_hook": 1,
+ "figuren": 4,
+ "klar": {
+  "gefahr": 0,
+  "betroffen": 0,
+  "schuetzen": 0
+ },
+ "hauptfrage": "Ist Theo jetzt der Böse?",
+ "szenen": [
+  {
+   "t": 0,
+   "ort": "Theos Zimmer",
+   "bild": "Theo isst Pizza, hinter ihm geht der Schrank auf.",
+   "text": "Heute Nacht verschwindet Theo.",
+   "wer": "erzaehler",
+   "art": "gefahr",
+   "neu": "Der Erzähler kündigt sein Verschwinden an",
+   "weil": null,
+   "schnitte": 1,
+   "figur": "gross",
+   "frage": [
+    "Verschwindet Theo?"
+   ]
+  },
+  {
+   "t": 3.4,
+   "ort": "Theos Zimmer",
+   "bild": "Er schaut in die Kamera und isst weiter.",
+   "text": "Heute ist Dienstag. Da gibt's Pizza.",
+   "wer": "held",
+   "art": "entscheidung",
+   "neu": "Er hört den Erzähler und widerspricht",
+   "weil": 0,
+   "schnitte": 1,
+   "figur": "gross",
+   "an": "erzaehler"
+  },
+  {
+   "t": 7,
+   "ort": "Theos Zimmer",
+   "bild": "Sein Gesicht regt sich nicht.",
+   "text": "Sein Herz raste. Nö. Ein bisschen? Ich esse, du Lauch!",
+   "wer": "held",
+   "art": "druck",
+   "neu": "Der Erzähler irrt sich und wird unsicher",
+   "weil": 1,
+   "schnitte": 4,
+   "figur": "gross",
+   "an": "erzaehler"
+  },
+  {
+   "t": 12.8,
+   "ort": "Theos Zimmer",
+   "bild": "Das Bett wackelt, die Lampe schwingt, die Tür bebt.",
+   "text": "Doch plötzlich bebte der Boden.",
+   "wer": "erzaehler",
+   "art": "gefahr",
+   "neu": "Was er sagt, passiert wirklich",
+   "weil": 2,
+   "schnitte": 2
+  },
+  {
+   "t": 17,
+   "ort": "Theos Zimmer",
+   "bild": "Das Monster bricht mit Türrahmen um den Hals durch die Wand.",
+   "text": "Da kam das Mons… Steht schon hier, Digga.",
+   "wer": "held",
+   "art": "schreck",
+   "neu": "Das Monster ist echt",
+   "weil": 3,
+   "schnitte": 2,
+   "figur": "gross",
+   "an": "erzaehler",
+   "uebertreibung": true
+  },
+  {
+   "t": 19.1,
+   "ort": "Theos Zimmer",
+   "bild": "Es brüllt ihm die Braids nach hinten. Er schützt die Pizza.",
+   "text": "Alter! Nicht auf die Pizza!",
+   "wer": "held",
+   "art": "wendung",
+   "neu": "Er hat keine Angst",
+   "weil": 4,
+   "schnitte": 2,
+   "figur": "gross",
+   "uebertreibung": true
+  },
+  {
+   "t": 23.4,
+   "ort": "Theos Zimmer",
+   "bild": "Das Monster ist ratlos, setzt sich und weint.",
+   "text": "Hast du keine Angst? Wovor? Ich muss das machen.",
+   "wer": "gegner",
+   "art": "druck",
+   "neu": "Das Monster handelt nicht freiwillig",
+   "weil": 5,
+   "schnitte": 3,
+   "figur": "gross"
+  },
+  {
+   "t": 30,
+   "ort": "Theos Zimmer",
+   "bild": "Auf dem Zettel steht genau der Satz des Erzählers.",
+   "text": "Steht hier.",
+   "wer": "gegner",
+   "art": "hinweis",
+   "neu": "Jemand schreibt dem Monster den Text vor",
+   "weil": 6,
+   "schnitte": 1,
+   "frage": [
+    "Wer schreibt die Zettel?"
+   ]
+  },
+  {
+   "t": 33,
+   "ort": "Theos Zimmer",
+   "bild": "Zweiter Zettel: vier durchgestrichene Kindernamen, der fünfte ist THEO.",
+   "text": "Die anderen Kinder sind alle weg.",
+   "wer": "gegner",
+   "art": "schreck",
+   "neu": "Es gab schon andere Kinder",
+   "weil": 7,
+   "schnitte": 2,
+   "figur": "gross",
+   "ernst": true
+  },
+  {
+   "t": 37.4,
+   "ort": "Theos Zimmer",
+   "bild": "Theo hört auf zu essen.",
+   "text": "Erzähler? Ja? Wie viele Stücke hab ich noch? Drei.",
+   "wer": "held",
+   "art": "hinweis",
+   "neu": "Er kann in seinen Karton sehen",
+   "weil": 8,
+   "schnitte": 3,
+   "figur": "gross",
+   "an": "erzaehler"
+  },
+  {
+   "t": 43.9,
+   "ort": "Theos Zimmer",
+   "bild": "Ganz nah an sein Gesicht, dann an den Spalt im Schrank.",
+   "text": "Du siehst mich. Ich bin der Erzähler.",
+   "wer": "held",
+   "art": "wendung",
+   "neu": "Der Erzähler ist im Zimmer",
+   "weil": 9,
+   "schnitte": 2,
+   "figur": "gross",
+   "an": "erzaehler"
+  },
+  {
+   "t": 47.9,
+   "ort": "Theos Zimmer",
+   "bild": "Er geht durchs Zimmer. Je näher am Schrank, desto lauter seine Stimme.",
+   "text": "Er ging zum Fenster. Kalt. Was machst du da? Warm.",
+   "wer": "held",
+   "art": "druck",
+   "neu": "Kalt, warm, heiß: Die Stimme kommt aus dem Schrank",
+   "weil": 10,
+   "schnitte": 3,
+   "figur": "gross",
+   "an": "erzaehler"
+  },
+  {
+   "t": 55,
+   "ort": "Theos Zimmer",
+   "bild": "Er greift nach der Schranktür.",
+   "text": "Heiß!",
+   "wer": "held",
+   "art": "entscheidung",
+   "neu": "Er öffnet",
+   "weil": 11,
+   "schnitte": 1
+  },
+  {
+   "t": 56.1,
+   "ort": "Schrank",
+   "bild": "Ein Mann mit Kopfhörern und Mikrofon, Zettel an der Wand.",
+   "text": "Wie lange sitzt du schon hier? Seit Montag.",
+   "wer": "erzaehler",
+   "art": "wendung",
+   "neu": "Der Erzähler wohnt in seinem Schrank",
+   "weil": 12,
+   "schnitte": 3,
+   "figur": "gross",
+   "antwort": [
+    "Wer schreibt die Zettel?"
+   ],
+   "uebertreibung": true
+  },
+  {
+   "t": 61.9,
+   "ort": "Schrank",
+   "bild": "Sieben leere Pizzakartons. Theo wird rot vor Wut.",
+   "text": "Das war MEINE Pizza!",
+   "wer": "held",
+   "art": "schreck",
+   "neu": "Der Erzähler hat seine Pizza gegessen",
+   "weil": 13,
+   "schnitte": 2,
+   "figur": "gross",
+   "uebertreibung": true
+  },
+  {
+   "t": 65.4,
+   "ort": "Schrank",
+   "bild": "Seine viel zu langen Arme kommen auf ihn zu.",
+   "text": "Und jetzt verschwindet Theo.",
+   "wer": "erzaehler",
+   "art": "gefahr",
+   "neu": "Jetzt will der Erzähler ihn holen",
+   "weil": 14,
+   "schnitte": 1,
+   "figur": "gross"
+  },
+  {
+   "t": 68.7,
+   "ort": "Schrank",
+   "bild": "Theo schreibt den Zettel um und hält ihn dem Monster hin.",
+   "text": "Neuer Text, Digga.",
+   "wer": "held",
+   "art": "entscheidung",
+   "neu": "Wer den Text schreibt, bestimmt",
+   "weil": 15,
+   "schnitte": 2,
+   "figur": "gross"
+  },
+  {
+   "t": 72.2,
+   "ort": "Theos Zimmer",
+   "bild": "Das Monster liest und grinst. Es trägt den zappelnden Erzähler hinaus.",
+   "text": "Da kam das Monster. Und nahm den Erzähler mit! Nein!",
+   "wer": "gegner",
+   "art": "wendung",
+   "neu": "Der Erzähler verschwindet selbst",
+   "weil": 16,
+   "schnitte": 3,
+   "figur": "gross"
+  },
+  {
+   "t": 79.5,
+   "ort": "Schrank",
+   "bild": "Theo sitzt im Schrank, nimmt das Mikrofon, lächelt zum ersten Mal und zieht die Tür zu.",
+   "text": "",
+   "wer": "held",
+   "art": "entscheidung",
+   "neu": "Jetzt erzählt er",
+   "weil": 17,
+   "schnitte": 1,
+   "figur": "gross"
+  },
+  {
+   "t": 81.6,
+   "ort": "Pauls Zimmer",
+   "bild": "Gleiche Einstellung wie am Anfang: Paul isst Pizza, der Schrank geht auf.",
+   "text": "Heute Nacht verschwindet Paul. Wer redet da?",
+   "wer": "held",
+   "art": "schreck",
+   "neu": "Es geht weiter, mit Theos Stimme",
+   "weil": 18,
+   "schnitte": 2,
+   "figur": "gross",
+   "frage": [
+    "Ist Theo jetzt der Böse?"
+   ]
+  }
+ ]
+}

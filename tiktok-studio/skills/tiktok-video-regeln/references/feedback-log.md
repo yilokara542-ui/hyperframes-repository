@@ -224,5 +224,10 @@ Neueste Einträge oben. Format:
 - Regel: neues Standardformat „Erzähler-Duell“ (`erzaehler-duell.md`), Prüfung in `drehbuch.py` und `themen_test.py`
 - Unterscheidung: Das Gespräch mit dem Erzähler kommt in 2 der 6 Videos vor. Sichtbare Figur, trockene Haltung, Schnitte und Schleife kommen in fast allen vor
 
+## 2026-12-31 – Theo als feste Hauptfigur, „Der Erzähler“ (aufzug/erzaehler)
+- O-Ton: „mache die videos immer mit theo als hauptcharakter damit ich ein wiedererkennungswert hab“, „wir haben doch schon ein theo der dunkelbraun ist 6 jahre alt und wie ein gangster ist mit braids als haare“, „das ist dein theo benutze ihn weiterhin“ (mit Video)
+- Regel: `theo.md`. Theo ist die Hauptfigur in jedem neuen Video, Aussehen und Stimme bleiben gleich. Frieda ist verworfen
+- Gelernt: Nennt der Nutzer eine Figur, zuerst nach der vorhandenen suchen oder fragen, nie eine eigene Fassung erfinden
+
 ## Offene Entscheidungen des Nutzers
 - keine

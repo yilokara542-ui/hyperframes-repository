@@ -1,8 +1,8 @@
 {
  "stand": "2026-12-31",
  "zuletzt_genres": [
-  "krimi",
-  "betrug"
+  "betrug",
+  "raetsel"
  ],
  "ideen": [
   {
@@ -2413,10 +2413,10 @@
    "genre": "raetsel",
    "motor": "Er ist schon drin",
    "format": "duell",
-   "satz": "Der Erzähler sagt, dass Frieda heute Nacht verschwindet, und Frieda widerspricht ihm.",
+   "satz": "Der Erzähler sagt, dass Theo heute Nacht verschwindet, und Theo widerspricht ihm.",
    "hook": {
-    "ton": "Heute Nacht verschwindet Frieda.",
-    "bild": "Frieda löffelt groß im Bild Pudding, hinter ihr geht langsam die Schranktür auf",
+    "ton": "Heute Nacht verschwindet Theo.",
+    "bild": "Theo isst groß im Bild Pizza, hinter ihm geht langsam die Schranktür auf",
     "figur": true,
     "raetsel": 1,
     "stumm": true
@@ -2457,7 +2457,7 @@
      4
     ],
     [
-     "Er weiß, wie viele Löffel Pudding noch da sind",
+     "Er weiß, wie viele Stücke Pizza noch da sind",
      5
     ],
     [
@@ -2469,7 +2469,7 @@
      8
     ],
     [
-     "Frieda hält sich die Ohren zu und hört ihn trotzdem, aus dem Schrank",
+     "Theo hält sich die Ohren zu und hört ihn trotzdem, aus dem Schrank",
      9
     ],
     [
@@ -2490,7 +2490,7 @@
    "figuren": 4,
    "aehnlich": "Figuren, die ihren Erzähler hören, gibt es (Film „Stranger than Fiction“). Männer im Schrank gibt es oft. Beides zusammen am 31.12.2026 bei einer kurzen Suche nicht gefunden",
    "duell": {
-    "haltung": "Der Pudding ist wichtiger als das Verschwinden",
+    "haltung": "Die Pizza ist wichtiger als das Verschwinden",
     "wechsel": [
      [
       "Ihr Herz raste.",
@@ -2517,19 +2517,20 @@
      "Zettelstapel reicht bis zur Decke"
     ],
     "ernst": "Das Monster zeigt den Zettel, auf dem steht, dass es sonst selbst verschwindet",
-    "schleife": "Gleiche Einstellung, jetzt sitzt Frieda im Schrank und erzählt über das nächste Kind",
-    "rueckgriff": "Der Puddinglöffel verklemmt am Ende die Schranktür"
-   }
+    "schleife": "Gleiche Einstellung, jetzt sitzt Theo im Schrank und erzählt über das nächste Kind",
+    "rueckgriff": "Die Pizza von Bild 1 liegt am Ende bei Paul"
+   },
+   "feedback": "Gebaut am 31.12.2026 mit Theo (aufzug/erzaehler), Rückmeldung steht noch aus"
   },
   {
    "titel": "Miete",
    "genre": "horror",
    "motor": "Falle mit Gegner",
    "format": "duell",
-   "satz": "Unter Friedas Bett wohnt ein Monster, und Frieda verlangt Miete.",
+   "satz": "Unter Theos Bett wohnt ein Monster, und Theo verlangt Miete.",
    "hook": {
     "ton": "Du bist drei Monate im Rückstand.",
-    "bild": "Frieda sitzt mit Taschenrechner auf dem Bett, darunter leuchten riesige Augen",
+    "bild": "Theo sitzt mit Taschenrechner auf dem Bett, darunter leuchten riesige Augen",
     "figur": true,
     "raetsel": 1,
     "stumm": true
@@ -2586,17 +2587,17 @@
      9
     ],
     [
-     "Aus dem Schrank kommt ein Mietvertrag für Frieda",
+     "Aus dem Schrank kommt ein Mietvertrag für Theo",
      10
     ]
    ],
    "twist": {
     "satz": "Das Monster versteckt sich selbst, denn das Zimmer gehört dem im Schrank.",
     "hinweise": [
-     "Das Monster schaut nie Frieda an, sondern den Schrank",
+     "Das Monster schaut nie Theo an, sondern den Schrank",
      "Auf dem Türschild steht ein fremder Name"
     ],
-    "anfang_neu": "Nicht das Monster ist der Untermieter, sondern Frieda",
+    "anfang_neu": "Nicht das Monster ist der Untermieter, sondern Theo",
     "erraten": 2
    },
    "orte": 2,
@@ -2615,7 +2616,7 @@
       "Noch nicht."
      ],
      [
-      "Lauf, Frieda!",
+      "Lauf, Theo!",
       "Und meine Kaution?"
      ]
     ],
@@ -2626,7 +2627,7 @@
     ],
     "ernst": "Das Monster flüstert, was mit dem Kind vor ihr geschah",
     "schleife": "Gleiche Einstellung, jetzt sitzen zwei unter dem Bett und eine neue Mieterin oben",
-    "rueckgriff": "Der Taschenrechner zeigt am Ende Friedas Schulden"
+    "rueckgriff": "Der Taschenrechner zeigt am Ende Theos Schulden"
    }
   },
   {
@@ -2634,10 +2635,10 @@
    "genre": "betrug",
    "motor": "Der Helfer ist der Täter",
    "format": "duell",
-   "satz": "Ein Einbrecher steigt nachts ein, und Frieda lässt ihn eine Nummer ziehen.",
+   "satz": "Ein Einbrecher steigt nachts ein, und Theo lässt ihn eine Nummer ziehen.",
    "hook": {
     "ton": "Haben Sie einen Termin?",
-    "bild": "Einbrecher halb im Fenster, davor Frieda im Bademantel mit einem Nummernspender",
+    "bild": "Einbrecher halb im Fenster, davor Theo mit Goldkette und einem Nummernspender",
     "figur": true,
     "raetsel": 1,
     "stumm": true
@@ -2678,7 +2679,7 @@
      3
     ],
     [
-     "Sie bietet ihm Pudding an und fragt nach Allergien",
+     "Er bietet ihm Pizza an und fragt nach Allergien",
      4
     ],
     [
@@ -2702,7 +2703,7 @@
     "satz": "Der Einbrecher ist nicht die Gefahr. Er ist die Lieferung für den Keller.",
     "hinweise": [
      "Im Flur stehen lauter einzelne Männerschuhe",
-     "Frieda fragt nach Allergien"
+     "Theo fragt nach Allergien"
     ],
     "anfang_neu": "Der Nummernspender war kein Witz, sondern Alltag",
     "erraten": 2
@@ -2722,7 +2723,7 @@
       "Er ist Nummer 48."
      ],
      [
-      "Frieda, was ist im Keller?",
+      "Theo, was ist im Keller?",
       "Mama.",
       "Oh."
      ]

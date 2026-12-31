@@ -5,7 +5,7 @@ description: Findet selbstständig abwechslungsreiche virale Themen für die Tik
 
 # Themen-Finder
 
-Ziel des Nutzers: selbstständig starke Themen wählen, **abwechslungsreich, nicht immer Horror**. Entscheidend sind starke erste Sekunden, Spannung, die immer weiter steigt, und ein sehr guter Plottwist. Danach folgt die Produktion im **Format „Erzähler-Duell“** (`../tiktok-video-regeln/references/erzaehler-duell.md`): sichtbare, wiederkehrende Hauptfigur, die mit dem Erzähler streitet. Technik, Ton und Verständlichkeit weiter nach `../tiktok-video-regeln/references/horror.md`.
+Ziel des Nutzers: selbstständig starke Themen wählen, **abwechslungsreich, nicht immer Horror**. Entscheidend sind starke erste Sekunden, Spannung, die immer weiter steigt, und ein sehr guter Plottwist. Danach folgt die Produktion im **Format „Erzähler-Duell“** (`../tiktok-video-regeln/references/erzaehler-duell.md`): Hauptfigur ist **immer Theo** (`../tiktok-video-regeln/references/theo.md`), er streitet mit dem Erzähler. Jede Idee muss zu ihm passen. Technik, Ton und Verständlichkeit weiter nach `../tiktok-video-regeln/references/horror.md`.
 
 **Ein Video erst bauen, wenn der Nutzer es verlangt.** Sagt er „nur analysieren“, enden die Schritte bei 6.
 
