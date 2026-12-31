@@ -29,7 +29,7 @@ O-Ton: „mache die videos immer mit theo als hauptcharakter damit ich ein wiede
 ElevenLabs `wA27YdIdSd63EF6hvj7b` („Tim“), `eleven_v4`, tief, ruhig, feierlich. Nie zu sehen, nie Teil der Handlung (`erzaehler-duell.md`).
 
 ## Technik
-`aufzug/erzaehler/welt.js` (`kT`: Kopf, Braids, Kopfhörer, Goldzahn) und `regie.js` (`theo`: Weste, Kette, Armband, Controller, Pizza). Für jedes neue Video von dort übernehmen.
-Lider zwischen .40 und .56, Brauen `sorge` um −.45. Pupille nie unter .84 verkleinern, sonst verschwindet das Grün.
-Sitzt er auf einer Kante, in `regie.js` `sitzHoehe` passend zur Kante und `haengt: true` setzen, sonst stecken die Oberschenkel im Möbel.
-Steht die Kamera dort, wo er gerade geht, ihn für diese Einstellung ausblenden (`SICHT`), sonst ragt sein Kopf durchs Bild. Redet er über einen Gegenstand, muss der im selben Bild zu sehen sein.
+**`aufzug/theo.js` ist das feste Modell** (Kopf, Braids, Goldzahn, Weste, Kette). `bau_szene.py` jedes Videos setzt es ein (`//THEO` in `welt.js`). Benutzen: `new Puppe(S, theoOpt({ augen: 1.68, sitzHoehe, haengt, regie }))`, `kleideTheo(theo)`, je Bild `theoSchmuck(theo, t)`. Muster: `aufzug/spiel`. Am Aussehen nichts ändern.
+`augen` setzt die echte Augenhöhe, sonst schaut er beim Sitzen an allen vorbei nach oben. Lider zwischen .40 und .56, Brauen `sorge` um −.45. Pupille nie unter .84 verkleinern, sonst verschwindet das Grün.
+Sitzt er auf einer Kante, `haengt: true` setzen, sonst stecken die Oberschenkel im Möbel. Steht die Kamera dort, wo er ist, ihn für diese Einstellung ausblenden (`SICHT`). Redet er über einen Gegenstand, muss der im selben Bild zu sehen sein.
+Schaut eine Figur mit Kapuze oder Kopfhörern jemanden neben sich an, sieht man nur Stoff: Kamera auf die Seite des Angeschauten stellen oder den Blick halb zur Kamera drehen.

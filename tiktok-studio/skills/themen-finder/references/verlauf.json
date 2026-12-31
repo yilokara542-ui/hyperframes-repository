@@ -63,6 +63,13 @@
    "gegner": "monster_mit_zettel",
    "spielidee": "text_umschreiben",
    "wendung": "erzaehler_ist_der_taeter"
+  },
+  {
+   "titel": "Das längste Spiel der Welt",
+   "ort": "park",
+   "gegner": "der_tod",
+   "spielidee": "endloses_brettspiel",
+   "wendung": "sieg_ist_das_problem"
   }
  ]
 }

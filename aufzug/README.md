@@ -28,6 +28,8 @@ Kurzfilm (92 s, 1080×1920) in 3D-Ich-Perspektive, gerendert mit three.js in Hea
 | `mach-nicht-auf/` | „Mach nicht auf“ (Betrug), Muster für ein Fernsehbild aus einer zweiten Kamera, Blick durch den Türspion, Countdown |
 | `hundert/` | „Hundert“ (Verstecken), Muster für die Qualitätsregeln 3.0 |
 | `erzaehler/` | „Der Erzähler“, nur Technik-Muster (**Theo**, Geschichte vom Nutzer abgelehnt): Comic-Kopf (`KopfC`), harte Schnitte (`SH_`), Schleife |
+| `theo.js` | **Theo**, festes Modell für alle neuen Videos |
+| `spiel/` | „Das längste Spiel der Welt“ (Theo gegen den Tod), aktuelles Muster: heller Park, Jahreszeiten, Menge, Requisiten |
 | `messung.py` | Bewegung, Schnitte, Lautheit fremder Videos messen |
 
 Voraussetzungen: Node mit `playwright` und Chromium, ffmpeg, Python mit `numpy`, `scipy`, `scikit-image`, `pillow`.

@@ -1,0 +1,3 @@
+cd "$(dirname "$(readlink -f "$0")")"; n=$(ls bilder/*.jpg | wc -l); [ $n = 2742 ] || { echo "nur $n Bilder"; exit 1; }; f=spiel.mp4
+ffmpeg -v error -y -framerate 30 -i bilder/%05d.jpg -i ton/mix.wav -filter_complex "[0]ass=untertitel.ass:fontsdir=..,format=yuv420p[v];[1]volume=12dB,alimiter=limit=0.72:level=0:attack=3:release=80,aresample=48000[a]" -map "[v]" -map "[a]" -t 91.4 -c:v libx264 -preset medium -crf 18 -c:a aac -b:a 192k -movflags +faststart -metadata title="Das längste Spiel der Welt" $f
+ffprobe -v error -show_entries stream=codec_name,width,height,nb_frames:format=duration,size -of compact $f; ffmpeg -hide_banner -nostats -i $f -vn -af ebur128=peak=true:framelog=quiet -f null - 2>&1 | grep -E " I:|LRA:|Peak:" | xargs

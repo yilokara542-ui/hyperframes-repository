@@ -235,5 +235,9 @@ Neueste Einträge oben. Format:
 
 - O-Ton: „nutze auch diesen account für mehr ideen“ (@shortscreepypastas). Regel: Jeder Gegner hat eine Regel, Theo dreht sie um
 
+## 2026-12-31 – „Das längste Spiel der Welt“ (aufzug/spiel)
+- O-Ton: „Spiel mit dem Tod bauen“ (91 s, heller Park, erstes Video mit dem Erzähler nur als Stimme)
+- Rückmeldung des Nutzers zum fertigen Video: steht noch aus
+
 ## Offene Entscheidungen des Nutzers
 - keine

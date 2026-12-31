@@ -1,0 +1,61 @@
+[Script Info]
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: erz,Montserrat ExtraBold,70,&H00FFFFFF,&H0,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,7,2,5,70,70,0,1
+Style: theo,Montserrat ExtraBold,70,&H0066D6FF,&H0,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,7,2,5,70,70,0,1
+Style: tod,Montserrat ExtraBold,70,&H00FF9ED0,&H0,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,7,2,5,70,70,0,1
+Style: opa,Montserrat ExtraBold,70,&H00A0E8B0,&H0,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,7,2,5,70,70,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.09,0:00:01.41,erz,,0,0,0,,{\pos(540,1500)}Der Tod kam
+Dialogue: 0,0:00:01.41,0:00:03.16,erz,,0,0,0,,{\pos(540,1500)}pünktlich um zwölf.
+Dialogue: 0,0:00:03.34,0:00:04.52,tod,,0,0,0,,{\pos(540,1500)}Theo.
+Dialogue: 0,0:00:04.52,0:00:06.41,tod,,0,0,0,,{\pos(540,1500)}Deine Zeit ist um.
+Dialogue: 0,0:00:06.49,0:00:08.61,theo,,0,0,0,,{\pos(540,1500)}Da sitzt mein Opa, Digga.
+Dialogue: 0,0:00:08.70,0:00:10.06,tod,,0,0,0,,{\pos(540,1500)}Ein Spiel.
+Dialogue: 0,0:00:10.06,0:00:12.22,tod,,0,0,0,,{\pos(540,1500)}Gewinnst du, bleibst du.
+Dialogue: 0,0:00:12.29,0:00:14.05,theo,,0,0,0,,{\pos(540,1500)}Okay. Ich such aus.
+Dialogue: 0,0:00:14.99,0:00:17.06,erz,,0,0,0,,{\pos(540,1500)}Er spielte um sein Leben.
+Dialogue: 0,0:00:17.09,0:00:17.96,theo,,0,0,0,,{\pos(540,1500)}Nee.
+Dialogue: 0,0:00:17.96,0:00:19.28,theo,,0,0,0,,{\pos(540,1500)}Um den Bahnhof.
+Dialogue: 0,0:00:20.40,0:00:22.00,tod,,0,0,0,,{\pos(540,1500)}Wie lange dauert das?
+Dialogue: 0,0:00:22.10,0:00:23.25,theo,,0,0,0,,{\pos(540,1500)}Kommt drauf an.
+Dialogue: 0,0:00:24.39,0:00:25.14,theo,,0,0,0,,{\pos(540,1500)}Sechs!
+Dialogue: 0,0:00:25.14,0:00:26.35,theo,,0,0,0,,{\pos(540,1500)}Schon wieder.
+Dialogue: 0,0:00:26.39,0:00:27.61,theo,,0,0,0,,{\pos(540,1500)}Ab ins Gefängnis,
+Dialogue: 0,0:00:27.61,0:00:28.65,theo,,0,0,0,,{\pos(540,1500)}du Lauch!
+Dialogue: 0,0:00:28.79,0:00:30.47,tod,,0,0,0,,{\pos(540,1500)}Ich bin der TOD!
+Dialogue: 0,0:00:30.60,0:00:32.35,theo,,0,0,0,,{\pos(540,1500)}Drei Runden aussetzen.
+Dialogue: 0,0:00:32.74,0:00:33.74,erz,,0,0,0,,{\pos(540,1500)}Herbst.
+Dialogue: 0,0:00:34.09,0:00:34.99,erz,,0,0,0,,{\pos(540,1500)}Winter.
+Dialogue: 0,0:00:35.49,0:00:36.46,erz,,0,0,0,,{\pos(540,1500)}Frühling.
+Dialogue: 0,0:00:36.89,0:00:38.73,erz,,0,0,0,,{\pos(540,1500)}Und niemand auf der Welt
+Dialogue: 0,0:00:38.73,0:00:39.76,erz,,0,0,0,,{\pos(540,1500)}starb mehr.
+Dialogue: 0,0:00:39.88,0:00:40.93,theo,,0,0,0,,{\pos(540,1500)}Gern geschehen!
+Dialogue: 0,0:00:41.59,0:00:44.13,erz,,0,0,0,,{\pos(540,1500)}Fünfzig Jahre später.
+Dialogue: 0,0:00:44.13,0:00:46.52,erz,,0,0,0,,{\pos(540,1500)}Theo war immer noch sechs.
+Dialogue: 0,0:00:46.60,0:00:48.20,theo,,0,0,0,,{\pos(540,1500)}Und immer noch dran.
+Dialogue: 0,0:00:48.89,0:00:50.15,opa,,0,0,0,,{\pos(540,1500)}Na, Kleiner?
+Dialogue: 0,0:00:50.15,0:00:51.42,opa,,0,0,0,,{\pos(540,1500)}Wer gewinnt?
+Dialogue: 0,0:00:51.60,0:00:52.55,theo,,0,0,0,,{\pos(540,1500)}Opa?
+Dialogue: 0,0:00:52.55,0:00:54.05,theo,,0,0,0,,{\pos(540,1500)}Wie alt bist du denn?
+Dialogue: 0,0:00:54.19,0:00:56.46,opa,,0,0,0,,{\pos(540,1500)}Hundertsiebenundvierzig.
+Dialogue: 0,0:00:56.91,0:00:58.89,opa,,0,0,0,,{\pos(540,1500)}Ich bin so müde.
+Dialogue: 0,0:00:58.89,0:01:00.75,opa,,0,0,0,,{\pos(540,1500)}Und keiner holt mich ab.
+Dialogue: 0,0:01:01.20,0:01:02.37,theo,,0,0,0,,{\pos(540,1500)}Wenn ich gewinne,
+Dialogue: 0,0:01:02.37,0:01:03.60,theo,,0,0,0,,{\pos(540,1500)}arbeitet er wieder.
+Dialogue: 0,0:01:04.00,0:01:05.15,theo,,0,0,0,,{\pos(540,1500)}Dann bist du weg.
+Dialogue: 0,0:01:05.60,0:01:06.61,opa,,0,0,0,,{\pos(540,1500)}Ich weiß.
+Dialogue: 0,0:01:06.61,0:01:07.90,opa,,0,0,0,,{\pos(540,1500)}Würfel, Kleiner.
+Dialogue: 0,0:01:11.00,0:01:12.23,tod,,0,0,0,,{\pos(540,1500)}Du hast gewonnen.
+Dialogue: 0,0:01:14.10,0:01:15.38,opa,,0,0,0,,{\pos(540,1500)}Danke, Kleiner.
+Dialogue: 0,0:01:16.81,0:01:18.45,erz,,0,0,0,,{\pos(540,1500)}Theo hatte gewonnen.
+Dialogue: 0,0:01:18.91,0:01:20.35,theo,,0,0,0,,{\pos(540,1500)}Fühlt sich nicht so an.
+Dialogue: 0,0:01:21.10,0:01:22.42,erz,,0,0,0,,{\pos(540,1500)}Um zwölf
+Dialogue: 0,0:01:22.42,0:01:23.95,erz,,0,0,0,,{\pos(540,1500)}kam er noch einmal.
+Dialogue: 0,0:01:24.19,0:01:25.45,tod,,0,0,0,,{\pos(540,1500)}Theo.
+Dialogue: 0,0:01:25.45,0:01:27.52,tod,,0,0,0,,{\pos(540,1500)}Da sind nur Sechsen drauf.
+Dialogue: 0,0:01:28.30,0:01:29.23,theo,,0,0,0,,{\pos(540,1500)}Okay.
+Dialogue: 0,0:01:29.23,0:01:30.42,theo,,0,0,0,,{\pos(540,1500)}Zwei von drei?

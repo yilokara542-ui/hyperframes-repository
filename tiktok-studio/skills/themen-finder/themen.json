@@ -1,8 +1,8 @@
 {
  "stand": "2026-12-31",
  "zuletzt_genres": [
-  "betrug",
-  "raetsel"
+  "raetsel",
+  "ueberleben"
  ],
  "ideen": [
   {
@@ -3732,7 +3732,8 @@
     "schleife": "Gleiche Bank, Theo hält den Würfel, die Uhr des Todes tickt wieder",
     "rueckgriff": "Der Bahnhof: Am Ende fährt dort ein Zug ab",
     "regel_umgedreht": "Der Tod muss jedes Spiel zu Ende spielen, also wählt Theo ein endloses"
-   }
+   },
+   "feedback": "Vom Nutzer ausgewählt, gebaut am 31.12.2026 (aufzug/spiel), Rückmeldung steht noch aus"
   },
   {
    "titel": "Der Vampir zählt",
